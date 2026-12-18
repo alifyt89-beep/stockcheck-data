@@ -1,0 +1,799 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-18T14:59:31.884805+00:00",
+  "total_stocks": 25,
+  "stocks": [
+    {
+      "code": "BRIS",
+      "name": "Bank Syariah Indonesia (Persero",
+      "sector": "Perbankan",
+      "price": 1075.0,
+      "fairValue": 1200.0,
+      "marginOfSafety": 10.4,
+      "score": 95,
+      "verdict": "Layak Pantau",
+      "pillars": {
+        "fundamental": 25,
+        "valuation": 25,
+        "catalyst": 25,
+        "risk": 20
+      },
+      "metrics": {
+        "pe": 6.1,
+        "pbv": 0.94,
+        "roe": 15.8,
+        "der": null,
+        "dividendYield": 312.0
+      },
+      "redFlags": [],
+      "pros": [
+        "Profitabilitas kuat (ROE 15.8%)",
+        "Valuasi P/E menarik (6.1x)",
+        "Dividen yield atraktif (312.0%)"
+      ],
+      "cons": [
+        "Tetap perhatikan sentimen makro dan jadwal rilis laporan keuangan"
+      ]
+    },
+    {
+      "code": "PTBA",
+      "name": "Bukit Asam (Persero) Tbk.",
+      "sector": "Energi",
+      "price": 2940.0,
+      "fairValue": 3290.0,
+      "marginOfSafety": 10.6,
+      "score": 95,
+      "verdict": "Layak Pantau",
+      "pillars": {
+        "fundamental": 25,
+        "valuation": 25,
+        "catalyst": 25,
+        "risk": 20
+      },
+      "metrics": {
+        "pe": 5.7,
+        "pbv": 1.25,
+        "roe": 24.9,
+        "der": 0.17,
+        "dividendYield": 394.0
+      },
+      "redFlags": [],
+      "pros": [
+        "Profitabilitas kuat (ROE 24.9%)",
+        "Valuasi P/E menarik (5.7x)",
+        "Dividen yield atraktif (394.0%)"
+      ],
+      "cons": [
+        "Tetap perhatikan sentimen makro dan jadwal rilis laporan keuangan"
+      ]
+    },
+    {
+      "code": "CPIN",
+      "name": "Charoen Pokphand Indonesia Tbk",
+      "sector": "Poultry",
+      "price": 2080.0,
+      "fairValue": 2330.0,
+      "marginOfSafety": 10.7,
+      "score": 95,
+      "verdict": "Layak Pantau",
+      "pillars": {
+        "fundamental": 25,
+        "valuation": 25,
+        "catalyst": 25,
+        "risk": 20
+      },
+      "metrics": {
+        "pe": 4.57,
+        "pbv": 0.94,
+        "roe": 21.84,
+        "der": 0.32,
+        "dividendYield": 853.0
+      },
+      "redFlags": [],
+      "pros": [
+        "Profitabilitas kuat (ROE 21.84%)",
+        "Valuasi P/E menarik (4.57x)",
+        "Dividen yield atraktif (853.0%)"
+      ],
+      "cons": [
+        "Tetap perhatikan sentimen makro dan jadwal rilis laporan keuangan"
+      ]
+    },
+    {
+      "code": "BBNI",
+      "name": "Bank Negara Indonesia  (Persero",
+      "sector": "Perbankan",
+      "price": 3320.0,
+      "fairValue": 3720.0,
+      "marginOfSafety": 10.8,
+      "score": 92,
+      "verdict": "Layak Pantau",
+      "pillars": {
+        "fundamental": 22,
+        "valuation": 25,
+        "catalyst": 25,
+        "risk": 20
+      },
+      "metrics": {
+        "pe": 5.89,
+        "pbv": 0.73,
+        "roe": 12.16,
+        "der": null,
+        "dividendYield": 1092.0
+      },
+      "redFlags": [],
+      "pros": [
+        "Valuasi P/E menarik (5.89x)",
+        "Dividen yield atraktif (1092.0%)"
+      ],
+      "cons": [
+        "Tetap perhatikan sentimen makro dan jadwal rilis laporan keuangan"
+      ]
+    },
+    {
+      "code": "ICBP",
+      "name": "Indofood CBP Sukses Makmur Tbk.",
+      "sector": "Konsumer",
+      "price": 6750.0,
+      "fairValue": 7560.0,
+      "marginOfSafety": 10.7,
+      "score": 92,
+      "verdict": "Layak Pantau",
+      "pillars": {
+        "fundamental": 22,
+        "valuation": 25,
+        "catalyst": 25,
+        "risk": 20
+      },
+      "metrics": {
+        "pe": 9.51,
+        "pbv": 1.42,
+        "roe": 13.51,
+        "der": 0.65,
+        "dividendYield": 397.0
+      },
+      "redFlags": [],
+      "pros": [
+        "Valuasi P/E menarik (9.51x)",
+        "Dividen yield atraktif (397.0%)"
+      ],
+      "cons": [
+        "Tetap perhatikan sentimen makro dan jadwal rilis laporan keuangan"
+      ]
+    },
+    {
+      "code": "INDF",
+      "name": "Indofood Sukses Makmur Tbk",
+      "sector": "Konsumer",
+      "price": 7400.0,
+      "fairValue": 8290.0,
+      "marginOfSafety": 10.7,
+      "score": 92,
+      "verdict": "Layak Pantau",
+      "pillars": {
+        "fundamental": 22,
+        "valuation": 25,
+        "catalyst": 25,
+        "risk": 20
+      },
+      "metrics": {
+        "pe": 6.09,
+        "pbv": 0.81,
+        "roe": 13.1,
+        "der": 0.6,
+        "dividendYield": 410.0
+      },
+      "redFlags": [],
+      "pros": [
+        "Valuasi P/E menarik (6.09x)",
+        "Dividen yield atraktif (410.0%)"
+      ],
+      "cons": [
+        "Tetap perhatikan sentimen makro dan jadwal rilis laporan keuangan"
+      ]
+    },
+    {
+      "code": "BBRI",
+      "name": "Bank Rakyat Indonesia (Persero)",
+      "sector": "Perbankan",
+      "price": 3040.0,
+      "fairValue": 3400.0,
+      "marginOfSafety": 10.6,
+      "score": 91,
+      "verdict": "Layak Pantau",
+      "pillars": {
+        "fundamental": 21,
+        "valuation": 25,
+        "catalyst": 25,
+        "risk": 20
+      },
+      "metrics": {
+        "pe": 7.2,
+        "pbv": 1.35,
+        "roe": 18.74,
+        "der": null,
+        "dividendYield": 1462.0
+      },
+      "redFlags": [],
+      "pros": [
+        "Profitabilitas kuat (ROE 18.74%)",
+        "Valuasi P/E menarik (7.2x)",
+        "Dividen yield atraktif (1462.0%)"
+      ],
+      "cons": [
+        "Tetap perhatikan sentimen makro dan jadwal rilis laporan keuangan"
+      ]
+    },
+    {
+      "code": "KLBF",
+      "name": "Kalbe Farma Tbk",
+      "sector": "Kesehatan",
+      "price": 785.0,
+      "fairValue": 880.0,
+      "marginOfSafety": 10.8,
+      "score": 91,
+      "verdict": "Layak Pantau",
+      "pillars": {
+        "fundamental": 21,
+        "valuation": 25,
+        "catalyst": 25,
+        "risk": 20
+      },
+      "metrics": {
+        "pe": 9.45,
+        "pbv": 1.41,
+        "roe": 15.13,
+        "der": 0.01,
+        "dividendYield": 274.0
+      },
+      "redFlags": [],
+      "pros": [
+        "Profitabilitas kuat (ROE 15.13%)",
+        "Valuasi P/E menarik (9.45x)",
+        "Dividen yield atraktif (274.0%)"
+      ],
+      "cons": [
+        "Tetap perhatikan sentimen makro dan jadwal rilis laporan keuangan"
+      ]
+    },
+    {
+      "code": "ANTM",
+      "name": "ANTAM (Persero) Tbk.",
+      "sector": "Tambang",
+      "price": 2580.0,
+      "fairValue": 2890.0,
+      "marginOfSafety": 10.7,
+      "score": 91,
+      "verdict": "Layak Pantau",
+      "pillars": {
+        "fundamental": 25,
+        "valuation": 21,
+        "catalyst": 25,
+        "risk": 20
+      },
+      "metrics": {
+        "pe": 6.97,
+        "pbv": 1.56,
+        "roe": 28.69,
+        "der": 0.16,
+        "dividendYield": 830.0
+      },
+      "redFlags": [],
+      "pros": [
+        "Profitabilitas kuat (ROE 28.69%)",
+        "Valuasi P/E menarik (6.97x)",
+        "Dividen yield atraktif (830.0%)"
+      ],
+      "cons": [
+        "Tetap perhatikan sentimen makro dan jadwal rilis laporan keuangan"
+      ]
+    },
+    {
+      "code": "ASII",
+      "name": "Astra International Tbk",
+      "sector": "Otomotif & Konglomerasi",
+      "price": 5600.0,
+      "fairValue": 6270.0,
+      "marginOfSafety": 10.7,
+      "score": 88,
+      "verdict": "Layak Pantau",
+      "pillars": {
+        "fundamental": 18,
+        "valuation": 25,
+        "catalyst": 25,
+        "risk": 20
+      },
+      "metrics": {
+        "pe": 7.51,
+        "pbv": 0.93,
+        "roe": 11.63,
+        "der": 0.39,
+        "dividendYield": 700.0
+      },
+      "redFlags": [],
+      "pros": [
+        "Valuasi P/E menarik (7.51x)",
+        "Dividen yield atraktif (700.0%)"
+      ],
+      "cons": [
+        "Tetap perhatikan sentimen makro dan jadwal rilis laporan keuangan"
+      ]
+    },
+    {
+      "code": "BBCA",
+      "name": "Bank Central Asia Tbk",
+      "sector": "Perbankan",
+      "price": 5975.0,
+      "fairValue": 6690.0,
+      "marginOfSafety": 10.7,
+      "score": 84,
+      "verdict": "Layak Pantau",
+      "pillars": {
+        "fundamental": 21,
+        "valuation": 18,
+        "catalyst": 25,
+        "risk": 20
+      },
+      "metrics": {
+        "pe": 12.21,
+        "pbv": 2.59,
+        "roe": 21.2,
+        "der": null,
+        "dividendYield": 645.0
+      },
+      "redFlags": [],
+      "pros": [
+        "Profitabilitas kuat (ROE 21.2%)",
+        "Dividen yield atraktif (645.0%)"
+      ],
+      "cons": [
+        "Tetap perhatikan sentimen makro dan jadwal rilis laporan keuangan"
+      ]
+    },
+    {
+      "code": "ADRO",
+      "name": "Alamtri Resources Indonesia Tbk",
+      "sector": "Energi",
+      "price": 2360.0,
+      "fairValue": 2640.0,
+      "marginOfSafety": 10.6,
+      "score": 84,
+      "verdict": "Layak Pantau",
+      "pillars": {
+        "fundamental": 22,
+        "valuation": 17,
+        "catalyst": 25,
+        "risk": 20
+      },
+      "metrics": {
+        "pe": 5.95,
+        "pbv": 13485.72,
+        "roe": 14.19,
+        "der": 0.33,
+        "dividendYield": 1461.0
+      },
+      "redFlags": [],
+      "pros": [
+        "Valuasi P/E menarik (5.95x)",
+        "Dividen yield atraktif (1461.0%)"
+      ],
+      "cons": [
+        "Tetap perhatikan sentimen makro dan jadwal rilis laporan keuangan"
+      ]
+    },
+    {
+      "code": "PGAS",
+      "name": "Perusahaan Gas Negara (Persero)",
+      "sector": "Energi",
+      "price": 1555.0,
+      "fairValue": 1740.0,
+      "marginOfSafety": 10.6,
+      "score": 84,
+      "verdict": "Layak Pantau",
+      "pillars": {
+        "fundamental": 22,
+        "valuation": 17,
+        "catalyst": 25,
+        "risk": 20
+      },
+      "metrics": {
+        "pe": 8.05,
+        "pbv": 13290.6,
+        "roe": 11.19,
+        "der": 0.28,
+        "dividendYield": 816.0
+      },
+      "redFlags": [],
+      "pros": [
+        "Valuasi P/E menarik (8.05x)",
+        "Dividen yield atraktif (816.0%)"
+      ],
+      "cons": [
+        "Tetap perhatikan sentimen makro dan jadwal rilis laporan keuangan"
+      ]
+    },
+    {
+      "code": "ITMG",
+      "name": "Indo Tambangraya Megah Tbk",
+      "sector": "Energi",
+      "price": 24875.0,
+      "fairValue": 27860.0,
+      "marginOfSafety": 10.7,
+      "score": 84,
+      "verdict": "Layak Pantau",
+      "pillars": {
+        "fundamental": 22,
+        "valuation": 17,
+        "catalyst": 25,
+        "risk": 20
+      },
+      "metrics": {
+        "pe": 7.21,
+        "pbv": 14014.08,
+        "roe": 11.95,
+        "der": 0.07,
+        "dividendYield": 693.0
+      },
+      "redFlags": [],
+      "pros": [
+        "Valuasi P/E menarik (7.21x)",
+        "Dividen yield atraktif (693.0%)"
+      ],
+      "cons": [
+        "Tetap perhatikan sentimen makro dan jadwal rilis laporan keuangan"
+      ]
+    },
+    {
+      "code": "AMRT",
+      "name": "Sumber Alfaria Trijaya Tbk",
+      "sector": "Ritel",
+      "price": 1000.0,
+      "fairValue": 1120.0,
+      "marginOfSafety": 10.7,
+      "score": 84,
+      "verdict": "Layak Pantau",
+      "pillars": {
+        "fundamental": 21,
+        "valuation": 18,
+        "catalyst": 25,
+        "risk": 20
+      },
+      "metrics": {
+        "pe": 11.8,
+        "pbv": 2.26,
+        "roe": 19.35,
+        "der": 0.1,
+        "dividendYield": 557.0
+      },
+      "redFlags": [],
+      "pros": [
+        "Profitabilitas kuat (ROE 19.35%)",
+        "Valuasi P/E menarik (11.8x)",
+        "Dividen yield atraktif (557.0%)"
+      ],
+      "cons": [
+        "Tetap perhatikan sentimen makro dan jadwal rilis laporan keuangan"
+      ]
+    },
+    {
+      "code": "MIKA",
+      "name": "Mitra Keluarga Karyasehat Tbk.",
+      "sector": "Kesehatan",
+      "price": 1350.0,
+      "fairValue": 1510.0,
+      "marginOfSafety": 10.6,
+      "score": 84,
+      "verdict": "Layak Pantau",
+      "pillars": {
+        "fundamental": 21,
+        "valuation": 18,
+        "catalyst": 25,
+        "risk": 20
+      },
+      "metrics": {
+        "pe": 13.09,
+        "pbv": 2.43,
+        "roe": 18.36,
+        "der": 0.0,
+        "dividendYield": 308.0
+      },
+      "redFlags": [],
+      "pros": [
+        "Profitabilitas kuat (ROE 18.36%)",
+        "Dividen yield atraktif (308.0%)"
+      ],
+      "cons": [
+        "Tetap perhatikan sentimen makro dan jadwal rilis laporan keuangan"
+      ]
+    },
+    {
+      "code": "ISAT",
+      "name": "Indosat Tbk",
+      "sector": "Telekomunikasi",
+      "price": 1340.0,
+      "fairValue": 1500.0,
+      "marginOfSafety": 10.7,
+      "score": 83,
+      "verdict": "Layak Pantau",
+      "pillars": {
+        "fundamental": 21,
+        "valuation": 25,
+        "catalyst": 25,
+        "risk": 12
+      },
+      "metrics": {
+        "pe": 6.31,
+        "pbv": 1.15,
+        "roe": 18.09,
+        "der": 1.72,
+        "dividendYield": 822.0
+      },
+      "redFlags": [
+        "DER tinggi (1.72x)"
+      ],
+      "pros": [
+        "Profitabilitas kuat (ROE 18.09%)",
+        "Valuasi P/E menarik (6.31x)",
+        "Dividen yield atraktif (822.0%)"
+      ],
+      "cons": [
+        "DER tinggi (1.72x)"
+      ]
+    },
+    {
+      "code": "MEDC",
+      "name": "Medco Energi Internasional Tbk.",
+      "sector": "Energi",
+      "price": 1125.0,
+      "fairValue": 1260.0,
+      "marginOfSafety": 10.7,
+      "score": 83,
+      "verdict": "Layak Pantau",
+      "pillars": {
+        "fundamental": 21,
+        "valuation": 17,
+        "catalyst": 25,
+        "risk": 20
+      },
+      "metrics": {
+        "pe": 4.87,
+        "pbv": 11968.09,
+        "roe": 17.43,
+        "der": 1.42,
+        "dividendYield": 579.0
+      },
+      "redFlags": [],
+      "pros": [
+        "Profitabilitas kuat (ROE 17.43%)",
+        "Valuasi P/E menarik (4.87x)",
+        "Dividen yield atraktif (579.0%)"
+      ],
+      "cons": [
+        "Tetap perhatikan sentimen makro dan jadwal rilis laporan keuangan"
+      ]
+    },
+    {
+      "code": "BMRI",
+      "name": "Bank Mandiri (Persero) Tbk",
+      "sector": "Perbankan",
+      "price": 3890.0,
+      "fairValue": 4360.0,
+      "marginOfSafety": 10.8,
+      "score": 82,
+      "verdict": "Layak Pantau",
+      "pillars": {
+        "fundamental": 17,
+        "valuation": 25,
+        "catalyst": 20,
+        "risk": 20
+      },
+      "metrics": {
+        "pe": 5.66,
+        "pbv": 1.23,
+        "roe": 21.76,
+        "der": null,
+        "dividendYield": 1444.0
+      },
+      "redFlags": [],
+      "pros": [
+        "Profitabilitas kuat (ROE 21.76%)",
+        "Valuasi P/E menarik (5.66x)",
+        "Dividen yield atraktif (1444.0%)"
+      ],
+      "cons": [
+        "Pertumbuhan pendapatan melambat (-10.3%)"
+      ]
+    },
+    {
+      "code": "UNVR",
+      "name": "Unilever Indonesia Tbk",
+      "sector": "Konsumer",
+      "price": 1415.0,
+      "fairValue": 1580.0,
+      "marginOfSafety": 10.4,
+      "score": 80,
+      "verdict": "Layak Pantau",
+      "pillars": {
+        "fundamental": 21,
+        "valuation": 14,
+        "catalyst": 25,
+        "risk": 20
+      },
+      "metrics": {
+        "pe": 15.26,
+        "pbv": 12.78,
+        "roe": 101.96,
+        "der": 0.13,
+        "dividendYield": 819.0
+      },
+      "redFlags": [],
+      "pros": [
+        "Profitabilitas kuat (ROE 101.96%)",
+        "Dividen yield atraktif (819.0%)"
+      ],
+      "cons": [
+        "Tetap perhatikan sentimen makro dan jadwal rilis laporan keuangan"
+      ]
+    },
+    {
+      "code": "TLKM",
+      "name": "Telkom Indonesia (Persero) Tbk.",
+      "sector": "Telekomunikasi",
+      "price": 2200.0,
+      "fairValue": 2460.0,
+      "marginOfSafety": 10.6,
+      "score": 79,
+      "verdict": "Layak Pantau",
+      "pillars": {
+        "fundamental": 21,
+        "valuation": 18,
+        "catalyst": 20,
+        "risk": 20
+      },
+      "metrics": {
+        "pe": 13.48,
+        "pbv": 1.77,
+        "roe": 16.3,
+        "der": 0.56,
+        "dividendYield": 1058.0
+      },
+      "redFlags": [],
+      "pros": [
+        "Profitabilitas kuat (ROE 16.3%)",
+        "Dividen yield atraktif (1058.0%)"
+      ],
+      "cons": [
+        "Tetap perhatikan sentimen makro dan jadwal rilis laporan keuangan"
+      ]
+    },
+    {
+      "code": "INCO",
+      "name": "Vale Indonesia Tbk.",
+      "sector": "Tambang",
+      "price": 3570.0,
+      "fairValue": 4000.0,
+      "marginOfSafety": 10.8,
+      "score": 78,
+      "verdict": "Layak Pantau",
+      "pillars": {
+        "fundamental": 19,
+        "valuation": 14,
+        "catalyst": 25,
+        "risk": 20
+      },
+      "metrics": {
+        "pe": 12.78,
+        "pbv": 13076.92,
+        "roe": 6.07,
+        "der": 0.07,
+        "dividendYield": 225.0
+      },
+      "redFlags": [],
+      "pros": [
+        "Dividen yield atraktif (225.0%)"
+      ],
+      "cons": [
+        "Tetap perhatikan sentimen makro dan jadwal rilis laporan keuangan"
+      ]
+    },
+    {
+      "code": "SMGR",
+      "name": "Semen Indonesia (Persero) Tbk.",
+      "sector": "Semen",
+      "price": 1430.0,
+      "fairValue": 1430.0,
+      "marginOfSafety": 0.0,
+      "score": 67,
+      "verdict": "Netral",
+      "pillars": {
+        "fundamental": 10,
+        "valuation": 22,
+        "catalyst": 20,
+        "risk": 15
+      },
+      "metrics": {
+        "pe": 15.89,
+        "pbv": 0.22,
+        "roe": 1.02,
+        "der": 0.16,
+        "dividendYield": 200.0
+      },
+      "redFlags": [
+        "ROE rendah (1.02%)"
+      ],
+      "pros": [
+        "Dividen yield atraktif (200.0%)"
+      ],
+      "cons": [
+        "ROE rendah (1.02%)"
+      ]
+    },
+    {
+      "code": "GOTO",
+      "name": "GoTo Gojek Tokopedia Tbk.",
+      "sector": "Teknologi",
+      "price": 24.0,
+      "fairValue": 20.0,
+      "marginOfSafety": -20.0,
+      "score": 62,
+      "verdict": "Netral",
+      "pillars": {
+        "fundamental": 14,
+        "valuation": 13,
+        "catalyst": 20,
+        "risk": 15
+      },
+      "metrics": {
+        "pe": 35.82,
+        "pbv": 0.78,
+        "roe": 1.23,
+        "der": 0.29,
+        "dividendYield": 0.0
+      },
+      "redFlags": [
+        "ROE rendah (1.23%)"
+      ],
+      "pros": [
+        "Likuiditas tinggi di indeks utama IDX"
+      ],
+      "cons": [
+        "Valuasi P/E relatif mahal (35.82x)",
+        "ROE rendah (1.23%)"
+      ]
+    },
+    {
+      "code": "EXCL",
+      "name": "XLSMART Telecom Sejahtera Tbk.",
+      "sector": "Telekomunikasi",
+      "price": 1855.0,
+      "fairValue": 1670.0,
+      "marginOfSafety": -11.1,
+      "score": 51,
+      "verdict": "Hati-hati",
+      "pillars": {
+        "fundamental": 10,
+        "valuation": 19,
+        "catalyst": 15,
+        "risk": 7
+      },
+      "metrics": {
+        "pe": null,
+        "pbv": 1.19,
+        "roe": -11.33,
+        "der": 2.2,
+        "dividendYield": 0.0
+      },
+      "redFlags": [
+        "DER tinggi (2.2x)",
+        "ROE rendah (-11.33%)"
+      ],
+      "pros": [
+        "Likuiditas tinggi di indeks utama IDX"
+      ],
+      "cons": [
+        "DER tinggi (2.2x)",
+        "ROE rendah (-11.33%)"
+      ]
+    }
+  ]
+}
