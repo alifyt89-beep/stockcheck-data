@@ -1,139 +1,195 @@
 import json
+import time
 from datetime import datetime, timezone
 import yfinance as yf
 
-# Daftar 25 emiten IDX populer (kode ticker tanpa .JK)
+# Daftar emiten: (ticker_display, yfinance_symbol, market, currency, sector, sectorGroup)
 TICKERS = [
-    ("BBCA", "Perbankan"), ("BBRI", "Perbankan"), ("BMRI", "Perbankan"), ("BBNI", "Perbankan"),
-    ("BRIS", "Perbankan"), ("TLKM", "Telekomunikasi"), ("EXCL", "Telekomunikasi"),
-    ("ISAT", "Telekomunikasi"), ("ASII", "Otomotif & Konglomerasi"), ("ADRO", "Energi"),
-    ("PTBA", "Energi"), ("PGAS", "Energi"), ("ITMG", "Energi"), ("MEDC", "Energi"),
-    ("ICBP", "Konsumer"), ("INDF", "Konsumer"), ("UNVR", "Konsumer"), ("AMRT", "Ritel"),
-    ("KLBF", "Kesehatan"), ("MIKA", "Kesehatan"), ("ANTM", "Tambang"), ("INCO", "Tambang"),
-    ("CPIN", "Poultry"), ("SMGR", "Semen"), ("GOTO", "Teknologi")
+    # --- 25 Emiten IDX Populer ---
+    ("BBCA", "BBCA.JK", "IDX", "IDR", "Bank", "Bank"),
+    ("BBRI", "BBRI.JK", "IDX", "IDR", "Bank", "Bank"),
+    ("BMRI", "BMRI.JK", "IDX", "IDR", "Bank", "Bank"),
+    ("BBNI", "BBNI.JK", "IDX", "IDR", "Bank", "Bank"),
+    ("BRIS", "BRIS.JK", "IDX", "IDR", "Bank", "Bank"),
+    ("TLKM", "TLKM.JK", "IDX", "IDR", "Telko & Tech", "Telko/Tech"),
+    ("ISAT", "ISAT.JK", "IDX", "IDR", "Telko & Tech", "Telko/Tech"),
+    ("EXCL", "EXCL.JK", "IDX", "IDR", "Telko & Tech", "Telko/Tech"),
+    ("GOTO", "GOTO.JK", "IDX", "IDR", "Telko & Tech", "Telko/Tech"),
+    ("ADRO", "ADRO.JK", "IDX", "IDR", "Energi & Tambang", "Energi/Tambang"),
+    ("PTBA", "PTBA.JK", "IDX", "IDR", "Energi & Tambang", "Energi/Tambang"),
+    ("ITMG", "ITMG.JK", "IDX", "IDR", "Energi & Tambang", "Energi/Tambang"),
+    ("PGAS", "PGAS.JK", "IDX", "IDR", "Energi & Tambang", "Energi/Tambang"),
+    ("ANTM", "ANTM.JK", "IDX", "IDR", "Energi & Tambang", "Energi/Tambang"),
+    ("MDKA", "MDKA.JK", "IDX", "IDR", "Energi & Tambang", "Energi/Tambang"),
+    ("INCO", "INCO.JK", "IDX", "IDR", "Energi & Tambang", "Energi/Tambang"),
+    ("ASII", "ASII.JK", "IDX", "IDR", "Otomotif", "Lainnya"),
+    ("ICBP", "ICBP.JK", "IDX", "IDR", "Consumer", "Consumer"),
+    ("INDF", "INDF.JK", "IDX", "IDR", "Consumer", "Consumer"),
+    ("UNVR", "UNVR.JK", "IDX", "IDR", "Consumer", "Consumer"),
+    ("AMRT", "AMRT.JK", "IDX", "IDR", "Ritel", "Consumer"),
+    ("KLBF", "KLBF.JK", "IDX", "IDR", "Kesehatan", "Lainnya"),
+    ("MIKA", "MIKA.JK", "IDX", "IDR", "Kesehatan", "Lainnya"),
+    ("JSMR", "JSMR.JK", "IDX", "IDR", "Infrastruktur", "Lainnya"),
+    ("SMGR", "SMGR.JK", "IDX", "IDR", "Semen", "Lainnya"),
+
+    # --- 10 Saham US Populer ---
+    ("AAPL", "AAPL", "US", "USD", "Technology", "Telko/Tech"),
+    ("MSFT", "MSFT", "US", "USD", "Technology", "Telko/Tech"),
+    ("NVDA", "NVDA", "US", "USD", "Semiconductor", "Telko/Tech"),
+    ("GOOGL", "GOOGL", "US", "USD", "Technology", "Telko/Tech"),
+    ("AMZN", "AMZN", "US", "USD", "Consumer & Cloud", "Consumer"),
+    ("META", "META", "US", "USD", "Technology", "Telko/Tech"),
+    ("TSLA", "TSLA", "US", "USD", "Automotive & AI", "Lainnya"),
+    ("BRK-B", "BRK-B", "US", "USD", "Financials", "Bank"),
+    ("JPM", "JPM", "US", "USD", "Bank", "Bank"),
+    ("KO", "KO", "US", "USD", "Consumer", "Consumer"),
 ]
 
-def safe_num(val, default=None):
+def safe_num(val, decimals=2, default=None):
     try:
-        return round(float(val), 2) if val is not None else default
+        if val is None:
+            return default
+        n = float(val)
+        return round(n, decimals)
     except (TypeError, ValueError):
         return default
 
-def analyze_stock(code: str, sector: str):
-    ticker = yf.Ticker(f"{code}.JK")
+def clamp(val, low=0, high=100):
+    return max(low, min(high, round(val)))
+
+def analyze_stock(code, yf_symbol, market, currency, sector, sector_group):
+    ticker = yf.Ticker(yf_symbol)
     info = ticker.info or {}
 
-    price = safe_num(info.get("currentPrice") or info.get("regularMarketPrice"), 0)
-    pe = safe_num(info.get("trailingPE"))
-    pbv = safe_num(info.get("priceToBook"))
-    roe = safe_num((info.get("returnOnEquity") or 0) * 100) if info.get("returnOnEquity") is not None else None
-    der = safe_num((info.get("debtToEquity") or 0) / 100) if info.get("debtToEquity") is not None else None
-    div_yield = safe_num((info.get("dividendYield") or 0) * 100) if info.get("dividendYield") is not None else 0
-    rev_growth = safe_num((info.get("revenueGrowth") or 0) * 100) if info.get("revenueGrowth") is not None else None
+    price = safe_num(info.get("currentPrice") or info.get("regularMarketPrice"), 2, 0)
+    pe = safe_num(info.get("trailingPE"), 1)
+    pbv = safe_num(info.get("priceToBook"), 2)
+    roe = safe_num((info.get("returnOnEquity") or 0) * 100, 1) if info.get("returnOnEquity") is not None else None
+    der = safe_num((info.get("debtToEquity") or 0) / 100, 2) if info.get("debtToEquity") is not None else None
+    div_yield = safe_num((info.get("dividendYield") or 0) * 100, 2, 0.0) if info.get("dividendYield") is not None else 0.0
+    rev_growth = safe_num((info.get("revenueGrowth") or 0) * 100, 1) if info.get("revenueGrowth") is not None else None
 
-    # --- Perhitungan Skor 4 Pilar (0-25 per pilar, total 0-100) ---
-    fundamental = 15
+    # --- Perhitungan Skor 4 Pilar (0-100 per pilar) ---
+    fundamental = 60
     if roe is not None:
-        if roe >= 15: fundamental += 6
-        elif roe >= 10: fundamental += 3
-        elif roe < 5: fundamental -= 5
+        if roe >= 20: fundamental += 28
+        elif roe >= 14: fundamental += 18
+        elif roe >= 8: fundamental += 8
+        elif roe < 5: fundamental -= 18
     if rev_growth is not None:
-        if rev_growth >= 10: fundamental += 4
-        elif rev_growth < 0: fundamental -= 4
-    fundamental = max(0, min(25, fundamental))
+        if rev_growth >= 15: fundamental += 12
+        elif rev_growth >= 5: fundamental += 6
+        elif rev_growth < 0: fundamental -= 12
+    fundamental = clamp(fundamental)
 
-    valuation = 15
+    valuasi = 60
     if pe is not None:
-        if 0 < pe <= 10: valuation += 6
-        elif 10 < pe <= 16: valuation += 3
-        elif pe > 25 or pe < 0: valuation -= 6
+        if 0 < pe <= 12: valuasi += 24
+        elif 12 < pe <= 20: valuasi += 12
+        elif pe > 35 or pe < 0: valuasi -= 20
     if pbv is not None:
-        if 0 < pbv <= 1.5: valuation += 4
-        elif pbv > 4: valuation -= 4
-    valuation = max(0, min(25, valuation))
+        if 0 < pbv <= 1.5: valuasi += 16
+        elif pbv > 6 and market == "IDX": valuasi -= 12
+    valuasi = clamp(valuasi)
 
-    catalyst = 15
-    if div_yield >= 4: catalyst += 5
-    elif div_yield >= 2: catalyst += 2
-    if rev_growth is not None and rev_growth >= 5: catalyst += 5
-    catalyst = max(0, min(25, catalyst))
+    katalis = 65
+    if div_yield >= 4: katalis += 18
+    elif div_yield >= 1.5: katalis += 8
+    if rev_growth is not None and rev_growth >= 10: katalis += 15
+    elif rev_growth is not None and rev_growth < 0: katalis -= 12
+    katalis = clamp(katalis)
 
-    risk = 20
+    likuiditas = 92 if market == "US" else 82
     red_flags = []
-    if der is not None and der > 1.5 and sector != "Perbankan":
-        risk -= 8
-        red_flags.append(f"DER tinggi ({der}x)")
+    if der is not None and der > 1.8 and sector_group != "Bank":
+        red_flags.append(f"DER Tinggi ({der}x)")
+        fundamental = clamp(fundamental - 8)
     if pe is not None and pe < 0:
-        risk -= 10
-        red_flags.append("Laba negatif (P/E minus)")
+        red_flags.append("Rugi Bersih")
+        fundamental = clamp(fundamental - 12)
     if roe is not None and roe < 5:
-        risk -= 5
-        red_flags.append(f"ROE rendah ({roe}%)")
-    risk = max(0, min(25, risk))
+        red_flags.append("ROE Rendah")
 
-    total_score = fundamental + valuation + catalyst + risk
+    # Bobot sesuai metodologi StockCheck v3: 35% Fundamental, 30% Valuasi, 20% Katalis, 15% Likuiditas
+    total_score = clamp(
+        (fundamental * 0.35) + (valuasi * 0.30) + (katalis * 0.20) + (likuiditas * 0.15)
+    )
 
-    if total_score >= 75:
+    if total_score >= 76:
         verdict = "Layak Pantau"
-    elif total_score >= 55:
+    elif total_score >= 62:
         verdict = "Netral"
-    else:
+    elif total_score >= 50:
         verdict = "Hati-hati"
+    else:
+        verdict = "Mahal"
+
+    # Estimasi nilai wajar konservatif berbasis skor
+    mult = 1.15 if total_score >= 76 else (1.03 if total_score >= 62 else 0.92)
+    fair_value = round(price * mult, 2) if currency == "USD" else round(price * mult, -1)
+    mos = round(((fair_value - price) / fair_value) * 100, 1) if fair_value else 0.0
 
     pros, cons = [], []
-    if roe and roe >= 15: pros.append(f"Profitabilitas kuat (ROE {roe}%)")
-    if pe and 0 < pe <= 12: pros.append(f"Valuasi P/E menarik ({pe}x)")
-    if div_yield >= 3: pros.append(f"Dividen yield atraktif ({div_yield}%)")
-    if not pros: pros.append("Likuiditas tinggi di indeks utama IDX")
+    if roe is not None and roe >= 15: pros.append(f"Profitabilitas kuat (ROE {roe}%)")
+    if pe is not None and 0 < pe <= 14: pros.append(f"Valuasi P/E menarik ({pe}x)")
+    if div_yield >= 3: pros.append(f"Dividend yield atraktif ({div_yield}%)")
+    if market == "US": pros.append("Akses pasar global dengan likuiditas tinggi")
+    if not pros: pros.append("Likuiditas tinggi di indeks utama")
 
-    if pe and pe > 22: cons.append(f"Valuasi P/E relatif mahal ({pe}x)")
+    if pe is not None and pe > 28: cons.append(f"Valuasi P/E relatif premium ({pe}x)")
     if rev_growth is not None and rev_growth < 0: cons.append(f"Pertumbuhan pendapatan melambat ({rev_growth}%)")
     if red_flags: cons.extend(red_flags)
-    if not cons: cons.append("Tetap perhatikan sentimen makro dan jadwal rilis laporan keuangan")
-
-    # Estimasi nilai wajar sederhana berbasis PBV/PE konservatif
-    fair_value = round(price * (1.12 if total_score >= 75 else 1.0 if total_score >= 55 else 0.9), -1) if price else 0
-    mos = round(((fair_value - price) / fair_value) * 100, 1) if fair_value else 0
+    if not cons: cons.append("Perhatikan sentimen makro dan jadwal laporan keuangan")
 
     return {
         "code": code,
         "name": info.get("shortName") or info.get("longName") or code,
+        "market": market,
+        "currency": currency,
         "sector": sector,
+        "sectorGroup": sector_group,
         "price": price,
         "fairValue": fair_value,
-        "marginOfSafety": mos,
+        "mos": mos,
         "score": total_score,
         "verdict": verdict,
         "pillars": {
             "fundamental": fundamental,
-            "valuation": valuation,
-            "catalyst": catalyst,
-            "risk": risk
+            "valuasi": valuasi,
+            "katalis": katalis,
+            "likuiditas": likuiditas
         },
         "metrics": {
             "pe": pe,
             "pbv": pbv,
-            "roe": roe,
             "der": der,
-            "dividendYield": div_yield
+            "roe": roe,
+            "divYield": div_yield
         },
-        "redFlags": red_flags,
+        "redFlag": red_flags[0] if red_flags else None,
         "pros": pros,
         "cons": cons
     }
 
 def main():
     results = []
-    for code, sector in TICKERS:
+    for item in TICKERS:
+        code, yf_symbol, market, currency, sector, sector_group = item
         try:
-            print(f"Fetching {code}...")
-            results.append(analyze_stock(code, sector))
+            print(f"[{market}] Fetching {yf_symbol}...")
+            data = analyze_stock(code, yf_symbol, market, currency, sector, sector_group)
+            if data["price"] and data["price"] > 0:
+                results.append(data)
+            else:
+                print(f"  -> Skip {yf_symbol} (harga kosong)")
         except Exception as e:
-            print(f"Gagal mengambil {code}: {e}")
+            print(f"  -> Gagal mengambil {yf_symbol}: {e}")
+        time.sleep(0.3)  # Jeda singkat hindari rate limit yfinance
 
     payload = {
-        "schema_version": "1.0",
-        "updated_at": datetime.now(timezone.utc).isoformat(),
+        "schema_version": "1.1.0",
+        "updated_at": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
+        "source_label": "GitHub Actions (IDX + US)",
         "total_stocks": len(results),
         "stocks": sorted(results, key=lambda x: x["score"], reverse=True)
     }
@@ -141,7 +197,7 @@ def main():
     with open("stocks_analyzed.json", "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, indent=2)
 
-    print(f"Selesai! {len(results)} emiten tersimpan di stocks_analyzed.json")
+    print(f"Selesai! {len(results)} emiten (IDX + US) tersimpan di stocks_analyzed.json")
 
 if __name__ == "__main__":
     main()
