@@ -1,6 +1,6 @@
 {
-  "schema_version": "1.1.0",
-  "updated_at": "2026-12-18",
+  "schema_version": "1.2.0",
+  "updated_at": "2026-12-19",
   "source_label": "GitHub Actions (IDX + US)",
   "total_stocks": 35,
   "stocks": [
@@ -28,6 +28,16 @@
         "der": 0.17,
         "roe": 24.9,
         "divYield": 394.0
+      },
+      "advanced": {
+        "cfoVsNiStatus": "Data Belum Lengkap",
+        "cfoRatio": null,
+        "interestCoverage": 13.2,
+        "interestCoverageLabel": "13.2x",
+        "grossMargin": 22.4,
+        "netMargin": 12.8,
+        "revGrowth": 21.1,
+        "infoUrl": "https://www.idx.co.id/id/perusahaan-tercatat/profil-perusahaan-tercatat/PTBA"
       },
       "redFlag": null,
       "pros": [
@@ -58,16 +68,26 @@
         "likuiditas": 82
       },
       "metrics": {
-        "pe": 7.0,
+        "pe": 6.8,
         "pbv": 1.56,
         "der": 0.16,
         "roe": 28.7,
         "divYield": 830.0
       },
+      "advanced": {
+        "cfoVsNiStatus": "Data Belum Lengkap",
+        "cfoRatio": null,
+        "interestCoverage": 88.9,
+        "interestCoverageLabel": "88.9x",
+        "grossMargin": 19.1,
+        "netMargin": 10.0,
+        "revGrowth": 98.1,
+        "infoUrl": "https://www.idx.co.id/id/perusahaan-tercatat/profil-perusahaan-tercatat/ANTM"
+      },
       "redFlag": null,
       "pros": [
         "Profitabilitas kuat (ROE 28.7%)",
-        "Valuasi P/E menarik (7.0x)",
+        "Valuasi P/E menarik (6.8x)",
         "Dividend yield atraktif (830.0%)"
       ],
       "cons": [
@@ -99,6 +119,16 @@
         "roe": 15.8,
         "divYield": 312.0
       },
+      "advanced": {
+        "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
+        "cfoRatio": 1.87,
+        "interestCoverage": null,
+        "interestCoverageLabel": "N/A (Sektor Bank)",
+        "grossMargin": 0.0,
+        "netMargin": 31.3,
+        "revGrowth": 11.3,
+        "infoUrl": "https://www.idx.co.id/id/perusahaan-tercatat/profil-perusahaan-tercatat/BRIS"
+      },
       "redFlag": null,
       "pros": [
         "Profitabilitas kuat (ROE 15.8%)",
@@ -128,15 +158,25 @@
         "likuiditas": 82
       },
       "metrics": {
-        "pe": 9.5,
+        "pe": 9.4,
         "pbv": 1.42,
         "der": 0.65,
         "roe": 13.5,
         "divYield": 397.0
       },
+      "advanced": {
+        "cfoVsNiStatus": "Data Belum Lengkap",
+        "cfoRatio": null,
+        "interestCoverage": 7.4,
+        "interestCoverageLabel": "7.4x",
+        "grossMargin": 34.2,
+        "netMargin": 10.0,
+        "revGrowth": 21.0,
+        "infoUrl": "https://www.idx.co.id/id/perusahaan-tercatat/profil-perusahaan-tercatat/ICBP"
+      },
       "redFlag": null,
       "pros": [
-        "Valuasi P/E menarik (9.5x)",
+        "Valuasi P/E menarik (9.4x)",
         "Dividend yield atraktif (397.0%)"
       ],
       "cons": [
@@ -168,6 +208,16 @@
         "roe": 13.1,
         "divYield": 410.0
       },
+      "advanced": {
+        "cfoVsNiStatus": "Data Belum Lengkap",
+        "cfoRatio": null,
+        "interestCoverage": 5.8,
+        "interestCoverageLabel": "5.8x",
+        "grossMargin": 33.2,
+        "netMargin": 8.0,
+        "revGrowth": 15.5,
+        "infoUrl": "https://www.idx.co.id/id/perusahaan-tercatat/profil-perusahaan-tercatat/INDF"
+      },
       "redFlag": null,
       "pros": [
         "Valuasi P/E menarik (6.1x)",
@@ -184,8 +234,8 @@
       "currency": "USD",
       "sector": "Semiconductor",
       "sectorGroup": "Telko/Tech",
-      "price": 137.79,
-      "fairValue": 158.46,
+      "price": 141.22,
+      "fairValue": 162.4,
       "mos": 13.0,
       "score": 90,
       "verdict": "Layak Pantau",
@@ -196,11 +246,21 @@
         "likuiditas": 92
       },
       "metrics": {
-        "pe": 14.8,
-        "pbv": 12.43,
+        "pe": 15.2,
+        "pbv": 12.74,
         "der": 0.15,
         "roe": 117.4,
         "divYield": 73.0
+      },
+      "advanced": {
+        "cfoVsNiStatus": "Cukup (CFO 70–99% Laba)",
+        "cfoRatio": 0.86,
+        "interestCoverage": 503.4,
+        "interestCoverageLabel": "503.4x",
+        "grossMargin": 74.9,
+        "netMargin": 62.5,
+        "revGrowth": 103.2,
+        "infoUrl": "https://finance.yahoo.com/quote/NVDA/financials/"
       },
       "redFlag": null,
       "pros": [
@@ -219,8 +279,8 @@
       "currency": "USD",
       "sector": "Technology",
       "sectorGroup": "Telko/Tech",
-      "price": 281.85,
-      "fairValue": 324.13,
+      "price": 282.49,
+      "fairValue": 324.86,
       "mos": 13.0,
       "score": 90,
       "verdict": "Layak Pantau",
@@ -231,11 +291,21 @@
         "likuiditas": 92
       },
       "metrics": {
-        "pe": 14.7,
-        "pbv": 5.25,
+        "pe": 14.8,
+        "pbv": 5.27,
         "der": 0.22,
         "roe": 44.3,
         "divYield": 31.0
+      },
+      "advanced": {
+        "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
+        "cfoRatio": 1.25,
+        "interestCoverage": 175.3,
+        "interestCoverageLabel": "175.3x",
+        "grossMargin": 60.9,
+        "netMargin": 50.0,
+        "revGrowth": 24.7,
+        "infoUrl": "https://finance.yahoo.com/quote/GOOGL/financials/"
       },
       "redFlag": null,
       "pros": [
@@ -266,16 +336,26 @@
         "likuiditas": 82
       },
       "metrics": {
-        "pe": 7.2,
+        "pe": 6.8,
         "pbv": 1.35,
         "der": null,
         "roe": 18.7,
         "divYield": 1462.0
       },
+      "advanced": {
+        "cfoVsNiStatus": "Waspada (CFO < Laba)",
+        "cfoRatio": 0.26,
+        "interestCoverage": null,
+        "interestCoverageLabel": "N/A (Sektor Bank)",
+        "grossMargin": 0.0,
+        "netMargin": 42.8,
+        "revGrowth": 5.0,
+        "infoUrl": "https://www.idx.co.id/id/perusahaan-tercatat/profil-perusahaan-tercatat/BBRI"
+      },
       "redFlag": null,
       "pros": [
         "Profitabilitas kuat (ROE 18.7%)",
-        "Valuasi P/E menarik (7.2x)",
+        "Valuasi P/E menarik (6.8x)",
         "Dividend yield atraktif (1462.0%)"
       ],
       "cons": [
@@ -301,15 +381,25 @@
         "likuiditas": 82
       },
       "metrics": {
-        "pe": 5.9,
+        "pe": 5.7,
         "pbv": 0.73,
         "der": null,
         "roe": 12.2,
         "divYield": 1092.0
       },
+      "advanced": {
+        "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
+        "cfoRatio": 5.14,
+        "interestCoverage": null,
+        "interestCoverageLabel": "N/A (Sektor Bank)",
+        "grossMargin": 0.0,
+        "netMargin": 39.3,
+        "revGrowth": 12.4,
+        "infoUrl": "https://www.idx.co.id/id/perusahaan-tercatat/profil-perusahaan-tercatat/BBNI"
+      },
       "redFlag": null,
       "pros": [
-        "Valuasi P/E menarik (5.9x)",
+        "Valuasi P/E menarik (5.7x)",
         "Dividend yield atraktif (1092.0%)"
       ],
       "cons": [
@@ -340,6 +430,16 @@
         "der": 1.72,
         "roe": 18.1,
         "divYield": 822.0
+      },
+      "advanced": {
+        "cfoVsNiStatus": "Data Belum Lengkap",
+        "cfoRatio": null,
+        "interestCoverage": 2.7,
+        "interestCoverageLabel": "2.7x",
+        "grossMargin": 54.2,
+        "netMargin": 11.2,
+        "revGrowth": 7.4,
+        "infoUrl": "https://www.idx.co.id/id/perusahaan-tercatat/profil-perusahaan-tercatat/ISAT"
       },
       "redFlag": null,
       "pros": [
@@ -376,6 +476,16 @@
         "roe": 15.1,
         "divYield": 274.0
       },
+      "advanced": {
+        "cfoVsNiStatus": "Data Belum Lengkap",
+        "cfoRatio": null,
+        "interestCoverage": 128.9,
+        "interestCoverageLabel": "128.9x",
+        "grossMargin": 37.0,
+        "netMargin": 9.8,
+        "revGrowth": 6.6,
+        "infoUrl": "https://www.idx.co.id/id/perusahaan-tercatat/profil-perusahaan-tercatat/KLBF"
+      },
       "redFlag": null,
       "pros": [
         "Profitabilitas kuat (ROE 15.1%)",
@@ -393,8 +503,8 @@
       "currency": "USD",
       "sector": "Technology",
       "sectorGroup": "Telko/Tech",
-      "price": 449.97,
-      "fairValue": 517.47,
+      "price": 452.15,
+      "fairValue": 519.97,
       "mos": 13.0,
       "score": 86,
       "verdict": "Layak Pantau",
@@ -405,11 +515,21 @@
         "likuiditas": 92
       },
       "metrics": {
-        "pe": 23.5,
-        "pbv": 7.1,
+        "pe": 23.6,
+        "pbv": 7.14,
         "der": 0.28,
         "roe": 34.2,
         "divYield": 89.0
+      },
+      "advanced": {
+        "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
+        "cfoRatio": 1.37,
+        "interestCoverage": 50.9,
+        "interestCoverageLabel": "50.9x",
+        "grossMargin": 67.7,
+        "netMargin": 41.2,
+        "revGrowth": 18.8,
+        "infoUrl": "https://finance.yahoo.com/quote/MSFT/financials/"
       },
       "redFlag": null,
       "pros": [
@@ -428,8 +548,8 @@
       "currency": "USD",
       "sector": "Technology",
       "sectorGroup": "Telko/Tech",
-      "price": 713.03,
-      "fairValue": 819.98,
+      "price": 712.46,
+      "fairValue": 819.33,
       "mos": 13.0,
       "score": 86,
       "verdict": "Layak Pantau",
@@ -445,6 +565,16 @@
         "der": 0.42,
         "roe": 32.3,
         "divYield": 30.0
+      },
+      "advanced": {
+        "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
+        "cfoRatio": 1.92,
+        "interestCoverage": 71.5,
+        "interestCoverageLabel": "71.5x",
+        "grossMargin": 81.0,
+        "netMargin": 31.1,
+        "revGrowth": 26.1,
+        "infoUrl": "https://finance.yahoo.com/quote/META/financials/"
       },
       "redFlag": null,
       "pros": [
@@ -481,6 +611,16 @@
         "roe": 14.2,
         "divYield": 1461.0
       },
+      "advanced": {
+        "cfoVsNiStatus": "Data Belum Lengkap",
+        "cfoRatio": null,
+        "interestCoverage": 44.8,
+        "interestCoverageLabel": "44.8x",
+        "grossMargin": 39.1,
+        "netMargin": 27.3,
+        "revGrowth": 84.0,
+        "infoUrl": "https://www.idx.co.id/id/perusahaan-tercatat/profil-perusahaan-tercatat/ADRO"
+      },
       "redFlag": null,
       "pros": [
         "Valuasi P/E menarik (6.0x)",
@@ -515,6 +655,16 @@
         "roe": 11.6,
         "divYield": 700.0
       },
+      "advanced": {
+        "cfoVsNiStatus": "Data Belum Lengkap",
+        "cfoRatio": null,
+        "interestCoverage": 10.4,
+        "interestCoverageLabel": "10.4x",
+        "grossMargin": 19.2,
+        "netMargin": 9.2,
+        "revGrowth": 6.4,
+        "infoUrl": "https://www.idx.co.id/id/perusahaan-tercatat/profil-perusahaan-tercatat/ASII"
+      },
       "redFlag": null,
       "pros": [
         "Valuasi P/E menarik (7.5x)",
@@ -531,8 +681,8 @@
       "currency": "USD",
       "sector": "Bank",
       "sectorGroup": "Bank",
-      "price": 306.21,
-      "fairValue": 352.14,
+      "price": 304.23,
+      "fairValue": 349.86,
       "mos": 13.0,
       "score": 84,
       "verdict": "Layak Pantau",
@@ -544,10 +694,20 @@
       },
       "metrics": {
         "pe": 12.8,
-        "pbv": 2.31,
+        "pbv": 2.3,
         "der": null,
         "roe": 18.0,
         "divYield": 219.0
+      },
+      "advanced": {
+        "cfoVsNiStatus": "Arus Kas Negatif",
+        "cfoRatio": -2.59,
+        "interestCoverage": null,
+        "interestCoverageLabel": "N/A (Sektor Bank)",
+        "grossMargin": 0.0,
+        "netMargin": 34.6,
+        "revGrowth": 10.2,
+        "infoUrl": "https://finance.yahoo.com/quote/JPM/financials/"
       },
       "redFlag": null,
       "pros": [
@@ -585,6 +745,16 @@
         "roe": 21.2,
         "divYield": 645.0
       },
+      "advanced": {
+        "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
+        "cfoRatio": 1.35,
+        "interestCoverage": null,
+        "interestCoverageLabel": "N/A (Sektor Bank)",
+        "grossMargin": 0.0,
+        "netMargin": 53.3,
+        "revGrowth": 7.7,
+        "infoUrl": "https://www.idx.co.id/id/perusahaan-tercatat/profil-perusahaan-tercatat/BBCA"
+      },
       "redFlag": null,
       "pros": [
         "Profitabilitas kuat (ROE 21.2%)",
@@ -620,6 +790,16 @@
         "roe": 21.8,
         "divYield": 1444.0
       },
+      "advanced": {
+        "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
+        "cfoRatio": 3.67,
+        "interestCoverage": null,
+        "interestCoverageLabel": "N/A (Sektor Bank)",
+        "grossMargin": 0.0,
+        "netMargin": 45.8,
+        "revGrowth": -10.3,
+        "infoUrl": "https://www.idx.co.id/id/perusahaan-tercatat/profil-perusahaan-tercatat/BMRI"
+      },
       "redFlag": null,
       "pros": [
         "Profitabilitas kuat (ROE 21.8%)",
@@ -649,16 +829,26 @@
         "likuiditas": 82
       },
       "metrics": {
-        "pe": 11.8,
+        "pe": 11.9,
         "pbv": 2.26,
         "der": 0.1,
         "roe": 19.4,
         "divYield": 557.0
       },
+      "advanced": {
+        "cfoVsNiStatus": "Data Belum Lengkap",
+        "cfoRatio": null,
+        "interestCoverage": 23.5,
+        "interestCoverageLabel": "23.5x",
+        "grossMargin": 22.2,
+        "netMargin": 2.6,
+        "revGrowth": 8.7,
+        "infoUrl": "https://www.idx.co.id/id/perusahaan-tercatat/profil-perusahaan-tercatat/AMRT"
+      },
       "redFlag": null,
       "pros": [
         "Profitabilitas kuat (ROE 19.4%)",
-        "Valuasi P/E menarik (11.8x)",
+        "Valuasi P/E menarik (11.9x)",
         "Dividend yield atraktif (557.0%)"
       ],
       "cons": [
@@ -689,6 +879,16 @@
         "der": 1.21,
         "roe": 7.9,
         "divYield": 564.0
+      },
+      "advanced": {
+        "cfoVsNiStatus": "Data Belum Lengkap",
+        "cfoRatio": null,
+        "interestCoverage": 2.6,
+        "interestCoverageLabel": "2.6x",
+        "grossMargin": 43.2,
+        "netMargin": 12.1,
+        "revGrowth": 8.1,
+        "infoUrl": "https://www.idx.co.id/id/perusahaan-tercatat/profil-perusahaan-tercatat/JSMR"
       },
       "redFlag": null,
       "pros": [
@@ -724,6 +924,16 @@
         "roe": 11.9,
         "divYield": 693.0
       },
+      "advanced": {
+        "cfoVsNiStatus": "Data Belum Lengkap",
+        "cfoRatio": null,
+        "interestCoverage": 29.5,
+        "interestCoverageLabel": "29.5x",
+        "grossMargin": 28.6,
+        "netMargin": 10.6,
+        "revGrowth": 33.6,
+        "infoUrl": "https://www.idx.co.id/id/perusahaan-tercatat/profil-perusahaan-tercatat/ITMG"
+      },
       "redFlag": null,
       "pros": [
         "Valuasi P/E menarik (7.2x)",
@@ -740,8 +950,8 @@
       "currency": "USD",
       "sector": "Consumer & Cloud",
       "sectorGroup": "Consumer",
-      "price": 265.99,
-      "fairValue": 305.89,
+      "price": 264.38,
+      "fairValue": 304.04,
       "mos": 13.0,
       "score": 81,
       "verdict": "Layak Pantau",
@@ -752,11 +962,21 @@
         "likuiditas": 92
       },
       "metrics": {
-        "pe": 21.5,
-        "pbv": 4.69,
+        "pe": 21.4,
+        "pbv": 4.66,
         "der": 0.5,
         "roe": 27.4,
         "divYield": 0.0
+      },
+      "advanced": {
+        "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
+        "cfoRatio": 1.8,
+        "interestCoverage": 35.2,
+        "interestCoverageLabel": "35.2x",
+        "grossMargin": 51.4,
+        "netMargin": 16.9,
+        "revGrowth": 12.1,
+        "infoUrl": "https://finance.yahoo.com/quote/AMZN/financials/"
       },
       "redFlag": null,
       "pros": [
@@ -774,8 +994,8 @@
       "currency": "USD",
       "sector": "Consumer",
       "sectorGroup": "Consumer",
-      "price": 94.14,
-      "fairValue": 108.26,
+      "price": 93.38,
+      "fairValue": 107.39,
       "mos": 13.0,
       "score": 81,
       "verdict": "Layak Pantau",
@@ -786,11 +1006,21 @@
         "likuiditas": 92
       },
       "metrics": {
-        "pe": 27.6,
-        "pbv": 10.84,
+        "pe": 27.4,
+        "pbv": 10.75,
         "der": 1.07,
         "roe": 40.6,
         "divYield": 228.0
+      },
+      "advanced": {
+        "cfoVsNiStatus": "Waspada (CFO < Laba)",
+        "cfoRatio": 0.57,
+        "interestCoverage": 9.0,
+        "interestCoverageLabel": "9.0x",
+        "grossMargin": 62.3,
+        "netMargin": 28.7,
+        "revGrowth": 7.4,
+        "infoUrl": "https://finance.yahoo.com/quote/KO/financials/"
       },
       "redFlag": null,
       "pros": [
@@ -827,6 +1057,16 @@
         "roe": 102.0,
         "divYield": 819.0
       },
+      "advanced": {
+        "cfoVsNiStatus": "Data Belum Lengkap",
+        "cfoRatio": null,
+        "interestCoverage": 38.9,
+        "interestCoverageLabel": "38.9x",
+        "grossMargin": 44.2,
+        "netMargin": 25.3,
+        "revGrowth": 7.4,
+        "infoUrl": "https://www.idx.co.id/id/perusahaan-tercatat/profil-perusahaan-tercatat/UNVR"
+      },
       "redFlag": null,
       "pros": [
         "Profitabilitas kuat (ROE 102.0%)",
@@ -860,6 +1100,16 @@
         "der": 0.0,
         "roe": 18.4,
         "divYield": 308.0
+      },
+      "advanced": {
+        "cfoVsNiStatus": "Data Belum Lengkap",
+        "cfoRatio": null,
+        "interestCoverage": 95.6,
+        "interestCoverageLabel": "95.6x",
+        "grossMargin": 53.2,
+        "netMargin": 25.3,
+        "revGrowth": 5.7,
+        "infoUrl": "https://www.idx.co.id/id/perusahaan-tercatat/profil-perusahaan-tercatat/MIKA"
       },
       "redFlag": null,
       "pros": [
@@ -896,6 +1146,16 @@
         "roe": 11.2,
         "divYield": 816.0
       },
+      "advanced": {
+        "cfoVsNiStatus": "Data Belum Lengkap",
+        "cfoRatio": null,
+        "interestCoverage": 9.4,
+        "interestCoverageLabel": "9.4x",
+        "grossMargin": 18.8,
+        "netMargin": 6.6,
+        "revGrowth": 10.7,
+        "infoUrl": "https://www.idx.co.id/id/perusahaan-tercatat/profil-perusahaan-tercatat/PGAS"
+      },
       "redFlag": null,
       "pros": [
         "Valuasi P/E menarik (8.0x)",
@@ -930,6 +1190,16 @@
         "roe": 16.3,
         "divYield": 1058.0
       },
+      "advanced": {
+        "cfoVsNiStatus": "Data Belum Lengkap",
+        "cfoRatio": null,
+        "interestCoverage": 6.6,
+        "interestCoverageLabel": "6.6x",
+        "grossMargin": 59.7,
+        "netMargin": 11.4,
+        "revGrowth": 2.8,
+        "infoUrl": "https://www.idx.co.id/id/perusahaan-tercatat/profil-perusahaan-tercatat/TLKM"
+      },
       "redFlag": null,
       "pros": [
         "Profitabilitas kuat (ROE 16.3%)",
@@ -947,8 +1217,8 @@
       "currency": "USD",
       "sector": "Technology",
       "sectorGroup": "Telko/Tech",
-      "price": 338.18,
-      "fairValue": 388.91,
+      "price": 337.76,
+      "fairValue": 388.42,
       "mos": 13.0,
       "score": 78,
       "verdict": "Layak Pantau",
@@ -959,11 +1229,21 @@
         "likuiditas": 92
       },
       "metrics": {
-        "pe": 37.7,
-        "pbv": 43.85,
+        "pe": 37.6,
+        "pbv": 43.79,
         "der": 0.84,
         "roe": 142.3,
         "divYield": 33.0
+      },
+      "advanced": {
+        "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
+        "cfoRatio": 1.1,
+        "interestCoverage": 40.2,
+        "interestCoverageLabel": "40.2x",
+        "grossMargin": 48.8,
+        "netMargin": 27.6,
+        "revGrowth": 11.7,
+        "infoUrl": "https://finance.yahoo.com/quote/AAPL/financials/"
       },
       "redFlag": null,
       "pros": [
@@ -972,7 +1252,7 @@
         "Akses pasar global dengan likuiditas tinggi"
       ],
       "cons": [
-        "Valuasi P/E relatif premium (37.7x)"
+        "Valuasi P/E relatif premium (37.6x)"
       ]
     },
     {
@@ -982,8 +1262,8 @@
       "currency": "USD",
       "sector": "Financials",
       "sectorGroup": "Bank",
-      "price": 577.46,
-      "fairValue": 664.08,
+      "price": 576.17,
+      "fairValue": 662.6,
       "mos": 13.0,
       "score": 77,
       "verdict": "Layak Pantau",
@@ -994,11 +1274,21 @@
         "likuiditas": 92
       },
       "metrics": {
-        "pe": 16.2,
+        "pe": 16.1,
         "pbv": 0.0,
         "der": 0.17,
         "roe": 10.6,
         "divYield": 0.0
+      },
+      "advanced": {
+        "cfoVsNiStatus": "Waspada (CFO < Laba)",
+        "cfoRatio": 0.69,
+        "interestCoverage": null,
+        "interestCoverageLabel": "N/A (Sektor Bank)",
+        "grossMargin": 26.6,
+        "netMargin": 19.5,
+        "revGrowth": 11.2,
+        "infoUrl": "https://finance.yahoo.com/quote/BRK-B/financials/"
       },
       "redFlag": null,
       "pros": [
@@ -1027,15 +1317,25 @@
         "likuiditas": 82
       },
       "metrics": {
-        "pe": 12.8,
+        "pe": 12.4,
         "pbv": 13076.92,
         "der": 0.07,
         "roe": 6.1,
         "divYield": 225.0
       },
+      "advanced": {
+        "cfoVsNiStatus": "Data Belum Lengkap",
+        "cfoRatio": null,
+        "interestCoverage": 11.5,
+        "interestCoverageLabel": "11.5x",
+        "grossMargin": 21.9,
+        "netMargin": 14.5,
+        "revGrowth": 26.7,
+        "infoUrl": "https://www.idx.co.id/id/perusahaan-tercatat/profil-perusahaan-tercatat/INCO"
+      },
       "redFlag": null,
       "pros": [
-        "Valuasi P/E menarik (12.8x)",
+        "Valuasi P/E menarik (12.4x)",
         "Dividend yield atraktif (225.0%)"
       ],
       "cons": [
@@ -1067,12 +1367,66 @@
         "roe": 12.6,
         "divYield": 66.0
       },
+      "advanced": {
+        "cfoVsNiStatus": "Data Belum Lengkap",
+        "cfoRatio": null,
+        "interestCoverage": 1.1,
+        "interestCoverageLabel": "1.1x",
+        "grossMargin": 26.7,
+        "netMargin": 4.5,
+        "revGrowth": 98.5,
+        "infoUrl": "https://www.idx.co.id/id/perusahaan-tercatat/profil-perusahaan-tercatat/MDKA"
+      },
       "redFlag": null,
       "pros": [
         "Dividend yield atraktif (66.0%)"
       ],
       "cons": [
         "Perhatikan sentimen makro dan jadwal laporan keuangan"
+      ]
+    },
+    {
+      "code": "GOTO",
+      "name": "GoTo Gojek Tokopedia Tbk.",
+      "market": "IDX",
+      "currency": "IDR",
+      "sector": "Telko & Tech",
+      "sectorGroup": "Telko/Tech",
+      "price": 24.0,
+      "fairValue": 20.0,
+      "mos": -20.0,
+      "score": 70,
+      "verdict": "Netral",
+      "pillars": {
+        "fundamental": 54,
+        "valuasi": 76,
+        "katalis": 80,
+        "likuiditas": 82
+      },
+      "metrics": {
+        "pe": 34.3,
+        "pbv": 0.78,
+        "der": 0.29,
+        "roe": 1.2,
+        "divYield": 0.0
+      },
+      "advanced": {
+        "cfoVsNiStatus": "Data Belum Lengkap",
+        "cfoRatio": null,
+        "interestCoverage": -0.7,
+        "interestCoverageLabel": "-0.7x",
+        "grossMargin": 61.1,
+        "netMargin": 3.5,
+        "revGrowth": 17.3,
+        "infoUrl": "https://www.idx.co.id/id/perusahaan-tercatat/profil-perusahaan-tercatat/GOTO"
+      },
+      "redFlag": "ROE Rendah",
+      "pros": [
+        "Likuiditas tinggi di indeks utama"
+      ],
+      "cons": [
+        "Valuasi P/E relatif premium (34.3x)",
+        "ROE Rendah"
       ]
     },
     {
@@ -1094,51 +1448,27 @@
         "likuiditas": 82
       },
       "metrics": {
-        "pe": 15.9,
+        "pe": 15.8,
         "pbv": 0.22,
         "der": 0.16,
         "roe": 1.0,
         "divYield": 200.0
+      },
+      "advanced": {
+        "cfoVsNiStatus": "Data Belum Lengkap",
+        "cfoRatio": null,
+        "interestCoverage": 2.0,
+        "interestCoverageLabel": "2.0x",
+        "grossMargin": 21.5,
+        "netMargin": 1.6,
+        "revGrowth": 3.3,
+        "infoUrl": "https://www.idx.co.id/id/perusahaan-tercatat/profil-perusahaan-tercatat/SMGR"
       },
       "redFlag": "ROE Rendah",
       "pros": [
         "Dividend yield atraktif (200.0%)"
       ],
       "cons": [
-        "ROE Rendah"
-      ]
-    },
-    {
-      "code": "GOTO",
-      "name": "GoTo Gojek Tokopedia Tbk.",
-      "market": "IDX",
-      "currency": "IDR",
-      "sector": "Telko & Tech",
-      "sectorGroup": "Telko/Tech",
-      "price": 24.0,
-      "fairValue": 20.0,
-      "mos": -20.0,
-      "score": 64,
-      "verdict": "Netral",
-      "pillars": {
-        "fundamental": 54,
-        "valuasi": 56,
-        "katalis": 80,
-        "likuiditas": 82
-      },
-      "metrics": {
-        "pe": 35.8,
-        "pbv": 0.78,
-        "der": 0.29,
-        "roe": 1.2,
-        "divYield": 0.0
-      },
-      "redFlag": "ROE Rendah",
-      "pros": [
-        "Likuiditas tinggi di indeks utama"
-      ],
-      "cons": [
-        "Valuasi P/E relatif premium (35.8x)",
         "ROE Rendah"
       ]
     },
@@ -1167,6 +1497,16 @@
         "roe": -11.3,
         "divYield": 0.0
       },
+      "advanced": {
+        "cfoVsNiStatus": "Data Belum Lengkap",
+        "cfoRatio": null,
+        "interestCoverage": -0.1,
+        "interestCoverageLabel": "-0.1x",
+        "grossMargin": 56.5,
+        "netMargin": -7.2,
+        "revGrowth": 2.6,
+        "infoUrl": "https://www.idx.co.id/id/perusahaan-tercatat/profil-perusahaan-tercatat/EXCL"
+      },
       "redFlag": "DER Tinggi (2.2x)",
       "pros": [
         "Likuiditas tinggi di indeks utama"
@@ -1183,8 +1523,8 @@
       "currency": "USD",
       "sector": "Automotive & AI",
       "sectorGroup": "Lainnya",
-      "price": 390.89,
-      "fairValue": 359.62,
+      "price": 393.33,
+      "fairValue": 361.86,
       "mos": -8.7,
       "score": 47,
       "verdict": "Mahal",
@@ -1195,18 +1535,28 @@
         "likuiditas": 92
       },
       "metrics": {
-        "pe": 434.3,
-        "pbv": 17.31,
+        "pe": 437.0,
+        "pbv": 17.41,
         "der": 0.18,
         "roe": 3.8,
         "divYield": 0.0
+      },
+      "advanced": {
+        "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
+        "cfoRatio": 3.89,
+        "interestCoverage": 14.3,
+        "interestCoverageLabel": "14.3x",
+        "grossMargin": 19.3,
+        "netMargin": 3.1,
+        "revGrowth": -0.2,
+        "infoUrl": "https://finance.yahoo.com/quote/TSLA/financials/"
       },
       "redFlag": "ROE Rendah",
       "pros": [
         "Akses pasar global dengan likuiditas tinggi"
       ],
       "cons": [
-        "Valuasi P/E relatif premium (434.3x)",
+        "Valuasi P/E relatif premium (437.0x)",
         "Pertumbuhan pendapatan melambat (-0.2%)",
         "ROE Rendah"
       ]
