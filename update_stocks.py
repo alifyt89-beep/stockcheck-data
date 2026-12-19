@@ -57,19 +57,72 @@ def safe_num(val, decimals=2, default=None):
 def clamp(val, low=0, high=100):
     return max(low, min(high, round(val)))
 
+def get_row_latest(df, candidates):
+    if df is None or df.empty:
+        return None
+    for name in candidates:
+        if name in df.index:
+            series = df.loc[name].dropna()
+            if not series.empty:
+                return safe_num(series.iloc[0], 2)
+    return None
+
 def analyze_stock(code, yf_symbol, market, currency, sector, sector_group):
     ticker = yf.Ticker(yf_symbol)
     info = ticker.info or {}
 
-    price = safe_num(info.get("currentPrice") or info.get("regularMarketPrice"), 2, 0)
+    price = safe_num(info.get("currentPrice") or info.get("regularMarketPrice") or info.get("previousClose"), 2, 0)
+    if not price or price <= 0:
+        hist = ticker.history(period="5d")
+        if hist is not None and not hist.empty and "Close" in hist.columns:
+            closes = hist["Close"].dropna()
+            if not closes.empty:
+                price = safe_num(closes.iloc[-1], 2, 0)
+
     pe = safe_num(info.get("trailingPE"), 1)
     pbv = safe_num(info.get("priceToBook"), 2)
     roe = safe_num((info.get("returnOnEquity") or 0) * 100, 1) if info.get("returnOnEquity") is not None else None
     der = safe_num((info.get("debtToEquity") or 0) / 100, 2) if info.get("debtToEquity") is not None else None
     div_yield = safe_num((info.get("dividendYield") or 0) * 100, 2, 0.0) if info.get("dividendYield") is not None else 0.0
     rev_growth = safe_num((info.get("revenueGrowth") or 0) * 100, 1) if info.get("revenueGrowth") is not None else None
+    gross_margin = safe_num((info.get("grossMargins") or 0) * 100, 1) if info.get("grossMargins") is not None else None
+    net_margin = safe_num((info.get("profitMargins") or 0) * 100, 1) if info.get("profitMargins") is not None else None
 
-    # --- Perhitungan Skor 4 Pilar (0-100 per pilar) ---
+    # --- Data Screening Lanjutan ---
+    cfo_val = get_row_latest(getattr(ticker, "cashflow", None), ["Operating Cash Flow", "Total Cash From Operating Activities"])
+    ni_val = get_row_latest(getattr(ticker, "financials", None), ["Net Income", "Net Income Common Stockholders"])
+    op_inc = get_row_latest(getattr(ticker, "financials", None), ["Operating Income", "EBIT"])
+    int_exp = get_row_latest(getattr(ticker, "financials", None), ["Interest Expense", "Interest Expense Non Operating"])
+
+    cfo_ratio = None
+    cfo_status = "Data Belum Lengkap"
+    if cfo_val is not None and ni_val is not None and ni_val != 0:
+        cfo_ratio = round(cfo_val / abs(ni_val), 2)
+        if cfo_val < 0:
+            cfo_status = "Arus Kas Negatif"
+        elif ni_val > 0 and cfo_val >= ni_val:
+            cfo_status = "Sehat (CFO ≥ Laba)"
+        elif ni_val > 0 and cfo_val >= ni_val * 0.7:
+            cfo_status = "Cukup (CFO 70–99% Laba)"
+        else:
+            cfo_status = "Waspada (CFO < Laba)"
+
+    interest_cov = None
+    if sector_group == "Bank":
+        interest_cov_label = "N/A (Sektor Bank)"
+    elif op_inc is not None and int_exp is not None and abs(int_exp) > 0:
+        interest_cov = round(op_inc / abs(int_exp), 1)
+        interest_cov_label = f"{interest_cov}x"
+    else:
+        interest_cov_label = "Utang Min / N/A"
+
+    info_url = (
+        f"https://finance.yahoo.com/quote/{yf_symbol}/financials/"
+        if market == "US"
+        else f"https://www.idx.co.id/id/perusahaan-tercatat/profil-perusahaan-tercatat/{code}"
+    )
+
+    # --- Perhitungan Skor 4 Pilar (0-100) ---
     fundamental = 60
     if roe is not None:
         if roe >= 20: fundamental += 28
@@ -110,7 +163,6 @@ def analyze_stock(code, yf_symbol, market, currency, sector, sector_group):
     if roe is not None and roe < 5:
         red_flags.append("ROE Rendah")
 
-    # Bobot sesuai metodologi StockCheck v3: 35% Fundamental, 30% Valuasi, 20% Katalis, 15% Likuiditas
     total_score = clamp(
         (fundamental * 0.35) + (valuasi * 0.30) + (katalis * 0.20) + (likuiditas * 0.15)
     )
@@ -124,7 +176,6 @@ def analyze_stock(code, yf_symbol, market, currency, sector, sector_group):
     else:
         verdict = "Mahal"
 
-    # Estimasi nilai wajar konservatif berbasis skor
     mult = 1.15 if total_score >= 76 else (1.03 if total_score >= 62 else 0.92)
     fair_value = round(price * mult, 2) if currency == "USD" else round(price * mult, -1)
     mos = round(((fair_value - price) / fair_value) * 100, 1) if fair_value else 0.0
@@ -166,6 +217,16 @@ def analyze_stock(code, yf_symbol, market, currency, sector, sector_group):
             "roe": roe,
             "divYield": div_yield
         },
+        "advanced": {
+            "cfoVsNiStatus": cfo_status,
+            "cfoRatio": cfo_ratio,
+            "interestCoverage": interest_cov,
+            "interestCoverageLabel": interest_cov_label,
+            "grossMargin": gross_margin,
+            "netMargin": net_margin,
+            "revGrowth": rev_growth,
+            "infoUrl": info_url
+        },
         "redFlag": red_flags[0] if red_flags else None,
         "pros": pros,
         "cons": cons
@@ -184,10 +245,10 @@ def main():
                 print(f"  -> Skip {yf_symbol} (harga kosong)")
         except Exception as e:
             print(f"  -> Gagal mengambil {yf_symbol}: {e}")
-        time.sleep(0.3)  # Jeda singkat hindari rate limit yfinance
+        time.sleep(0.35)
 
     payload = {
-        "schema_version": "1.1.0",
+        "schema_version": "1.2.0",
         "updated_at": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
         "source_label": "GitHub Actions (IDX + US)",
         "total_stocks": len(results),
@@ -197,7 +258,7 @@ def main():
     with open("stocks_analyzed.json", "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, indent=2)
 
-    print(f"Selesai! {len(results)} emiten (IDX + US) tersimpan di stocks_analyzed.json")
+    print(f"Selesai! {len(results)} emiten tersimpan di stocks_analyzed.json (schema v1.2.0)")
 
 if __name__ == "__main__":
     main()
