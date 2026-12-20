@@ -45,6 +45,25 @@ TICKERS = [
     ("KO", "KO", "US", "USD", "Consumer", "Consumer"),
 ]
 
+# Template metadata pengendali / tata kelola (opsional, bisa kamu lengkapi manual).
+# rptRisk=True akan muncul di filter "Risiko RPT" dan tab "Portofolio" di v3.8.0.
+SPONSOR_MAP = {
+    "BBCA": {"owner": "Djarum Group (PT Dwimuria Investama Andalan)", "tier": "A", "rptRisk": False, "notes": "Tata kelola solid, dividen konsisten."},
+    "BBRI": {"owner": "Pemerintah RI (BUMN)", "tier": "A", "rptRisk": False, "notes": "Rasio dividen tinggi dan likuiditas dalam."},
+    "BMRI": {"owner": "Pemerintah RI (BUMN)", "tier": "A", "rptRisk": False, "notes": "Eksekusi korporasi & digitalisasi disiplin."},
+    "BBNI": {"owner": "Pemerintah RI (BUMN)", "tier": "A", "rptRisk": False, "notes": "Kualitas aset membaik pasca transformasi."},
+    "ADRO": {"owner": "Garibaldi Thohir / Grup Adaro", "tier": "A", "rptRisk": False, "notes": "Alokasi modal konservatif & dividen kuat."},
+    "ASII": {"owner": "Jardine Cycle & Carriage Ltd", "tier": "A", "rptRisk": False, "notes": "Tata kelola regional & dividen stabil."},
+    "AMRT": {"owner": "PT Sigmantara Alfindo (Djoko Susanto)", "tier": "A", "rptRisk": False, "notes": "Ekspansi organik disiplin."},
+    "ICBP": {"owner": "Salim Group (PT Indofood Sukses Makmur Tbk)", "tier": "B", "rptRisk": False, "notes": "Merek kuat; cermati riwayat akuisisi afiliasi."},
+    "GOTO": {"owner": "Publik & Saham Seri A/B (MVS)", "tier": "C", "rptRisk": False, "notes": "Struktur hak suara multipel & riwayat dilusi."},
+    "AAPL": {"owner": "Institusi Publik", "tier": "A", "rptRisk": False, "notes": "Buyback konsisten & tata kelola SEC transparan."},
+    "MSFT": {"owner": "Institusi Publik", "tier": "A", "rptRisk": False, "notes": "Disiplin kapital & cloud/AI kuat."},
+    "NVDA": {"owner": "Jensen Huang & Institusi Publik", "tier": "A", "rptRisk": False, "notes": "Skin-in-the-game pendiri kuat."},
+    "GOOGL": {"owner": "Larry Page & Sergey Brin (Institusi Publik)", "tier": "A", "rptRisk": False, "notes": "Kas besar & neraca bersih."},
+}
+
+
 def safe_num(val, decimals=2, default=None):
     try:
         if val is None:
@@ -54,11 +73,14 @@ def safe_num(val, decimals=2, default=None):
     except (TypeError, ValueError):
         return default
 
+
 def clamp(val, low=0, high=100):
     return max(low, min(high, round(val)))
 
+
 def get_row_latest(df, candidates):
-    if df is None or df.empty:
+    """Ambil nilai terbaru yang tidak NaN dari DataFrame laporan keuangan."""
+    if df is None or getattr(df, "empty", True):
         return None
     for name in candidates:
         if name in df.index:
@@ -67,11 +89,52 @@ def get_row_latest(df, candidates):
                 return safe_num(series.iloc[0], 2)
     return None
 
+
+def get_first_df(ticker, attr_names):
+    for attr in attr_names:
+        try:
+            df = getattr(ticker, attr, None)
+            if df is not None and not df.empty:
+                return df
+        except Exception:
+            continue
+    return None
+
+
+def normalize_div_yield(raw_val):
+    """Normalisasi dividendYield dari yfinance yang kadang desimal (0.045) atau sudah persen (4.5)."""
+    n = safe_num(raw_val, 4, None)
+    if n is None or n <= 0:
+        return 0.0
+    # Jika nilainya <= 0.35 kemungkinan besar desimal (mis. 0.045 = 4.5%)
+    if n <= 0.35:
+        return round(n * 100, 2)
+    # Jika sudah dalam persen (mis. 4.5 = 4.5%, atau 12.3 = 12.3%)
+    if n <= 35:
+        return round(n, 2)
+    # Jika anomali ekstrem (mis. 394 -> 3.94%), bagi 100
+    return round(n / 100, 2) if n / 100 <= 30 else 0.0
+
+
 def analyze_stock(code, yf_symbol, market, currency, sector, sector_group):
     ticker = yf.Ticker(yf_symbol)
-    info = ticker.info or {}
 
-    price = safe_num(info.get("currentPrice") or info.get("regularMarketPrice") or info.get("previousClose"), 2, 0)
+    # Retry ringan jika info kosong karena rate limit Yahoo Finance
+    info = {}
+    for attempt in range(2):
+        try:
+            info = ticker.info or {}
+            if info:
+                break
+        except Exception:
+            pass
+        time.sleep(0.8)
+
+    price = safe_num(
+        info.get("currentPrice") or info.get("regularMarketPrice") or info.get("previousClose"),
+        2,
+        0,
+    )
     if not price or price <= 0:
         hist = ticker.history(period="5d")
         if hist is not None and not hist.empty and "Close" in hist.columns:
@@ -83,16 +146,47 @@ def analyze_stock(code, yf_symbol, market, currency, sector, sector_group):
     pbv = safe_num(info.get("priceToBook"), 2)
     roe = safe_num((info.get("returnOnEquity") or 0) * 100, 1) if info.get("returnOnEquity") is not None else None
     der = safe_num((info.get("debtToEquity") or 0) / 100, 2) if info.get("debtToEquity") is not None else None
-    div_yield = safe_num((info.get("dividendYield") or 0) * 100, 2, 0.0) if info.get("dividendYield") is not None else 0.0
+    div_yield = normalize_div_yield(info.get("dividendYield"))
     rev_growth = safe_num((info.get("revenueGrowth") or 0) * 100, 1) if info.get("revenueGrowth") is not None else None
     gross_margin = safe_num((info.get("grossMargins") or 0) * 100, 1) if info.get("grossMargins") is not None else None
     net_margin = safe_num((info.get("profitMargins") or 0) * 100, 1) if info.get("profitMargins") is not None else None
 
-    # --- Data Screening Lanjutan ---
-    cfo_val = get_row_latest(getattr(ticker, "cashflow", None), ["Operating Cash Flow", "Total Cash From Operating Activities"])
-    ni_val = get_row_latest(getattr(ticker, "financials", None), ["Net Income", "Net Income Common Stockholders"])
-    op_inc = get_row_latest(getattr(ticker, "financials", None), ["Operating Income", "EBIT"])
-    int_exp = get_row_latest(getattr(ticker, "financials", None), ["Interest Expense", "Interest Expense Non Operating"])
+    # --- Data Screening Lanjutan dengan Fallback (Tahunan -> Kuartalan -> info) ---
+    cf_annual = get_first_df(ticker, ["cash_flow", "cashflow"])
+    cf_quarterly = get_first_df(ticker, ["quarterly_cash_flow", "quarterly_cashflow"])
+    inc_annual = get_first_df(ticker, ["income_stmt", "financials"])
+    inc_quarterly = get_first_df(ticker, ["quarterly_income_stmt", "quarterly_financials"])
+
+    cfo_candidates = [
+        "Operating Cash Flow",
+        "Total Cash From Operating Activities",
+        "Cash Flow From Continuing Operating Activities",
+    ]
+    ni_candidates = [
+        "Net Income",
+        "Net Income Common Stockholders",
+        "Net Income From Continuing Operation Net Minority Interest",
+    ]
+
+    cfo_val = get_row_latest(cf_annual, cfo_candidates)
+    if cfo_val is None:
+        cfo_val = get_row_latest(cf_quarterly, cfo_candidates)
+    if cfo_val is None:
+        cfo_val = safe_num(info.get("operatingCashflow"), 2)
+
+    ni_val = get_row_latest(inc_annual, ni_candidates)
+    if ni_val is None:
+        ni_val = get_row_latest(inc_quarterly, ni_candidates)
+    if ni_val is None:
+        ni_val = safe_num(info.get("netIncomeToCommon"), 2)
+
+    op_inc = get_row_latest(inc_annual, ["Operating Income", "EBIT"])
+    if op_inc is None:
+        op_inc = get_row_latest(inc_quarterly, ["Operating Income", "EBIT"])
+
+    int_exp = get_row_latest(inc_annual, ["Interest Expense", "Interest Expense Non Operating"])
+    if int_exp is None:
+        int_exp = get_row_latest(inc_quarterly, ["Interest Expense", "Interest Expense Non Operating"])
 
     cfo_ratio = None
     cfo_status = "Data Belum Lengkap"
@@ -125,31 +219,47 @@ def analyze_stock(code, yf_symbol, market, currency, sector, sector_group):
     # --- Perhitungan Skor 4 Pilar (0-100) ---
     fundamental = 60
     if roe is not None:
-        if roe >= 20: fundamental += 28
-        elif roe >= 14: fundamental += 18
-        elif roe >= 8: fundamental += 8
-        elif roe < 5: fundamental -= 18
+        if roe >= 20:
+            fundamental += 28
+        elif roe >= 14:
+            fundamental += 18
+        elif roe >= 8:
+            fundamental += 8
+        elif roe < 5:
+            fundamental -= 18
     if rev_growth is not None:
-        if rev_growth >= 15: fundamental += 12
-        elif rev_growth >= 5: fundamental += 6
-        elif rev_growth < 0: fundamental -= 12
+        if rev_growth >= 15:
+            fundamental += 12
+        elif rev_growth >= 5:
+            fundamental += 6
+        elif rev_growth < 0:
+            fundamental -= 12
     fundamental = clamp(fundamental)
 
     valuasi = 60
     if pe is not None:
-        if 0 < pe <= 12: valuasi += 24
-        elif 12 < pe <= 20: valuasi += 12
-        elif pe > 35 or pe < 0: valuasi -= 20
+        if 0 < pe <= 12:
+            valuasi += 24
+        elif 12 < pe <= 20:
+            valuasi += 12
+        elif pe > 35 or pe < 0:
+            valuasi -= 20
     if pbv is not None:
-        if 0 < pbv <= 1.5: valuasi += 16
-        elif pbv > 6 and market == "IDX": valuasi -= 12
+        if 0 < pbv <= 1.5:
+            valuasi += 16
+        elif pbv > 6 and market == "IDX":
+            valuasi -= 12
     valuasi = clamp(valuasi)
 
     katalis = 65
-    if div_yield >= 4: katalis += 18
-    elif div_yield >= 1.5: katalis += 8
-    if rev_growth is not None and rev_growth >= 10: katalis += 15
-    elif rev_growth is not None and rev_growth < 0: katalis -= 12
+    if div_yield >= 4:
+        katalis += 18
+    elif div_yield >= 1.5:
+        katalis += 8
+    if rev_growth is not None and rev_growth >= 10:
+        katalis += 15
+    elif rev_growth is not None and rev_growth < 0:
+        katalis -= 12
     katalis = clamp(katalis)
 
     likuiditas = 92 if market == "US" else 82
@@ -181,16 +291,30 @@ def analyze_stock(code, yf_symbol, market, currency, sector, sector_group):
     mos = round(((fair_value - price) / fair_value) * 100, 1) if fair_value else 0.0
 
     pros, cons = [], []
-    if roe is not None and roe >= 15: pros.append(f"Profitabilitas kuat (ROE {roe}%)")
-    if pe is not None and 0 < pe <= 14: pros.append(f"Valuasi P/E menarik ({pe}x)")
-    if div_yield >= 3: pros.append(f"Dividend yield atraktif ({div_yield}%)")
-    if market == "US": pros.append("Akses pasar global dengan likuiditas tinggi")
-    if not pros: pros.append("Likuiditas tinggi di indeks utama")
+    if roe is not None and roe >= 15:
+        pros.append(f"Profitabilitas kuat (ROE {roe}%)")
+    if pe is not None and 0 < pe <= 14:
+        pros.append(f"Valuasi P/E menarik ({pe}x)")
+    if div_yield >= 3:
+        pros.append(f"Dividend yield atraktif ({div_yield}%)")
+    if market == "US":
+        pros.append("Akses pasar global dengan likuiditas tinggi")
+    if not pros:
+        pros.append("Likuiditas tinggi di indeks utama")
 
-    if pe is not None and pe > 28: cons.append(f"Valuasi P/E relatif premium ({pe}x)")
-    if rev_growth is not None and rev_growth < 0: cons.append(f"Pertumbuhan pendapatan melambat ({rev_growth}%)")
-    if red_flags: cons.extend(red_flags)
-    if not cons: cons.append("Perhatikan sentimen makro dan jadwal laporan keuangan")
+    if pe is not None and pe > 28:
+        cons.append(f"Valuasi P/E relatif premium ({pe}x)")
+    if rev_growth is not None and rev_growth < 0:
+        cons.append(f"Pertumbuhan pendapatan melambat ({rev_growth}%)")
+    if red_flags:
+        cons.extend(red_flags)
+    if not cons:
+        cons.append("Perhatikan sentimen makro dan jadwal laporan keuangan")
+
+    sponsor_data = SPONSOR_MAP.get(
+        code,
+        {"owner": "Belum dicatat", "tier": "B", "rptRisk": False, "notes": ""},
+    )
 
     return {
         "code": code,
@@ -208,15 +332,16 @@ def analyze_stock(code, yf_symbol, market, currency, sector, sector_group):
             "fundamental": fundamental,
             "valuasi": valuasi,
             "katalis": katalis,
-            "likuiditas": likuiditas
+            "likuiditas": likuiditas,
         },
         "metrics": {
             "pe": pe,
             "pbv": pbv,
             "der": der,
             "roe": roe,
-            "divYield": div_yield
+            "divYield": div_yield,
         },
+        "sponsor": sponsor_data,
         "advanced": {
             "cfoVsNiStatus": cfo_status,
             "cfoRatio": cfo_ratio,
@@ -225,12 +350,13 @@ def analyze_stock(code, yf_symbol, market, currency, sector, sector_group):
             "grossMargin": gross_margin,
             "netMargin": net_margin,
             "revGrowth": rev_growth,
-            "infoUrl": info_url
+            "infoUrl": info_url,
         },
         "redFlag": red_flags[0] if red_flags else None,
         "pros": pros,
-        "cons": cons
+        "cons": cons,
     }
+
 
 def main():
     results = []
@@ -245,20 +371,21 @@ def main():
                 print(f"  -> Skip {yf_symbol} (harga kosong)")
         except Exception as e:
             print(f"  -> Gagal mengambil {yf_symbol}: {e}")
-        time.sleep(0.35)
+        time.sleep(0.8)
 
     payload = {
-        "schema_version": "1.2.0",
+        "schema_version": "1.3.0",
         "updated_at": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
         "source_label": "GitHub Actions (IDX + US)",
         "total_stocks": len(results),
-        "stocks": sorted(results, key=lambda x: x["score"], reverse=True)
+        "stocks": sorted(results, key=lambda x: x["score"], reverse=True),
     }
 
     with open("stocks_analyzed.json", "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, indent=2)
 
-    print(f"Selesai! {len(results)} emiten tersimpan di stocks_analyzed.json (schema v1.2.0)")
+    print(f"Selesai! {len(results)} emiten tersimpan di stocks_analyzed.json (schema v1.3.0)")
+
 
 if __name__ == "__main__":
     main()
