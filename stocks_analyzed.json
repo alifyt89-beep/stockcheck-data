@@ -33,7 +33,7 @@
         "owner": "MIND ID (Pemerintah RI)",
         "tier": "A",
         "rptRisk": false,
-        "notes": "Dividen tinggi, tergantung siklus batu bara."
+        "notes": "Emiten tambang batu bara BUMN dengan cadangan besar, biaya produksi kompetitif, dan rasio dividen historis sangat tinggi. Cermati risiko regulasi DMO (Domestic Market Obligation), penugasan proyek hilirisasi, dan ketergantungan pada harga batu bara acuan."
       },
       "advanced": {
         "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
@@ -84,7 +84,7 @@
         "owner": "MIND ID (Pemerintah RI)",
         "tier": "B",
         "rptRisk": false,
-        "notes": "Hilirisasi nikel & emas."
+        "notes": "Tulang punggung hilirisasi nikel dan perdagangan emas nasional di bawah holding tambang BUMN. Kinerja sangat siklikal mengikuti harga nikel dan emas global; perhatikan kualitas eksekusi proyek JV baterai EV dan disiplin manajemen biaya."
       },
       "advanced": {
         "cfoVsNiStatus": "Cukup (CFO 70–99% Laba)",
@@ -135,7 +135,7 @@
         "owner": "Larry Page & Sergey Brin (Institusi Publik)",
         "tier": "A",
         "rptRisk": false,
-        "notes": "Kas besar & neraca bersih."
+        "notes": "Posisi kas bersih sangat besar dengan dominasi bisnis pencarian, YouTube, dan pertumbuhan Google Cloud. Meski hak suara terkonsentrasi pada pendiri lewat saham Kelas B/C, eksekusi bisnis dan disiplin buyback tetap kuat; pantau risiko gugatan antitrust."
       },
       "advanced": {
         "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
@@ -186,7 +186,7 @@
         "owner": "PT Bank Mandiri Tbk / BUMN",
         "tier": "A",
         "rptRisk": false,
-        "notes": "Bank syariah terbesar, sinergi induk kuat."
+        "notes": "Bank syariah terbesar hasil merger BUMN dengan sinergi ekosistem yang kuat bersama induk (Bank Mandiri). Pertumbuhan pembiayaan dan tabungan wadiah konsisten tinggi; perhatikan potensi aksi korporasi terkait porsi saham pengendali dan free float."
       },
       "advanced": {
         "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
@@ -237,7 +237,7 @@
         "owner": "Pemerintah RI (BUMN)",
         "tier": "A",
         "rptRisk": false,
-        "notes": "Rasio dividen tinggi dan likuiditas dalam."
+        "notes": "Pemimpin segmen mikro dan UMKM dengan rasio pembagian dividen tinggi serta likuiditas pasar sangat dalam. Tata kelola diawasi ketat oleh Kementerian BUMN dan OJK; hal utama yang perlu dipantau adalah kualitas kredit mikro (NPL/LAR) dan penugasan program pemerintah."
       },
       "advanced": {
         "cfoVsNiStatus": "Waspada (CFO < Laba)",
@@ -288,7 +288,7 @@
         "owner": "Pemerintah RI (BUMN)",
         "tier": "A",
         "rptRisk": false,
-        "notes": "Kualitas aset membaik pasca transformasi."
+        "notes": "Fokus transformasi ke kredit korporasi berkualitas tinggi dan segmen konsumer berisiko lebih rendah telah memperbaiki profil aset dan profitabilitas. Tata kelola cukup baik; cermati konsistensi NIM dan pertumbuhan dana murah dibanding bank KBMI 4 lainnya."
       },
       "advanced": {
         "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
@@ -338,7 +338,7 @@
         "owner": "Ooredoo & CK Hutchison",
         "tier": "B",
         "rptRisk": false,
-        "notes": "Fokus efisiensi pasca merger."
+        "notes": "Didukung dua grup telekomunikasi global pasca merger dengan fokus pada efisiensi jaringan dan ekspansi kapasitas. Sinergi pasca merger mulai terasa di margin; pantau beban utang, kebutuhan capex spektrum, serta konsistensi pembayaran dividen."
       },
       "advanced": {
         "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
@@ -389,7 +389,7 @@
         "owner": "Salim Group (PT Indofood Sukses Makmur Tbk)",
         "tier": "B",
         "rptRisk": false,
-        "notes": "Merek kuat; cermati riwayat akuisisi afiliasi."
+        "notes": "Memiliki merek konsumen sangat kuat (Indomie) dengan margin dan arus kas operasional stabil. Catatan tata kelola utama adalah riwayat akuisisi afiliasi skala besar (Pinehill) yang menambah beban utang dolar dan membuat pasar lebih berhati-hati terhadap RPT."
       },
       "advanced": {
         "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
@@ -439,7 +439,7 @@
         "owner": "Salim Group (First Pacific)",
         "tier": "B",
         "rptRisk": false,
-        "notes": "Holding terdiversifikasi; pantau utang afiliasi."
+        "notes": "Holding pangan terintegrasi dari hulu ke hilir dengan valuasi biasanya terdiskon (holding discount) dibanding ICBP. Pantau pengelolaan utang valas di tingkat grup, transaksi antar entitas terafiliasi, dan konsistensi alokasi modal."
       },
       "advanced": {
         "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
@@ -489,7 +489,7 @@
         "owner": "Keluarga Boenjamin Setiawan",
         "tier": "A",
         "rptRisk": false,
-        "notes": "Neraca bersih & dividen konsisten."
+        "notes": "Emiten farmasi dan kesehatan swasta dengan manajemen konservatif, neraca minim utang, dan rekam jejak dividen stabil. Penguatan segmen obat resep, biologi, dan distribusi menjadi penopang pertumbuhan; pantau sensitivitas bahan baku impor terhadap kurs USD."
       },
       "advanced": {
         "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
@@ -539,7 +539,7 @@
         "owner": "Jensen Huang & Institusi Publik",
         "tier": "A",
         "rptRisk": false,
-        "notes": "Skin-in-the-game pendiri kuat."
+        "notes": "Kepemimpinan pendiri dengan skin-in-the-game kuat dan visi teknologi yang terbukti mendorong dominasi chip AI. Arus kas meningkat tajam; pantau siklus belanja capex pelanggan big tech serta pembatasan ekspor semikonduktor."
       },
       "advanced": {
         "cfoVsNiStatus": "Cukup (CFO 70–99% Laba)",
@@ -589,7 +589,7 @@
         "owner": "Mark Zuckerberg & Institusi Publik",
         "tier": "B",
         "rptRisk": false,
-        "notes": "Hak suara terkonsentrasi pada pendiri."
+        "notes": "Hak suara mayoritas terkonsentrasi pada pendiri sehingga investor minoritas memiliki ruang terbatas dalam mengoreksi strategi besar. Meski demikian, efisiensi operasional terbaru dan mesin uang iklan digital menghasilkan arus kas sangat kuat."
       },
       "advanced": {
         "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
@@ -640,7 +640,7 @@
         "owner": "Garibaldi Thohir / Grup Adaro",
         "tier": "A",
         "rptRisk": false,
-        "notes": "Alokasi modal konservatif & dividen kuat."
+        "notes": "Reputasi alokasi modal konservatif, neraca kas tebal, dan konsistensi dividen yang sangat ramah pemegang saham. Transisi bisnis ke energi terbarukan dan mineral (aluminium) dijalankan bertahap; pantau dampak restrukturisasi aset dan siklus komoditas."
       },
       "advanced": {
         "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
@@ -690,7 +690,7 @@
         "owner": "Jardine Cycle & Carriage Ltd",
         "tier": "A",
         "rptRisk": false,
-        "notes": "Tata kelola regional & dividen stabil."
+        "notes": "Konglomerasi paling mapan di IDX dengan standar tata kelola regional yang solid, neraca kuat, dan dividen konsisten. Diversifikasi ke otomotif, alat berat (UNTR), keuangan, dan agribisnis meredam volatilitas; pantau disrupsi kendaraan listrik terhadap pangsa pasar."
       },
       "advanced": {
         "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
@@ -730,7 +730,7 @@
         "likuiditas": 82
       },
       "metrics": {
-        "pe": 12.2,
+        "pe": 12.4,
         "pbv": 2.59,
         "der": null,
         "roe": 21.2,
@@ -740,7 +740,7 @@
         "owner": "Djarum Group (PT Dwimuria Investama Andalan)",
         "tier": "A",
         "rptRisk": false,
-        "notes": "Tata kelola solid, dividen konsisten."
+        "notes": "Bank swasta terbesar di Indonesia dengan rekam jejak tata kelola sangat baik dan transparan. Porsi dana murah (CASA) dominan menjaga margin bunga bersih (NIM) tetap solid, kebijakan dividen konsisten, serta alokasi modal sangat konservatif tanpa risiko transaksi afiliasi yang membebani minoritas."
       },
       "advanced": {
         "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
@@ -755,7 +755,7 @@
       "redFlag": null,
       "pros": [
         "Profitabilitas kuat (ROE 21.2%)",
-        "Valuasi P/E menarik (12.2x)",
+        "Valuasi P/E menarik (12.4x)",
         "Dividend yield atraktif (6.04%)"
       ],
       "cons": [
@@ -791,7 +791,7 @@
         "owner": "Pemerintah RI (BUMN)",
         "tier": "A",
         "rptRisk": false,
-        "notes": "Eksekusi korporasi & digitalisasi disiplin."
+        "notes": "Bank korporasi terbesar dengan eksekusi transformasi digital (Livin' dan Kopra) yang disiplin. Kualitas aset dan efisiensi operasional terus membaik dengan kebijakan dividen menarik; pantau eksposur kredit korporasi besar dan penugasan proyek BUMN."
       },
       "advanced": {
         "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
@@ -842,7 +842,7 @@
         "owner": "PT Sigmantara Alfindo (Djoko Susanto)",
         "tier": "A",
         "rptRisk": false,
-        "notes": "Ekspansi organik disiplin."
+        "notes": "Pengendali fokus pada ekspansi organik jaringan minimarket (Alfamart) yang disiplin dengan perputaran kas negatif (cash conversion cycle sangat baik). Tata kelola bersih dan minim drama; perhatikan tekanan biaya sewa, gaji, dan ekspansi luar Jawa."
       },
       "advanced": {
         "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
@@ -893,7 +893,7 @@
         "owner": "Institusi Publik",
         "tier": "A",
         "rptRisk": false,
-        "notes": "Disiplin kapital & cloud/AI kuat."
+        "notes": "Eksekusi manajemen dan disiplin alokasi modal sangat tinggi dengan arus kas bebas melimpah dari cloud (Azure), software enterprise, dan AI. Struktur pemegang saham institusional sehat dengan risiko tata kelola yang sangat rendah."
       },
       "advanced": {
         "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
@@ -943,7 +943,7 @@
         "owner": "Pemerintah RI (BUMN)",
         "tier": "B",
         "rptRisk": false,
-        "notes": "Aset konsesi kuat; pantau beban bunga."
+        "notes": "Pemegang konsesi jalan tol terbesar dengan pendapatan berulang (recurring) dan penyesuaian tarif berkala. Karena sifat bisnis padat modal, risiko utama ada pada beban utang, sensitivitas suku bunga, serta kebutuhan capex ruas tol baru."
       },
       "advanced": {
         "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
@@ -993,7 +993,7 @@
         "owner": "Institusi Publik",
         "tier": "A",
         "rptRisk": false,
-        "notes": "Bank terbesar AS dengan kontrol risiko ketat."
+        "notes": "Bank terbesar dan paling terdiversifikasi di AS dengan manajemen risiko dan permodalan (CET1) yang sangat ketat. Kepemimpinan solid dan konsisten mencetak ROE di atas rata-rata industri; pantau risiko suku bunga, regulasi modal bank, dan suksesi CEO."
       },
       "advanced": {
         "cfoVsNiStatus": "Arus Kas Negatif",
@@ -1044,7 +1044,7 @@
         "owner": "Banpu Public Company Ltd",
         "tier": "A",
         "rptRisk": false,
-        "notes": "Kas besar & rasio dividen atraktif."
+        "notes": "Dikelola dengan neraca sangat bersih, kas melimpah, dan kebijakan pembagian dividen yang sangat atraktif bagi ritel. Risiko utama berasal dari umur cadangan tambang yang terbatas sehingga akuisisi tambang baru dan diversifikasi energi menjadi krusial."
       },
       "advanced": {
         "cfoVsNiStatus": "Waspada (CFO < Laba)",
@@ -1094,7 +1094,7 @@
         "owner": "Jeff Bezos & Institusi Publik",
         "tier": "A",
         "rptRisk": false,
-        "notes": "Alokasi modal jangka panjang."
+        "notes": "Budaya alokasi modal jangka panjang yang fokus pada arus kas bebas, efisiensi logistik e-commerce, dan profitabilitas AWS. Tata kelola transparan; risiko utama ada pada besarnya belanja modal (capex) infrastruktur AI dan regulasi persaingan."
       },
       "advanced": {
         "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
@@ -1144,7 +1144,7 @@
         "owner": "Unilever Indonesia Holding B.V.",
         "tier": "A",
         "rptRisk": false,
-        "notes": "Standar tata kelola multinasional."
+        "notes": "Standar tata kelola multinasional yang sangat tinggi, transparan, dan konsisten membagikan hampir seluruh laba sebagai dividen. Risiko bukan pada tata kelola, melainkan persaingan merek lokal, tekanan pangsa pasar, dan perlambatan pertumbuhan pendapatan."
       },
       "advanced": {
         "cfoVsNiStatus": "Waspada (CFO < Laba)",
@@ -1194,7 +1194,7 @@
         "owner": "PT Pertamina / Pemerintah RI",
         "tier": "B",
         "rptRisk": false,
-        "notes": "Pantau regulasi harga gas & proyek."
+        "notes": "Memiliki posisi strategis pada infrastruktur distribusi dan transmisi gas nasional. Risiko tata kelola dan kinerja lebih banyak dipengaruhi oleh kebijakan harga gas pemerintah (HGBT), penyelesaian sengketa kontrak, serta beban capex proyek pipanisasi."
       },
       "advanced": {
         "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
@@ -1244,7 +1244,7 @@
         "owner": "Institusi Publik & Berkshire Hathaway",
         "tier": "A",
         "rptRisk": false,
-        "notes": "Dividen aristocrat & arus kas stabil."
+        "notes": "Status Dividend Aristocrat dengan lebih dari 60 tahun kenaikan dividen berturut-turut dan didukung Berkshire Hathaway sebagai pemegang saham utama. Arus kas sangat stabil dan tata kelola konservatif; risiko utama ada pada pergeseran selera konsumen dan kurs global."
       },
       "advanced": {
         "cfoVsNiStatus": "Waspada (CFO < Laba)",
@@ -1294,7 +1294,7 @@
         "owner": "Pemerintah RI (BUMN)",
         "tier": "A",
         "rptRisk": false,
-        "notes": "Pemimpin infrastruktur telekomunikasi."
+        "notes": "Penguasa infrastruktur telekomunikasi nasional (Telkomsel, IndiHome, data center) dengan arus kas operasi kuat dan dividen rutin. Tata kelola mapan; risiko utama ada pada perang tarif industri, beban capex digital, dan disiplin alokasi modal investasi startup."
       },
       "advanced": {
         "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
@@ -1345,7 +1345,7 @@
         "owner": "PT Mitra Keluarga Karyasehat / Keluarga",
         "tier": "A",
         "rptRisk": false,
-        "notes": "Margin tinggi & manajemen konservatif."
+        "notes": "Jaringan rumah sakit swasta dengan margin profitabilitas tertinggi di sektornya dan manajemen sangat disiplin dalam ekspansi. Neraca nyaris tanpa utang dengan arus kas kuat; perhatikan valuasi yang cenderung premium dan regulasi layanan kesehatan."
       },
       "advanced": {
         "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
@@ -1396,7 +1396,7 @@
         "owner": "Institusi Publik",
         "tier": "A",
         "rptRisk": false,
-        "notes": "Buyback konsisten & tata kelola SEC transparan."
+        "notes": "Tata kelola kelas dunia dengan pelaporan SEC transparan, ekosistem produk sangat kuat, dan program buyback saham paling konsisten di dunia. Risiko utama lebih bersifat makro/regulasi antitrust dan ketergantungan rantai pasok di Asia."
       },
       "advanced": {
         "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
@@ -1447,7 +1447,7 @@
         "owner": "Warren Buffett & Institusi Publik",
         "tier": "A",
         "rptRisk": false,
-        "notes": "Standar emas tata kelola & alokasi modal."
+        "notes": "Standar emas tata kelola korporasi dan alokasi modal jangka panjang dengan budaya berorientasi penuh pada pemegang saham. Neraca sangat defensif dengan kas sangat besar; hal yang terus dicermati pasar adalah transisi kepemimpinan pasca era Buffett."
       },
       "advanced": {
         "cfoVsNiStatus": "Waspada (CFO < Laba)",
@@ -1496,7 +1496,7 @@
         "owner": "MIND ID & Vale Canada",
         "tier": "A",
         "rptRisk": false,
-        "notes": "Tata kelola global, biaya energi rendah."
+        "notes": "Menerapkan standar tata kelola dan ESG global dari Vale Canada dengan keunggulan biaya energi rendah (PLTA). Risiko utama terkait dinamika perizinan pertambangan, transisi kepemilikan pasca divestasi, dan kebutuhan capex smelter baru."
       },
       "advanced": {
         "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
@@ -1511,55 +1511,6 @@
       "redFlag": null,
       "pros": [
         "Valuasi P/E menarik (12.8x)"
-      ],
-      "cons": [
-        "Perhatikan sentimen makro dan jadwal laporan keuangan"
-      ]
-    },
-    {
-      "code": "MDKA",
-      "name": "Merdeka Copper Gold Tbk.",
-      "market": "IDX",
-      "currency": "IDR",
-      "sector": "Energi & Tambang",
-      "sectorGroup": "Energi/Tambang",
-      "price": 1870.0,
-      "fairValue": 1930.0,
-      "mos": 3.1,
-      "score": 71,
-      "verdict": "Netral",
-      "pillars": {
-        "fundamental": 80,
-        "valuasi": 48,
-        "katalis": 80,
-        "likuiditas": 82
-      },
-      "metrics": {
-        "pe": 20.5,
-        "pbv": 53428.57,
-        "der": 0.92,
-        "roe": 12.6,
-        "divYield": 0.66
-      },
-      "sponsor": {
-        "owner": "Saratoga / Provident Capital",
-        "tier": "B",
-        "rptRisk": false,
-        "notes": "Ekspansi proyek butuh capex besar."
-      },
-      "advanced": {
-        "cfoVsNiStatus": "Waspada (CFO < Laba)",
-        "cfoRatio": 5.07,
-        "interestCoverage": 1.1,
-        "interestCoverageLabel": "1.1x",
-        "grossMargin": 26.7,
-        "netMargin": 4.5,
-        "revGrowth": 98.5,
-        "infoUrl": "https://www.idx.co.id/id/perusahaan-tercatat/profil-perusahaan-tercatat/MDKA"
-      },
-      "redFlag": null,
-      "pros": [
-        "Likuiditas tinggi di indeks utama"
       ],
       "cons": [
         "Perhatikan sentimen makro dan jadwal laporan keuangan"
@@ -1594,7 +1545,7 @@
         "owner": "Pemerintah RI (BUMN)",
         "tier": "B",
         "rptRisk": false,
-        "notes": "Pemimpin pasar semen nasional."
+        "notes": "Pemimpin pasar semen nasional dengan jaringan distribusi terluas dan efisiensi logistik yang kuat. Tantangan utama berasal dari kondisi kelebihan pasokan (oversupply) industri semen dalam negeri, beban biaya energi, dan daya beli sektor properti."
       },
       "advanced": {
         "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
@@ -1612,6 +1563,55 @@
       ],
       "cons": [
         "ROE Rendah"
+      ]
+    },
+    {
+      "code": "MDKA",
+      "name": "Merdeka Copper Gold Tbk.",
+      "market": "IDX",
+      "currency": "IDR",
+      "sector": "Energi & Tambang",
+      "sectorGroup": "Energi/Tambang",
+      "price": 1870.0,
+      "fairValue": 1930.0,
+      "mos": 3.1,
+      "score": 65,
+      "verdict": "Netral",
+      "pillars": {
+        "fundamental": 80,
+        "valuasi": 28,
+        "katalis": 80,
+        "likuiditas": 82
+      },
+      "metrics": {
+        "pe": 49.1,
+        "pbv": 51944.44,
+        "der": 0.92,
+        "roe": 12.6,
+        "divYield": 0.66
+      },
+      "sponsor": {
+        "owner": "Saratoga / Provident Capital",
+        "tier": "B",
+        "rptRisk": false,
+        "notes": "Didukung investor institusi berpengalaman di sektor sumber daya alam dengan portofolio emas, tembaga, dan nikel. Ekspansi proyek skala besar membutuhkan belanja modal (capex) dan pendanaan utang tinggi sehingga eksekusi dan jadwal produksi harus dipantau ketat."
+      },
+      "advanced": {
+        "cfoVsNiStatus": "Waspada (CFO < Laba)",
+        "cfoRatio": 5.07,
+        "interestCoverage": 1.1,
+        "interestCoverageLabel": "1.1x",
+        "grossMargin": 26.7,
+        "netMargin": 4.5,
+        "revGrowth": 98.5,
+        "infoUrl": "https://www.idx.co.id/id/perusahaan-tercatat/profil-perusahaan-tercatat/MDKA"
+      },
+      "redFlag": null,
+      "pros": [
+        "Likuiditas tinggi di indeks utama"
+      ],
+      "cons": [
+        "Valuasi P/E relatif premium (49.1x)"
       ]
     },
     {
@@ -1643,7 +1643,7 @@
         "owner": "Publik & Saham Seri A/B (MVS)",
         "tier": "C",
         "rptRisk": false,
-        "notes": "Struktur hak suara multipel & riwayat dilusi."
+        "notes": "Struktur saham hak suara multipel (MVS) memberikan kendali besar kepada pendiri/insider dibanding kepemilikan ekonomi. Riwayat dilusi, kompensasi berbasis saham, serta ketergantungan pada pencapaian profitabilitas berkelanjutan menjadi catatan tata kelola utama."
       },
       "advanced": {
         "cfoVsNiStatus": "Waspada (CFO < Laba)",
@@ -1693,7 +1693,7 @@
         "owner": "Axiata Group Berhad",
         "tier": "B",
         "rptRisk": false,
-        "notes": "Strategi konvergensi fixed-mobile."
+        "notes": "Pengendali regional dengan rekam jejak operasional yang cukup disiplin dan strategi konvergensi fixed-mobile (XL Satu). Risiko utama ada pada persaingan ketat tarif data, integrasi bisnis broadband, dan tingkat leverage neraca."
       },
       "advanced": {
         "cfoVsNiStatus": "Waspada (CFO < Laba)",
@@ -1733,7 +1733,7 @@
         "likuiditas": 92
       },
       "metrics": {
-        "pe": 437.0,
+        "pe": 414.0,
         "pbv": 17.41,
         "der": 0.18,
         "roe": 3.8,
@@ -1743,7 +1743,7 @@
         "owner": "Elon Musk & Institusi Publik",
         "tier": "B",
         "rptRisk": false,
-        "notes": "Risiko key-person tinggi & volatil."
+        "notes": "Risiko key-person sangat tinggi serta isu tata kelola terkait paket kompensasi eksekutif dan fokus pendiri di banyak perusahaan lain. Saham sangat volatil; pantau realisasi margin otomotif, persaingan EV global, dan eksekusi produk otonom/AI."
       },
       "advanced": {
         "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
@@ -1760,7 +1760,7 @@
         "Akses pasar global dengan likuiditas tinggi"
       ],
       "cons": [
-        "Valuasi P/E relatif premium (437.0x)",
+        "Valuasi P/E relatif premium (414.0x)",
         "Pertumbuhan pendapatan melambat (-0.2%)",
         "ROE Rendah"
       ]
