@@ -47,7 +47,13 @@
       ],
       "cons": [
         "Perhatikan sentimen makro dan jadwal laporan keuangan"
-      ]
+      ],
+      "sponsor": {
+        "owner": "Pemerintah RI / MIND ID (BUMN)",
+        "tier": "A",
+        "rptRisk": false,
+        "notes": "Cadangan batu bara panjang dan riwayat dividen tinggi, namun sensitif terhadap kebijakan DMO."
+      }
     },
     {
       "code": "ANTM",
@@ -92,7 +98,13 @@
       ],
       "cons": [
         "Perhatikan sentimen makro dan jadwal laporan keuangan"
-      ]
+      ],
+      "sponsor": {
+        "owner": "Pemerintah RI / MIND ID (BUMN)",
+        "tier": "B",
+        "rptRisk": false,
+        "notes": "BUMN strategis hilirisasi mineral; tata kelola cukup baik namun laba dipengaruhi siklus nikel & emas."
+      }
     },
     {
       "code": "BRIS",
@@ -137,7 +149,13 @@
       ],
       "cons": [
         "Perhatikan sentimen makro dan jadwal laporan keuangan"
-      ]
+      ],
+      "sponsor": {
+        "owner": "Pemerintah RI / Bank Mandiri (BUMN)",
+        "tier": "A",
+        "rptRisk": false,
+        "notes": "Pemimpin perbankan syariah nasional dengan dukungan grup perbankan BUMN yang kuat."
+      }
     },
     {
       "code": "ICBP",
@@ -181,7 +199,13 @@
       ],
       "cons": [
         "Perhatikan sentimen makro dan jadwal laporan keuangan"
-      ]
+      ],
+      "sponsor": {
+        "owner": "Salim Group (PT Indofood Sukses Makmur Tbk)",
+        "tier": "B",
+        "rptRisk": false,
+        "notes": "Merek defensif sangat kuat; tetap pantau histori transaksi afiliasi seperti akuisisi Pinehill."
+      }
     },
     {
       "code": "INDF",
@@ -225,7 +249,13 @@
       ],
       "cons": [
         "Perhatikan sentimen makro dan jadwal laporan keuangan"
-      ]
+      ],
+      "sponsor": {
+        "owner": "Salim Group (First Pacific Co. Ltd)",
+        "tier": "B",
+        "rptRisk": false,
+        "notes": "Holding terintegrasi dengan valuasi diskon terhadap anak usaha; perhatikan struktur grup."
+      }
     },
     {
       "code": "NVDA",
@@ -270,7 +300,13 @@
       ],
       "cons": [
         "Perhatikan sentimen makro dan jadwal laporan keuangan"
-      ]
+      ],
+      "sponsor": {
+        "owner": "Jensen Huang & Institusi Publik",
+        "tier": "A",
+        "rptRisk": false,
+        "notes": "Pendiri memiliki skin-in-the-game kuat dengan tata kelola US SEC yang transparan."
+      }
     },
     {
       "code": "GOOGL",
@@ -315,7 +351,13 @@
       ],
       "cons": [
         "Perhatikan sentimen makro dan jadwal laporan keuangan"
-      ]
+      ],
+      "sponsor": {
+        "owner": "Larry Page & Sergey Brin (Institusi Publik)",
+        "tier": "A",
+        "rptRisk": false,
+        "notes": "Kas sangat besar dengan buyback rutin dan neraca nyaris bebas utang."
+      }
     },
     {
       "code": "BBRI",
@@ -360,7 +402,13 @@
       ],
       "cons": [
         "Perhatikan sentimen makro dan jadwal laporan keuangan"
-      ]
+      ],
+      "sponsor": {
+        "owner": "Pemerintah RI (BUMN)",
+        "tier": "A",
+        "rptRisk": false,
+        "notes": "Dividen tinggi dan likuiditas sangat dalam, namun kebijakan kadang dipengaruhi penugasan negara."
+      }
     },
     {
       "code": "BBNI",
@@ -404,7 +452,13 @@
       ],
       "cons": [
         "Perhatikan sentimen makro dan jadwal laporan keuangan"
-      ]
+      ],
+      "sponsor": {
+        "owner": "Pemerintah RI (BUMN)",
+        "tier": "A",
+        "rptRisk": false,
+        "notes": "Transformasi kualitas aset dan manajemen risiko berjalan terukur."
+      }
     },
     {
       "code": "ISAT",
@@ -449,7 +503,13 @@
       ],
       "cons": [
         "Perhatikan sentimen makro dan jadwal laporan keuangan"
-      ]
+      ],
+      "sponsor": {
+        "owner": "Ooredoo Hutchison Asia",
+        "tier": "B",
+        "rptRisk": false,
+        "notes": "Pengendali telekomunikasi global; sinergi pasca merger cukup solid dengan beban capex jaringan."
+      }
     },
     {
       "code": "KLBF",
@@ -494,7 +554,13 @@
       ],
       "cons": [
         "Perhatikan sentimen makro dan jadwal laporan keuangan"
-      ]
+      ],
+      "sponsor": {
+        "owner": "Keluarga Boenjamin Setiawan",
+        "tier": "A",
+        "rptRisk": false,
+        "notes": "Rekam jejak tata kelola konservatif, neraca bersih, dan ramah pemegang saham minoritas."
+      }
     },
     {
       "code": "MSFT",
@@ -539,7 +605,13 @@
       ],
       "cons": [
         "Perhatikan sentimen makro dan jadwal laporan keuangan"
-      ]
+      ],
+      "sponsor": {
+        "owner": "Institusi Publik (Dipimpin Satya Nadella)",
+        "tier": "A",
+        "rptRisk": false,
+        "notes": "Disiplin alokasi modal dan transformasi cloud/AI kelas dunia."
+      }
     },
     {
       "code": "META",
@@ -584,7 +656,13 @@
       ],
       "cons": [
         "Perhatikan sentimen makro dan jadwal laporan keuangan"
-      ]
+      ],
+      "sponsor": {
+        "owner": "Mark Zuckerberg & Institusi Publik",
+        "tier": "B",
+        "rptRisk": false,
+        "notes": "Kendali hak suara mayoritas pada pendiri; arus kas sangat kuat namun belanja AI besar."
+      }
     },
     {
       "code": "ADRO",
@@ -628,7 +706,13 @@
       ],
       "cons": [
         "Perhatikan sentimen makro dan jadwal laporan keuangan"
-      ]
+      ],
+      "sponsor": {
+        "owner": "Garibaldi Thohir / Grup Adaro",
+        "tier": "A",
+        "rptRisk": false,
+        "notes": "Alokasi modal konservatif dengan pembagian dividen & buyback historis yang kuat."
+      }
     },
     {
       "code": "ASII",
@@ -672,7 +756,13 @@
       ],
       "cons": [
         "Perhatikan sentimen makro dan jadwal laporan keuangan"
-      ]
+      ],
+      "sponsor": {
+        "owner": "Jardine Cycle & Carriage Ltd",
+        "tier": "A",
+        "rptRisk": false,
+        "notes": "Tata kelola berstandar regional dengan rekam jejak dividen stabil."
+      }
     },
     {
       "code": "JPM",
@@ -718,7 +808,13 @@
       ],
       "cons": [
         "Perhatikan sentimen makro dan jadwal laporan keuangan"
-      ]
+      ],
+      "sponsor": {
+        "owner": "Institusi Publik (Dipimpin Jamie Dimon)",
+        "tier": "A",
+        "rptRisk": false,
+        "notes": "Standar manajemen risiko perbankan global yang sangat disiplin."
+      }
     },
     {
       "code": "BBCA",
@@ -763,7 +859,13 @@
       ],
       "cons": [
         "Perhatikan sentimen makro dan jadwal laporan keuangan"
-      ]
+      ],
+      "sponsor": {
+        "owner": "Djarum Group (PT Dwimuria Investama Andalan)",
+        "tier": "A",
+        "rptRisk": false,
+        "notes": "Tata kelola solid, dividen konsisten, dan rekam jejak ramah pemegang saham minoritas."
+      }
     },
     {
       "code": "BMRI",
@@ -808,7 +910,13 @@
       ],
       "cons": [
         "Pertumbuhan pendapatan melambat (-10.3%)"
-      ]
+      ],
+      "sponsor": {
+        "owner": "Pemerintah RI (BUMN)",
+        "tier": "A",
+        "rptRisk": false,
+        "notes": "Eksekusi manajemen korporasi & digitalisasi sangat disiplin dalam 5 tahun terakhir."
+      }
     },
     {
       "code": "AMRT",
@@ -853,7 +961,13 @@
       ],
       "cons": [
         "Perhatikan sentimen makro dan jadwal laporan keuangan"
-      ]
+      ],
+      "sponsor": {
+        "owner": "PT Sigmantara Alfindo (Djoko Susanto)",
+        "tier": "A",
+        "rptRisk": false,
+        "notes": "Ekspansi gerai organik yang disiplin dan ramah pemegang saham publik."
+      }
     },
     {
       "code": "JSMR",
@@ -897,7 +1011,13 @@
       ],
       "cons": [
         "Perhatikan sentimen makro dan jadwal laporan keuangan"
-      ]
+      ],
+      "sponsor": {
+        "owner": "Pemerintah RI (BUMN)",
+        "tier": "B",
+        "rptRisk": false,
+        "notes": "Operator jalan tol dominan; sering terlibat proyek penugasan infrastruktur dengan utang tinggi."
+      }
     },
     {
       "code": "ITMG",
@@ -941,7 +1061,13 @@
       ],
       "cons": [
         "Perhatikan sentimen makro dan jadwal laporan keuangan"
-      ]
+      ],
+      "sponsor": {
+        "owner": "Banpu Public Company Limited",
+        "tier": "A",
+        "rptRisk": false,
+        "notes": "Neraca sangat bersih dan sangat royal membagikan dividen kepada pemegang saham."
+      }
     },
     {
       "code": "AMZN",
@@ -985,7 +1111,13 @@
       ],
       "cons": [
         "Perhatikan sentimen makro dan jadwal laporan keuangan"
-      ]
+      ],
+      "sponsor": {
+        "owner": "Jeff Bezos & Institusi Publik",
+        "tier": "A",
+        "rptRisk": false,
+        "notes": "Tata kelola US SEC solid dengan fokus reinvestasi arus kas jangka panjang."
+      }
     },
     {
       "code": "KO",
@@ -1030,7 +1162,13 @@
       ],
       "cons": [
         "Perhatikan sentimen makro dan jadwal laporan keuangan"
-      ]
+      ],
+      "sponsor": {
+        "owner": "Institusi Publik (Berkshire Hathaway, Vanguard)",
+        "tier": "A",
+        "rptRisk": false,
+        "notes": "Rekam jejak dividen aristokrat dan tata kelola global yang sangat stabil."
+      }
     },
     {
       "code": "UNVR",
@@ -1074,7 +1212,13 @@
       ],
       "cons": [
         "Perhatikan sentimen makro dan jadwal laporan keuangan"
-      ]
+      ],
+      "sponsor": {
+        "owner": "Unilever Indonesia Holding B.V.",
+        "tier": "B",
+        "rptRisk": false,
+        "notes": "Merek FMCG global kuat dengan dividen besar, namun perlu pantau royalti dan tren pangsa pasar."
+      }
     },
     {
       "code": "MIKA",
@@ -1119,7 +1263,13 @@
       ],
       "cons": [
         "Perhatikan sentimen makro dan jadwal laporan keuangan"
-      ]
+      ],
+      "sponsor": {
+        "owner": "Keluarga Handojo / PT Mitra Keluarga",
+        "tier": "A",
+        "rptRisk": false,
+        "notes": "Operasional rumah sakit sangat efisien dengan neraca hampir bebas utang."
+      }
     },
     {
       "code": "PGAS",
@@ -1163,7 +1313,13 @@
       ],
       "cons": [
         "Perhatikan sentimen makro dan jadwal laporan keuangan"
-      ]
+      ],
+      "sponsor": {
+        "owner": "PT Pertamina (Persero) / Pemerintah RI",
+        "tier": "B",
+        "rptRisk": false,
+        "notes": "Posisi dominan di pipa gas bumi, namun kinerja dipengaruhi regulasi harga gas (HGBT)."
+      }
     },
     {
       "code": "TLKM",
@@ -1208,7 +1364,13 @@
       ],
       "cons": [
         "Perhatikan sentimen makro dan jadwal laporan keuangan"
-      ]
+      ],
+      "sponsor": {
+        "owner": "Pemerintah RI (BUMN)",
+        "tier": "A",
+        "rptRisk": false,
+        "notes": "Infrastruktur telekomunikasi terluas dengan arus kas dan dividen yang stabil."
+      }
     },
     {
       "code": "AAPL",
@@ -1253,7 +1415,13 @@
       ],
       "cons": [
         "Valuasi P/E relatif premium (37.6x)"
-      ]
+      ],
+      "sponsor": {
+        "owner": "Institusi Publik (Vanguard, BlackRock, Berkshire)",
+        "tier": "A",
+        "rptRisk": false,
+        "notes": "Alokasi modal buyback kelas dunia dengan tata kelola US SEC yang transparan."
+      }
     },
     {
       "code": "BRK-B",
@@ -1296,7 +1464,13 @@
       ],
       "cons": [
         "Perhatikan sentimen makro dan jadwal laporan keuangan"
-      ]
+      ],
+      "sponsor": {
+        "owner": "Warren Buffett & Institusi Publik",
+        "tier": "A",
+        "rptRisk": false,
+        "notes": "Standar emas tata kelola, disiplin modal, dan keberpihakan pada pemegang saham jangka panjang."
+      }
     },
     {
       "code": "INCO",
@@ -1340,7 +1514,13 @@
       ],
       "cons": [
         "Perhatikan sentimen makro dan jadwal laporan keuangan"
-      ]
+      ],
+      "sponsor": {
+        "owner": "PT MIND ID & Vale Canada Ltd",
+        "tier": "B",
+        "rptRisk": false,
+        "notes": "Struktur pengendali bersama (BUMN & tambang global); fokus pada proyek hilirisasi HPAL."
+      }
     },
     {
       "code": "MDKA",
@@ -1383,7 +1563,13 @@
       ],
       "cons": [
         "Perhatikan sentimen makro dan jadwal laporan keuangan"
-      ]
+      ],
+      "sponsor": {
+        "owner": "Saratoga Investama Sedaya & Grup Provident",
+        "tier": "B",
+        "rptRisk": false,
+        "notes": "Dukungan grup investasi ternama; perlu mencermati leverage dan biaya ekspansi proyek."
+      }
     },
     {
       "code": "GOTO",
@@ -1427,7 +1613,13 @@
       "cons": [
         "Valuasi P/E relatif premium (34.3x)",
         "ROE Rendah"
-      ]
+      ],
+      "sponsor": {
+        "owner": "Publik & Saham Seri A/B (MVS)",
+        "tier": "C",
+        "rptRisk": false,
+        "notes": "Struktur saham hak suara multipel & riwayat dilusi besar pasca IPO perlu dicermati."
+      }
     },
     {
       "code": "SMGR",
@@ -1470,7 +1662,13 @@
       ],
       "cons": [
         "ROE Rendah"
-      ]
+      ],
+      "sponsor": {
+        "owner": "Pemerintah RI (BUMN)",
+        "tier": "B",
+        "rptRisk": false,
+        "notes": "Pemimpin pasar semen BUMN; tantangan utama ada pada oversupply industri."
+      }
     },
     {
       "code": "EXCL",
@@ -1514,7 +1712,13 @@
       "cons": [
         "DER Tinggi (2.2x)",
         "ROE Rendah"
-      ]
+      ],
+      "sponsor": {
+        "owner": "Axiata Group & Sinar Mas",
+        "tier": "B",
+        "rptRisk": false,
+        "notes": "Pasca merger XLSMART; perlu mencermati integrasi operasional serta rasio utang (DER)."
+      }
     },
     {
       "code": "TSLA",
@@ -1559,7 +1763,13 @@
         "Valuasi P/E relatif premium (437.0x)",
         "Pertumbuhan pendapatan melambat (-0.2%)",
         "ROE Rendah"
-      ]
+      ],
+      "sponsor": {
+        "owner": "Elon Musk & Institusi Publik",
+        "tier": "B",
+        "rptRisk": false,
+        "notes": "Kepemimpinan visioner namun risiko volatilitas dan tata kelola orang kunci (key-person risk) tinggi."
+      }
     }
   ]
 }
