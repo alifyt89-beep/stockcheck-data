@@ -1,4 +1,5 @@
 import json
+from pathlib import Path
 import time
 from datetime import datetime, timezone
 import yfinance as yf
@@ -48,19 +49,22 @@ TICKERS = [
 # Template metadata pengendali / tata kelola (opsional, bisa kamu lengkapi manual).
 # rptRisk=True akan muncul di filter "Risiko RPT" dan tab "Portofolio" di v3.8.0.
 SPONSOR_MAP = {
-    "BBCA": {"owner": "Djarum Group (PT Dwimuria Investama Andalan)", "tier": "A", "rptRisk": False, "notes": "Tata kelola solid, dividen konsisten."},
-    "BBRI": {"owner": "Pemerintah RI (BUMN)", "tier": "A", "rptRisk": False, "notes": "Rasio dividen tinggi dan likuiditas dalam."},
-    "BMRI": {"owner": "Pemerintah RI (BUMN)", "tier": "A", "rptRisk": False, "notes": "Eksekusi korporasi & digitalisasi disiplin."},
-    "BBNI": {"owner": "Pemerintah RI (BUMN)", "tier": "A", "rptRisk": False, "notes": "Kualitas aset membaik pasca transformasi."},
-    "ADRO": {"owner": "Garibaldi Thohir / Grup Adaro", "tier": "A", "rptRisk": False, "notes": "Alokasi modal konservatif & dividen kuat."},
-    "ASII": {"owner": "Jardine Cycle & Carriage Ltd", "tier": "A", "rptRisk": False, "notes": "Tata kelola regional & dividen stabil."},
-    "AMRT": {"owner": "PT Sigmantara Alfindo (Djoko Susanto)", "tier": "A", "rptRisk": False, "notes": "Ekspansi organik disiplin."},
-    "ICBP": {"owner": "Salim Group (PT Indofood Sukses Makmur Tbk)", "tier": "B", "rptRisk": False, "notes": "Merek kuat; cermati riwayat akuisisi afiliasi."},
-    "GOTO": {"owner": "Publik & Saham Seri A/B (MVS)", "tier": "C", "rptRisk": False, "notes": "Struktur hak suara multipel & riwayat dilusi."},
-    "AAPL": {"owner": "Institusi Publik", "tier": "A", "rptRisk": False, "notes": "Buyback konsisten & tata kelola SEC transparan."},
-    "MSFT": {"owner": "Institusi Publik", "tier": "A", "rptRisk": False, "notes": "Disiplin kapital & cloud/AI kuat."},
-    "NVDA": {"owner": "Jensen Huang & Institusi Publik", "tier": "A", "rptRisk": False, "notes": "Skin-in-the-game pendiri kuat."},
-    "GOOGL": {"owner": "Larry Page & Sergey Brin (Institusi Publik)", "tier": "A", "rptRisk": False, "notes": "Kas besar & neraca bersih."},
+   def load_sponsors():
+    sponsors = dict(SPONSOR_MAP)
+    ext_path = Path(__file__).with_name("sponsors.json")
+    if ext_path.exists():
+        with open(ext_path, "r", encoding="utf-8") as f:
+            data = json.load(f)
+        for k, v in data.items():
+            sponsors[k] = {
+                "owner": v.get("owner") or "Perlu verifikasi pengendali",
+                "tier": v.get("tier") or "B",
+                "rptRisk": bool(v.get("rptRisk", False)),
+                "notes": v.get("notes") or "",
+            }
+    return sponsors
+
+ALL_SPONSORS = load_sponsors()
 }
 
 
@@ -311,10 +315,10 @@ def analyze_stock(code, yf_symbol, market, currency, sector, sector_group):
     if not cons:
         cons.append("Perhatikan sentimen makro dan jadwal laporan keuangan")
 
-    sponsor_data = SPONSOR_MAP.get(
-        code,
-        {"owner": "Belum dicatat", "tier": "B", "rptRisk": False, "notes": ""},
-    )
+   sponsor_data = ALL_SPONSORS.get(
+    code,
+    {"owner": "Perlu verifikasi pengendali", "tier": "B", "rptRisk": False, "notes": ""},
+)
 
     return {
         "code": code,
