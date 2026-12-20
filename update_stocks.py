@@ -1,7 +1,7 @@
 import json
-from pathlib import Path
 import time
 from datetime import datetime, timezone
+from pathlib import Path
 import yfinance as yf
 
 # Daftar emiten: (ticker_display, yfinance_symbol, market, currency, sector, sectorGroup)
@@ -46,26 +46,70 @@ TICKERS = [
     ("KO", "KO", "US", "USD", "Consumer", "Consumer"),
 ]
 
-# Template metadata pengendali / tata kelola (opsional, bisa kamu lengkapi manual).
-# rptRisk=True akan muncul di filter "Risiko RPT" dan tab "Portofolio" di v3.8.0.
+# Metadata pengendali / tata kelola lengkap untuk seluruh 35 emiten.
+# rptRisk=True akan muncul di filter "Risiko RPT" dan tab "Portofolio".
+# Jika ada file sponsors.json di folder yang sama, nilainya akan menimpa map ini.
 SPONSOR_MAP = {
-   def load_sponsors():
+    "BBCA": {"owner": "Djarum Group (PT Dwimuria Investama Andalan)", "tier": "A", "rptRisk": False, "notes": "Tata kelola solid, dividen konsisten."},
+    "BBRI": {"owner": "Pemerintah RI (BUMN)", "tier": "A", "rptRisk": False, "notes": "Rasio dividen tinggi dan likuiditas dalam."},
+    "BMRI": {"owner": "Pemerintah RI (BUMN)", "tier": "A", "rptRisk": False, "notes": "Eksekusi korporasi & digitalisasi disiplin."},
+    "BBNI": {"owner": "Pemerintah RI (BUMN)", "tier": "A", "rptRisk": False, "notes": "Kualitas aset membaik pasca transformasi."},
+    "BRIS": {"owner": "PT Bank Mandiri Tbk / BUMN", "tier": "A", "rptRisk": False, "notes": "Bank syariah terbesar, sinergi induk kuat."},
+    "TLKM": {"owner": "Pemerintah RI (BUMN)", "tier": "A", "rptRisk": False, "notes": "Pemimpin infrastruktur telekomunikasi."},
+    "ISAT": {"owner": "Ooredoo & CK Hutchison", "tier": "B", "rptRisk": False, "notes": "Fokus efisiensi pasca merger."},
+    "EXCL": {"owner": "Axiata Group Berhad", "tier": "B", "rptRisk": False, "notes": "Strategi konvergensi fixed-mobile."},
+    "GOTO": {"owner": "Publik & Saham Seri A/B (MVS)", "tier": "C", "rptRisk": False, "notes": "Struktur hak suara multipel & riwayat dilusi."},
+    "ADRO": {"owner": "Garibaldi Thohir / Grup Adaro", "tier": "A", "rptRisk": False, "notes": "Alokasi modal konservatif & dividen kuat."},
+    "PTBA": {"owner": "MIND ID (Pemerintah RI)", "tier": "A", "rptRisk": False, "notes": "Dividen tinggi, tergantung siklus batu bara."},
+    "ITMG": {"owner": "Banpu Public Company Ltd", "tier": "A", "rptRisk": False, "notes": "Kas besar & rasio dividen atraktif."},
+    "PGAS": {"owner": "PT Pertamina / Pemerintah RI", "tier": "B", "rptRisk": False, "notes": "Pantau regulasi harga gas & proyek."},
+    "ANTM": {"owner": "MIND ID (Pemerintah RI)", "tier": "B", "rptRisk": False, "notes": "Hilirisasi nikel & emas."},
+    "MDKA": {"owner": "Saratoga / Provident Capital", "tier": "B", "rptRisk": False, "notes": "Ekspansi proyek butuh capex besar."},
+    "INCO": {"owner": "MIND ID & Vale Canada", "tier": "A", "rptRisk": False, "notes": "Tata kelola global, biaya energi rendah."},
+    "ASII": {"owner": "Jardine Cycle & Carriage Ltd", "tier": "A", "rptRisk": False, "notes": "Tata kelola regional & dividen stabil."},
+    "ICBP": {"owner": "Salim Group (PT Indofood Sukses Makmur Tbk)", "tier": "B", "rptRisk": False, "notes": "Merek kuat; cermati riwayat akuisisi afiliasi."},
+    "INDF": {"owner": "Salim Group (First Pacific)", "tier": "B", "rptRisk": False, "notes": "Holding terdiversifikasi; pantau utang afiliasi."},
+    "UNVR": {"owner": "Unilever Indonesia Holding B.V.", "tier": "A", "rptRisk": False, "notes": "Standar tata kelola multinasional."},
+    "AMRT": {"owner": "PT Sigmantara Alfindo (Djoko Susanto)", "tier": "A", "rptRisk": False, "notes": "Ekspansi organik disiplin."},
+    "KLBF": {"owner": "Keluarga Boenjamin Setiawan", "tier": "A", "rptRisk": False, "notes": "Neraca bersih & dividen konsisten."},
+    "MIKA": {"owner": "PT Mitra Keluarga Karyasehat / Keluarga", "tier": "A", "rptRisk": False, "notes": "Margin tinggi & manajemen konservatif."},
+    "JSMR": {"owner": "Pemerintah RI (BUMN)", "tier": "B", "rptRisk": False, "notes": "Aset konsesi kuat; pantau beban bunga."},
+    "SMGR": {"owner": "Pemerintah RI (BUMN)", "tier": "B", "rptRisk": False, "notes": "Pemimpin pasar semen nasional."},
+    "AAPL": {"owner": "Institusi Publik", "tier": "A", "rptRisk": False, "notes": "Buyback konsisten & tata kelola SEC transparan."},
+    "MSFT": {"owner": "Institusi Publik", "tier": "A", "rptRisk": False, "notes": "Disiplin kapital & cloud/AI kuat."},
+    "NVDA": {"owner": "Jensen Huang & Institusi Publik", "tier": "A", "rptRisk": False, "notes": "Skin-in-the-game pendiri kuat."},
+    "GOOGL": {"owner": "Larry Page & Sergey Brin (Institusi Publik)", "tier": "A", "rptRisk": False, "notes": "Kas besar & neraca bersih."},
+    "AMZN": {"owner": "Jeff Bezos & Institusi Publik", "tier": "A", "rptRisk": False, "notes": "Alokasi modal jangka panjang."},
+    "META": {"owner": "Mark Zuckerberg & Institusi Publik", "tier": "B", "rptRisk": False, "notes": "Hak suara terkonsentrasi pada pendiri."},
+    "TSLA": {"owner": "Elon Musk & Institusi Publik", "tier": "B", "rptRisk": False, "notes": "Risiko key-person tinggi & volatil."},
+    "BRK-B": {"owner": "Warren Buffett & Institusi Publik", "tier": "A", "rptRisk": False, "notes": "Standar emas tata kelola & alokasi modal."},
+    "JPM": {"owner": "Institusi Publik", "tier": "A", "rptRisk": False, "notes": "Bank terbesar AS dengan kontrol risiko ketat."},
+    "KO": {"owner": "Institusi Publik & Berkshire Hathaway", "tier": "A", "rptRisk": False, "notes": "Dividen aristocrat & arus kas stabil."},
+}
+
+
+def load_sponsors():
+    """Muat SPONSOR_MAP bawaan lalu gabungkan dengan sponsors.json eksternal jika tersedia."""
     sponsors = dict(SPONSOR_MAP)
     ext_path = Path(__file__).with_name("sponsors.json")
     if ext_path.exists():
-        with open(ext_path, "r", encoding="utf-8") as f:
-            data = json.load(f)
-        for k, v in data.items():
-            sponsors[k] = {
-                "owner": v.get("owner") or "Perlu verifikasi pengendali",
-                "tier": v.get("tier") or "B",
-                "rptRisk": bool(v.get("rptRisk", False)),
-                "notes": v.get("notes") or "",
-            }
+        try:
+            with open(ext_path, "r", encoding="utf-8") as f:
+                data = json.load(f)
+            for k, v in data.items():
+                sponsors[k] = {
+                    "owner": v.get("owner") or "Perlu verifikasi pengendali",
+                    "tier": v.get("tier") or "B",
+                    "rptRisk": bool(v.get("rptRisk", False)),
+                    "notes": v.get("notes") or "",
+                }
+            print(f"Loaded {len(data)} entri sponsor dari sponsors.json")
+        except Exception as e:
+            print(f"Peringatan: gagal membaca sponsors.json ({e}), memakai SPONSOR_MAP bawaan.")
     return sponsors
 
+
 ALL_SPONSORS = load_sponsors()
-}
 
 
 def safe_num(val, decimals=2, default=None):
@@ -110,13 +154,10 @@ def normalize_div_yield(raw_val):
     n = safe_num(raw_val, 4, None)
     if n is None or n <= 0:
         return 0.0
-    # Jika nilainya <= 0.35 kemungkinan besar desimal (mis. 0.045 = 4.5%)
     if n <= 0.35:
         return round(n * 100, 2)
-    # Jika sudah dalam persen (mis. 4.5 = 4.5%, atau 12.3 = 12.3%)
     if n <= 35:
         return round(n, 2)
-    # Jika anomali ekstrem (mis. 394 -> 3.94%), bagi 100
     return round(n / 100, 2) if n / 100 <= 30 else 0.0
 
 
@@ -315,10 +356,10 @@ def analyze_stock(code, yf_symbol, market, currency, sector, sector_group):
     if not cons:
         cons.append("Perhatikan sentimen makro dan jadwal laporan keuangan")
 
-   sponsor_data = ALL_SPONSORS.get(
-    code,
-    {"owner": "Perlu verifikasi pengendali", "tier": "B", "rptRisk": False, "notes": ""},
-)
+    sponsor_data = ALL_SPONSORS.get(
+        code,
+        {"owner": "Perlu verifikasi pengendali", "tier": "B", "rptRisk": False, "notes": ""},
+    )
 
     return {
         "code": code,
