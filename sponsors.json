@@ -1,37 +1,212 @@
 {
-  "BBCA": { "owner": "Djarum Group (PT Dwimuria Investama Andalan)", "tier": "A", "rptRisk": false, "notes": "Tata kelola solid, dividen konsisten." },
-  "BBRI": { "owner": "Pemerintah RI (BUMN)", "tier": "A", "rptRisk": false, "notes": "Rasio dividen tinggi dan likuiditas dalam." },
-  "BMRI": { "owner": "Pemerintah RI (BUMN)", "tier": "A", "rptRisk": false, "notes": "Eksekusi korporasi & digitalisasi disiplin." },
-  "BBNI": { "owner": "Pemerintah RI (BUMN)", "tier": "A", "rptRisk": false, "notes": "Kualitas aset membaik pasca transformasi." },
-  "BRIS": { "owner": "PT Bank Mandiri Tbk / BUMN", "tier": "A", "rptRisk": false, "notes": "Bank syariah terbesar, sinergi induk kuat." },
-  "TLKM": { "owner": "Pemerintah RI (BUMN)", "tier": "A", "rptRisk": false, "notes": "Pemimpin infrastruktur telekomunikasi." },
-  "ISAT": { "owner": "Ooredoo & CK Hutchison", "tier": "B", "rptRisk": false, "notes": "Fokus efisiensi pasca merger." },
-  "EXCL": { "owner": "Axiata Group Berhad", "tier": "B", "rptRisk": false, "notes": "Strategi konvergensi fixed-mobile." },
-  "GOTO": { "owner": "Publik & Saham Seri A/B (MVS)", "tier": "C", "rptRisk": false, "notes": "Struktur hak suara multipel & riwayat dilusi." },
-  "ADRO": { "owner": "Garibaldi Thohir / Grup Adaro", "tier": "A", "rptRisk": false, "notes": "Alokasi modal konservatif & dividen kuat." },
-  "PTBA": { "owner": "MIND ID (Pemerintah RI)", "tier": "A", "rptRisk": false, "notes": "Dividen tinggi, tergantung siklus batu bara." },
-  "ITMG": { "owner": "Banpu Public Company Ltd", "tier": "A", "rptRisk": false, "notes": "Kas besar & rasio dividen atraktif." },
-  "PGAS": { "owner": "PT Pertamina / Pemerintah RI", "tier": "B", "rptRisk": false, "notes": "Pantau regulasi harga gas & proyek." },
-  "ANTM": { "owner": "MIND ID (Pemerintah RI)", "tier": "B", "rptRisk": false, "notes": "Hilirisasi nikel & emas." },
-  "MDKA": { "owner": "Saratoga / Provident Capital", "tier": "B", "rptRisk": false, "notes": "Ekspansi proyek butuh capex besar." },
-  "INCO": { "owner": "MIND ID & Vale Canada", "tier": "A", "rptRisk": false, "notes": "Tata kelola global, biaya energi rendah." },
-  "ASII": { "owner": "Jardine Cycle & Carriage Ltd", "tier": "A", "rptRisk": false, "notes": "Tata kelola regional & dividen stabil." },
-  "ICBP": { "owner": "Salim Group (PT Indofood Sukses Makmur Tbk)", "tier": "B", "rptRisk": false, "notes": "Merek kuat; cermati riwayat akuisisi afiliasi." },
-  "INDF": { "owner": "Salim Group (First Pacific)", "tier": "B", "rptRisk": false, "notes": "Holding terdiversifikasi; pantau utang afiliasi." },
-  "UNVR": { "owner": "Unilever Indonesia Holding B.V.", "tier": "A", "rptRisk": false, "notes": "Standar tata kelola multinasional." },
-  "AMRT": { "owner": "PT Sigmantara Alfindo (Djoko Susanto)", "tier": "A", "rptRisk": false, "notes": "Ekspansi organik disiplin." },
-  "KLBF": { "owner": "Keluarga Boenjamin Setiawan", "tier": "A", "rptRisk": false, "notes": "Neraca bersih & dividen konsisten." },
-  "MIKA": { "owner": "PT Mitra Keluarga Karyasehat / Keluarga", "tier": "A", "rptRisk": false, "notes": "Margin tinggi & manajemen konservatif." },
-  "JSMR": { "owner": "Pemerintah RI (BUMN)", "tier": "B", "rptRisk": false, "notes": "Aset konsesi kuat; pantau beban bunga." },
-  "SMGR": { "owner": "Pemerintah RI (BUMN)", "tier": "B", "rptRisk": false, "notes": "Pemimpin pasar semen nasional." },
-  "AAPL": { "owner": "Institusi Publik", "tier": "A", "rptRisk": false, "notes": "Buyback konsisten & tata kelola SEC transparan." },
-  "MSFT": { "owner": "Institusi Publik", "tier": "A", "rptRisk": false, "notes": "Disiplin kapital & cloud/AI kuat." },
-  "NVDA": { "owner": "Jensen Huang & Institusi Publik", "tier": "A", "rptRisk": false, "notes": "Skin-in-the-game pendiri kuat." },
-  "GOOGL": { "owner": "Larry Page & Sergey Brin (Institusi Publik)", "tier": "A", "rptRisk": false, "notes": "Kas besar & neraca bersih." },
-  "AMZN": { "owner": "Jeff Bezos & Institusi Publik", "tier": "A", "rptRisk": false, "notes": "Alokasi modal jangka panjang." },
-  "META": { "owner": "Mark Zuckerberg & Institusi Publik", "tier": "B", "rptRisk": false, "notes": "Hak suara terkonsentrasi pada pendiri." },
-  "TSLA": { "owner": "Elon Musk & Institusi Publik", "tier": "B", "rptRisk": false, "notes": "Risiko key-person tinggi & volatil." },
-  "BRK-B": { "owner": "Warren Buffett & Institusi Publik", "tier": "A", "rptRisk": false, "notes": "Standar emas tata kelola & alokasi modal." },
-  "JPM": { "owner": "Institusi Publik", "tier": "A", "rptRisk": false, "notes": "Bank terbesar AS dengan kontrol risiko ketat." },
-  "KO": { "owner": "Institusi Publik & Berkshire Hathaway", "tier": "A", "rptRisk": false, "notes": "Dividen aristocrat & arus kas stabil." }
+  "BBCA": {
+    "owner": "Djarum Group (PT Dwimuria Investama Andalan)",
+    "tier": "A",
+    "rptRisk": false,
+    "notes": "Bank swasta terbesar di Indonesia dengan rekam jejak tata kelola sangat baik dan transparan. Porsi dana murah (CASA) dominan menjaga margin bunga bersih (NIM) tetap solid, kebijakan dividen konsisten, serta alokasi modal sangat konservatif tanpa risiko transaksi afiliasi yang membebani minoritas."
+  },
+  "BBRI": {
+    "owner": "Pemerintah RI (BUMN)",
+    "tier": "A",
+    "rptRisk": false,
+    "notes": "Pemimpin segmen mikro dan UMKM dengan rasio pembagian dividen tinggi serta likuiditas pasar sangat dalam. Tata kelola diawasi ketat oleh Kementerian BUMN dan OJK; hal utama yang perlu dipantau adalah kualitas kredit mikro (NPL/LAR) dan penugasan program pemerintah."
+  },
+  "BMRI": {
+    "owner": "Pemerintah RI (BUMN)",
+    "tier": "A",
+    "rptRisk": false,
+    "notes": "Bank korporasi terbesar dengan eksekusi transformasi digital (Livin' dan Kopra) yang disiplin. Kualitas aset dan efisiensi operasional terus membaik dengan kebijakan dividen menarik; pantau eksposur kredit korporasi besar dan penugasan proyek BUMN."
+  },
+  "BBNI": {
+    "owner": "Pemerintah RI (BUMN)",
+    "tier": "A",
+    "rptRisk": false,
+    "notes": "Fokus transformasi ke kredit korporasi berkualitas tinggi dan segmen konsumer berisiko lebih rendah telah memperbaiki profil aset dan profitabilitas. Tata kelola cukup baik; cermati konsistensi NIM dan pertumbuhan dana murah dibanding bank KBMI 4 lainnya."
+  },
+  "BRIS": {
+    "owner": "PT Bank Mandiri Tbk / BUMN",
+    "tier": "A",
+    "rptRisk": false,
+    "notes": "Bank syariah terbesar hasil merger BUMN dengan sinergi ekosistem yang kuat bersama induk (Bank Mandiri). Pertumbuhan pembiayaan dan tabungan wadiah konsisten tinggi; perhatikan potensi aksi korporasi terkait porsi saham pengendali dan free float."
+  },
+  "TLKM": {
+    "owner": "Pemerintah RI (BUMN)",
+    "tier": "A",
+    "rptRisk": false,
+    "notes": "Penguasa infrastruktur telekomunikasi nasional (Telkomsel, IndiHome, data center) dengan arus kas operasi kuat dan dividen rutin. Tata kelola mapan; risiko utama ada pada perang tarif industri, beban capex digital, dan disiplin alokasi modal investasi startup."
+  },
+  "ISAT": {
+    "owner": "Ooredoo & CK Hutchison",
+    "tier": "B",
+    "rptRisk": false,
+    "notes": "Didukung dua grup telekomunikasi global pasca merger dengan fokus pada efisiensi jaringan dan ekspansi kapasitas. Sinergi pasca merger mulai terasa di margin; pantau beban utang, kebutuhan capex spektrum, serta konsistensi pembayaran dividen."
+  },
+  "EXCL": {
+    "owner": "Axiata Group Berhad",
+    "tier": "B",
+    "rptRisk": false,
+    "notes": "Pengendali regional dengan rekam jejak operasional yang cukup disiplin dan strategi konvergensi fixed-mobile (XL Satu). Risiko utama ada pada persaingan ketat tarif data, integrasi bisnis broadband, dan tingkat leverage neraca."
+  },
+  "GOTO": {
+    "owner": "Publik & Saham Seri A/B (MVS)",
+    "tier": "C",
+    "rptRisk": false,
+    "notes": "Struktur saham hak suara multipel (MVS) memberikan kendali besar kepada pendiri/insider dibanding kepemilikan ekonomi. Riwayat dilusi, kompensasi berbasis saham, serta ketergantungan pada pencapaian profitabilitas berkelanjutan menjadi catatan tata kelola utama."
+  },
+  "ADRO": {
+    "owner": "Garibaldi Thohir / Grup Adaro",
+    "tier": "A",
+    "rptRisk": false,
+    "notes": "Reputasi alokasi modal konservatif, neraca kas tebal, dan konsistensi dividen yang sangat ramah pemegang saham. Transisi bisnis ke energi terbarukan dan mineral (aluminium) dijalankan bertahap; pantau dampak restrukturisasi aset dan siklus komoditas."
+  },
+  "PTBA": {
+    "owner": "MIND ID (Pemerintah RI)",
+    "tier": "A",
+    "rptRisk": false,
+    "notes": "Emiten tambang batu bara BUMN dengan cadangan besar, biaya produksi kompetitif, dan rasio dividen historis sangat tinggi. Cermati risiko regulasi DMO (Domestic Market Obligation), penugasan proyek hilirisasi, dan ketergantungan pada harga batu bara acuan."
+  },
+  "ITMG": {
+    "owner": "Banpu Public Company Ltd",
+    "tier": "A",
+    "rptRisk": false,
+    "notes": "Dikelola dengan neraca sangat bersih, kas melimpah, dan kebijakan pembagian dividen yang sangat atraktif bagi ritel. Risiko utama berasal dari umur cadangan tambang yang terbatas sehingga akuisisi tambang baru dan diversifikasi energi menjadi krusial."
+  },
+  "PGAS": {
+    "owner": "PT Pertamina / Pemerintah RI",
+    "tier": "B",
+    "rptRisk": false,
+    "notes": "Memiliki posisi strategis pada infrastruktur distribusi dan transmisi gas nasional. Risiko tata kelola dan kinerja lebih banyak dipengaruhi oleh kebijakan harga gas pemerintah (HGBT), penyelesaian sengketa kontrak, serta beban capex proyek pipanisasi."
+  },
+  "ANTM": {
+    "owner": "MIND ID (Pemerintah RI)",
+    "tier": "B",
+    "rptRisk": false,
+    "notes": "Tulang punggung hilirisasi nikel dan perdagangan emas nasional di bawah holding tambang BUMN. Kinerja sangat siklikal mengikuti harga nikel dan emas global; perhatikan kualitas eksekusi proyek JV baterai EV dan disiplin manajemen biaya."
+  },
+  "MDKA": {
+    "owner": "Saratoga / Provident Capital",
+    "tier": "B",
+    "rptRisk": false,
+    "notes": "Didukung investor institusi berpengalaman di sektor sumber daya alam dengan portofolio emas, tembaga, dan nikel. Ekspansi proyek skala besar membutuhkan belanja modal (capex) dan pendanaan utang tinggi sehingga eksekusi dan jadwal produksi harus dipantau ketat."
+  },
+  "INCO": {
+    "owner": "MIND ID & Vale Canada",
+    "tier": "A",
+    "rptRisk": false,
+    "notes": "Menerapkan standar tata kelola dan ESG global dari Vale Canada dengan keunggulan biaya energi rendah (PLTA). Risiko utama terkait dinamika perizinan pertambangan, transisi kepemilikan pasca divestasi, dan kebutuhan capex smelter baru."
+  },
+  "ASII": {
+    "owner": "Jardine Cycle & Carriage Ltd",
+    "tier": "A",
+    "rptRisk": false,
+    "notes": "Konglomerasi paling mapan di IDX dengan standar tata kelola regional yang solid, neraca kuat, dan dividen konsisten. Diversifikasi ke otomotif, alat berat (UNTR), keuangan, dan agribisnis meredam volatilitas; pantau disrupsi kendaraan listrik terhadap pangsa pasar."
+  },
+  "ICBP": {
+    "owner": "Salim Group (PT Indofood Sukses Makmur Tbk)",
+    "tier": "B",
+    "rptRisk": false,
+    "notes": "Memiliki merek konsumen sangat kuat (Indomie) dengan margin dan arus kas operasional stabil. Catatan tata kelola utama adalah riwayat akuisisi afiliasi skala besar (Pinehill) yang menambah beban utang dolar dan membuat pasar lebih berhati-hati terhadap RPT."
+  },
+  "INDF": {
+    "owner": "Salim Group (First Pacific)",
+    "tier": "B",
+    "rptRisk": false,
+    "notes": "Holding pangan terintegrasi dari hulu ke hilir dengan valuasi biasanya terdiskon (holding discount) dibanding ICBP. Pantau pengelolaan utang valas di tingkat grup, transaksi antar entitas terafiliasi, dan konsistensi alokasi modal."
+  },
+  "UNVR": {
+    "owner": "Unilever Indonesia Holding B.V.",
+    "tier": "A",
+    "rptRisk": false,
+    "notes": "Standar tata kelola multinasional yang sangat tinggi, transparan, dan konsisten membagikan hampir seluruh laba sebagai dividen. Risiko bukan pada tata kelola, melainkan persaingan merek lokal, tekanan pangsa pasar, dan perlambatan pertumbuhan pendapatan."
+  },
+  "AMRT": {
+    "owner": "PT Sigmantara Alfindo (Djoko Susanto)",
+    "tier": "A",
+    "rptRisk": false,
+    "notes": "Pengendali fokus pada ekspansi organik jaringan minimarket (Alfamart) yang disiplin dengan perputaran kas negatif (cash conversion cycle sangat baik). Tata kelola bersih dan minim drama; perhatikan tekanan biaya sewa, gaji, dan ekspansi luar Jawa."
+  },
+  "KLBF": {
+    "owner": "Keluarga Boenjamin Setiawan",
+    "tier": "A",
+    "rptRisk": false,
+    "notes": "Emiten farmasi dan kesehatan swasta dengan manajemen konservatif, neraca minim utang, dan rekam jejak dividen stabil. Penguatan segmen obat resep, biologi, dan distribusi menjadi penopang pertumbuhan; pantau sensitivitas bahan baku impor terhadap kurs USD."
+  },
+  "MIKA": {
+    "owner": "PT Mitra Keluarga Karyasehat / Keluarga",
+    "tier": "A",
+    "rptRisk": false,
+    "notes": "Jaringan rumah sakit swasta dengan margin profitabilitas tertinggi di sektornya dan manajemen sangat disiplin dalam ekspansi. Neraca nyaris tanpa utang dengan arus kas kuat; perhatikan valuasi yang cenderung premium dan regulasi layanan kesehatan."
+  },
+  "JSMR": {
+    "owner": "Pemerintah RI (BUMN)",
+    "tier": "B",
+    "rptRisk": false,
+    "notes": "Pemegang konsesi jalan tol terbesar dengan pendapatan berulang (recurring) dan penyesuaian tarif berkala. Karena sifat bisnis padat modal, risiko utama ada pada beban utang, sensitivitas suku bunga, serta kebutuhan capex ruas tol baru."
+  },
+  "SMGR": {
+    "owner": "Pemerintah RI (BUMN)",
+    "tier": "B",
+    "rptRisk": false,
+    "notes": "Pemimpin pasar semen nasional dengan jaringan distribusi terluas dan efisiensi logistik yang kuat. Tantangan utama berasal dari kondisi kelebihan pasokan (oversupply) industri semen dalam negeri, beban biaya energi, dan daya beli sektor properti."
+  },
+  "AAPL": {
+    "owner": "Institusi Publik",
+    "tier": "A",
+    "rptRisk": false,
+    "notes": "Tata kelola kelas dunia dengan pelaporan SEC transparan, ekosistem produk sangat kuat, dan program buyback saham paling konsisten di dunia. Risiko utama lebih bersifat makro/regulasi antitrust dan ketergantungan rantai pasok di Asia."
+  },
+  "MSFT": {
+    "owner": "Institusi Publik",
+    "tier": "A",
+    "rptRisk": false,
+    "notes": "Eksekusi manajemen dan disiplin alokasi modal sangat tinggi dengan arus kas bebas melimpah dari cloud (Azure), software enterprise, dan AI. Struktur pemegang saham institusional sehat dengan risiko tata kelola yang sangat rendah."
+  },
+  "NVDA": {
+    "owner": "Jensen Huang & Institusi Publik",
+    "tier": "A",
+    "rptRisk": false,
+    "notes": "Kepemimpinan pendiri dengan skin-in-the-game kuat dan visi teknologi yang terbukti mendorong dominasi chip AI. Arus kas meningkat tajam; pantau siklus belanja capex pelanggan big tech serta pembatasan ekspor semikonduktor."
+  },
+  "GOOGL": {
+    "owner": "Larry Page & Sergey Brin (Institusi Publik)",
+    "tier": "A",
+    "rptRisk": false,
+    "notes": "Posisi kas bersih sangat besar dengan dominasi bisnis pencarian, YouTube, dan pertumbuhan Google Cloud. Meski hak suara terkonsentrasi pada pendiri lewat saham Kelas B/C, eksekusi bisnis dan disiplin buyback tetap kuat; pantau risiko gugatan antitrust."
+  },
+  "AMZN": {
+    "owner": "Jeff Bezos & Institusi Publik",
+    "tier": "A",
+    "rptRisk": false,
+    "notes": "Budaya alokasi modal jangka panjang yang fokus pada arus kas bebas, efisiensi logistik e-commerce, dan profitabilitas AWS. Tata kelola transparan; risiko utama ada pada besarnya belanja modal (capex) infrastruktur AI dan regulasi persaingan."
+  },
+  "META": {
+    "owner": "Mark Zuckerberg & Institusi Publik",
+    "tier": "B",
+    "rptRisk": false,
+    "notes": "Hak suara mayoritas terkonsentrasi pada pendiri sehingga investor minoritas memiliki ruang terbatas dalam mengoreksi strategi besar. Meski demikian, efisiensi operasional terbaru dan mesin uang iklan digital menghasilkan arus kas sangat kuat."
+  },
+  "TSLA": {
+    "owner": "Elon Musk & Institusi Publik",
+    "tier": "B",
+    "rptRisk": false,
+    "notes": "Risiko key-person sangat tinggi serta isu tata kelola terkait paket kompensasi eksekutif dan fokus pendiri di banyak perusahaan lain. Saham sangat volatil; pantau realisasi margin otomotif, persaingan EV global, dan eksekusi produk otonom/AI."
+  },
+  "BRK-B": {
+    "owner": "Warren Buffett & Institusi Publik",
+    "tier": "A",
+    "rptRisk": false,
+    "notes": "Standar emas tata kelola korporasi dan alokasi modal jangka panjang dengan budaya berorientasi penuh pada pemegang saham. Neraca sangat defensif dengan kas sangat besar; hal yang terus dicermati pasar adalah transisi kepemimpinan pasca era Buffett."
+  },
+  "JPM": {
+    "owner": "Institusi Publik",
+    "tier": "A",
+    "rptRisk": false,
+    "notes": "Bank terbesar dan paling terdiversifikasi di AS dengan manajemen risiko dan permodalan (CET1) yang sangat ketat. Kepemimpinan solid dan konsisten mencetak ROE di atas rata-rata industri; pantau risiko suku bunga, regulasi modal bank, dan suksesi CEO."
+  },
+  "KO": {
+    "owner": "Institusi Publik & Berkshire Hathaway",
+    "tier": "A",
+    "rptRisk": false,
+    "notes": "Status Dividend Aristocrat dengan lebih dari 60 tahun kenaikan dividen berturut-turut dan didukung Berkshire Hathaway sebagai pemegang saham utama. Arus kas sangat stabil dan tata kelola konservatif; risiko utama ada pada pergeseran selera konsumen dan kurs global."
+  }
 }
