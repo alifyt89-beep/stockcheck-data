@@ -1,6 +1,6 @@
 {
-  "schema_version": "1.2.0",
-  "updated_at": "2026-12-19",
+  "schema_version": "1.3.0",
+  "updated_at": "2026-12-20",
   "source_label": "GitHub Actions (IDX + US)",
   "total_stocks": 35,
   "stocks": [
@@ -14,12 +14,12 @@
       "price": 2940.0,
       "fairValue": 3380.0,
       "mos": 13.0,
-      "score": 97,
+      "score": 95,
       "verdict": "Layak Pantau",
       "pillars": {
         "fundamental": 100,
         "valuasi": 100,
-        "katalis": 98,
+        "katalis": 88,
         "likuiditas": 82
       },
       "metrics": {
@@ -27,11 +27,17 @@
         "pbv": 1.25,
         "der": 0.17,
         "roe": 24.9,
-        "divYield": 394.0
+        "divYield": 3.89
+      },
+      "sponsor": {
+        "owner": "Belum dicatat",
+        "tier": "B",
+        "rptRisk": false,
+        "notes": ""
       },
       "advanced": {
-        "cfoVsNiStatus": "Data Belum Lengkap",
-        "cfoRatio": null,
+        "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
+        "cfoRatio": 2.22,
         "interestCoverage": 13.2,
         "interestCoverageLabel": "13.2x",
         "grossMargin": 22.4,
@@ -43,17 +49,11 @@
       "pros": [
         "Profitabilitas kuat (ROE 24.9%)",
         "Valuasi P/E menarik (5.7x)",
-        "Dividend yield atraktif (394.0%)"
+        "Dividend yield atraktif (3.89%)"
       ],
       "cons": [
         "Perhatikan sentimen makro dan jadwal laporan keuangan"
-      ],
-      "sponsor": {
-        "owner": "Pemerintah RI / MIND ID (BUMN)",
-        "tier": "A",
-        "rptRisk": false,
-        "notes": "Cadangan batu bara panjang dan riwayat dividen tinggi, namun sensitif terhadap kebijakan DMO."
-      }
+      ]
     },
     {
       "code": "ANTM",
@@ -74,15 +74,21 @@
         "likuiditas": 82
       },
       "metrics": {
-        "pe": 6.8,
+        "pe": 7.0,
         "pbv": 1.56,
         "der": 0.16,
         "roe": 28.7,
-        "divYield": 830.0
+        "divYield": 8.14
+      },
+      "sponsor": {
+        "owner": "Belum dicatat",
+        "tier": "B",
+        "rptRisk": false,
+        "notes": ""
       },
       "advanced": {
-        "cfoVsNiStatus": "Data Belum Lengkap",
-        "cfoRatio": null,
+        "cfoVsNiStatus": "Cukup (CFO 70–99% Laba)",
+        "cfoRatio": 0.82,
         "interestCoverage": 88.9,
         "interestCoverageLabel": "88.9x",
         "grossMargin": 19.1,
@@ -93,220 +99,12 @@
       "redFlag": null,
       "pros": [
         "Profitabilitas kuat (ROE 28.7%)",
-        "Valuasi P/E menarik (6.8x)",
-        "Dividend yield atraktif (830.0%)"
+        "Valuasi P/E menarik (7.0x)",
+        "Dividend yield atraktif (8.14%)"
       ],
       "cons": [
         "Perhatikan sentimen makro dan jadwal laporan keuangan"
-      ],
-      "sponsor": {
-        "owner": "Pemerintah RI / MIND ID (BUMN)",
-        "tier": "B",
-        "rptRisk": false,
-        "notes": "BUMN strategis hilirisasi mineral; tata kelola cukup baik namun laba dipengaruhi siklus nikel & emas."
-      }
-    },
-    {
-      "code": "BRIS",
-      "name": "Bank Syariah Indonesia (Persero",
-      "market": "IDX",
-      "currency": "IDR",
-      "sector": "Bank",
-      "sectorGroup": "Bank",
-      "price": 1075.0,
-      "fairValue": 1240.0,
-      "mos": 13.3,
-      "score": 91,
-      "verdict": "Layak Pantau",
-      "pillars": {
-        "fundamental": 84,
-        "valuasi": 100,
-        "katalis": 98,
-        "likuiditas": 82
-      },
-      "metrics": {
-        "pe": 6.1,
-        "pbv": 0.94,
-        "der": null,
-        "roe": 15.8,
-        "divYield": 312.0
-      },
-      "advanced": {
-        "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
-        "cfoRatio": 1.87,
-        "interestCoverage": null,
-        "interestCoverageLabel": "N/A (Sektor Bank)",
-        "grossMargin": 0.0,
-        "netMargin": 31.3,
-        "revGrowth": 11.3,
-        "infoUrl": "https://www.idx.co.id/id/perusahaan-tercatat/profil-perusahaan-tercatat/BRIS"
-      },
-      "redFlag": null,
-      "pros": [
-        "Profitabilitas kuat (ROE 15.8%)",
-        "Valuasi P/E menarik (6.1x)",
-        "Dividend yield atraktif (312.0%)"
-      ],
-      "cons": [
-        "Perhatikan sentimen makro dan jadwal laporan keuangan"
-      ],
-      "sponsor": {
-        "owner": "Pemerintah RI / Bank Mandiri (BUMN)",
-        "tier": "A",
-        "rptRisk": false,
-        "notes": "Pemimpin perbankan syariah nasional dengan dukungan grup perbankan BUMN yang kuat."
-      }
-    },
-    {
-      "code": "ICBP",
-      "name": "Indofood CBP Sukses Makmur Tbk.",
-      "market": "IDX",
-      "currency": "IDR",
-      "sector": "Consumer",
-      "sectorGroup": "Consumer",
-      "price": 6750.0,
-      "fairValue": 7760.0,
-      "mos": 13.0,
-      "score": 90,
-      "verdict": "Layak Pantau",
-      "pillars": {
-        "fundamental": 80,
-        "valuasi": 100,
-        "katalis": 98,
-        "likuiditas": 82
-      },
-      "metrics": {
-        "pe": 9.4,
-        "pbv": 1.42,
-        "der": 0.65,
-        "roe": 13.5,
-        "divYield": 397.0
-      },
-      "advanced": {
-        "cfoVsNiStatus": "Data Belum Lengkap",
-        "cfoRatio": null,
-        "interestCoverage": 7.4,
-        "interestCoverageLabel": "7.4x",
-        "grossMargin": 34.2,
-        "netMargin": 10.0,
-        "revGrowth": 21.0,
-        "infoUrl": "https://www.idx.co.id/id/perusahaan-tercatat/profil-perusahaan-tercatat/ICBP"
-      },
-      "redFlag": null,
-      "pros": [
-        "Valuasi P/E menarik (9.4x)",
-        "Dividend yield atraktif (397.0%)"
-      ],
-      "cons": [
-        "Perhatikan sentimen makro dan jadwal laporan keuangan"
-      ],
-      "sponsor": {
-        "owner": "Salim Group (PT Indofood Sukses Makmur Tbk)",
-        "tier": "B",
-        "rptRisk": false,
-        "notes": "Merek defensif sangat kuat; tetap pantau histori transaksi afiliasi seperti akuisisi Pinehill."
-      }
-    },
-    {
-      "code": "INDF",
-      "name": "Indofood Sukses Makmur Tbk",
-      "market": "IDX",
-      "currency": "IDR",
-      "sector": "Consumer",
-      "sectorGroup": "Consumer",
-      "price": 7400.0,
-      "fairValue": 8510.0,
-      "mos": 13.0,
-      "score": 90,
-      "verdict": "Layak Pantau",
-      "pillars": {
-        "fundamental": 80,
-        "valuasi": 100,
-        "katalis": 98,
-        "likuiditas": 82
-      },
-      "metrics": {
-        "pe": 6.1,
-        "pbv": 0.81,
-        "der": 0.6,
-        "roe": 13.1,
-        "divYield": 410.0
-      },
-      "advanced": {
-        "cfoVsNiStatus": "Data Belum Lengkap",
-        "cfoRatio": null,
-        "interestCoverage": 5.8,
-        "interestCoverageLabel": "5.8x",
-        "grossMargin": 33.2,
-        "netMargin": 8.0,
-        "revGrowth": 15.5,
-        "infoUrl": "https://www.idx.co.id/id/perusahaan-tercatat/profil-perusahaan-tercatat/INDF"
-      },
-      "redFlag": null,
-      "pros": [
-        "Valuasi P/E menarik (6.1x)",
-        "Dividend yield atraktif (410.0%)"
-      ],
-      "cons": [
-        "Perhatikan sentimen makro dan jadwal laporan keuangan"
-      ],
-      "sponsor": {
-        "owner": "Salim Group (First Pacific Co. Ltd)",
-        "tier": "B",
-        "rptRisk": false,
-        "notes": "Holding terintegrasi dengan valuasi diskon terhadap anak usaha; perhatikan struktur grup."
-      }
-    },
-    {
-      "code": "NVDA",
-      "name": "NVIDIA Corporation",
-      "market": "US",
-      "currency": "USD",
-      "sector": "Semiconductor",
-      "sectorGroup": "Telko/Tech",
-      "price": 141.22,
-      "fairValue": 162.4,
-      "mos": 13.0,
-      "score": 90,
-      "verdict": "Layak Pantau",
-      "pillars": {
-        "fundamental": 100,
-        "valuasi": 72,
-        "katalis": 98,
-        "likuiditas": 92
-      },
-      "metrics": {
-        "pe": 15.2,
-        "pbv": 12.74,
-        "der": 0.15,
-        "roe": 117.4,
-        "divYield": 73.0
-      },
-      "advanced": {
-        "cfoVsNiStatus": "Cukup (CFO 70–99% Laba)",
-        "cfoRatio": 0.86,
-        "interestCoverage": 503.4,
-        "interestCoverageLabel": "503.4x",
-        "grossMargin": 74.9,
-        "netMargin": 62.5,
-        "revGrowth": 103.2,
-        "infoUrl": "https://finance.yahoo.com/quote/NVDA/financials/"
-      },
-      "redFlag": null,
-      "pros": [
-        "Profitabilitas kuat (ROE 117.4%)",
-        "Dividend yield atraktif (73.0%)",
-        "Akses pasar global dengan likuiditas tinggi"
-      ],
-      "cons": [
-        "Perhatikan sentimen makro dan jadwal laporan keuangan"
-      ],
-      "sponsor": {
-        "owner": "Jensen Huang & Institusi Publik",
-        "tier": "A",
-        "rptRisk": false,
-        "notes": "Pendiri memiliki skin-in-the-game kuat dengan tata kelola US SEC yang transparan."
-      }
+      ]
     },
     {
       "code": "GOOGL",
@@ -333,6 +131,12 @@
         "roe": 44.3,
         "divYield": 31.0
       },
+      "sponsor": {
+        "owner": "Larry Page & Sergey Brin (Institusi Publik)",
+        "tier": "A",
+        "rptRisk": false,
+        "notes": "Kas besar & neraca bersih."
+      },
       "advanced": {
         "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
         "cfoRatio": 1.25,
@@ -351,13 +155,58 @@
       ],
       "cons": [
         "Perhatikan sentimen makro dan jadwal laporan keuangan"
-      ],
+      ]
+    },
+    {
+      "code": "BRIS",
+      "name": "Bank Syariah Indonesia (Persero",
+      "market": "IDX",
+      "currency": "IDR",
+      "sector": "Bank",
+      "sectorGroup": "Bank",
+      "price": 1075.0,
+      "fairValue": 1240.0,
+      "mos": 13.3,
+      "score": 89,
+      "verdict": "Layak Pantau",
+      "pillars": {
+        "fundamental": 84,
+        "valuasi": 100,
+        "katalis": 88,
+        "likuiditas": 82
+      },
+      "metrics": {
+        "pe": 6.1,
+        "pbv": 0.94,
+        "der": null,
+        "roe": 15.8,
+        "divYield": 3.05
+      },
       "sponsor": {
-        "owner": "Larry Page & Sergey Brin (Institusi Publik)",
-        "tier": "A",
+        "owner": "Belum dicatat",
+        "tier": "B",
         "rptRisk": false,
-        "notes": "Kas sangat besar dengan buyback rutin dan neraca nyaris bebas utang."
-      }
+        "notes": ""
+      },
+      "advanced": {
+        "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
+        "cfoRatio": 1.87,
+        "interestCoverage": null,
+        "interestCoverageLabel": "N/A (Sektor Bank)",
+        "grossMargin": 0.0,
+        "netMargin": 31.3,
+        "revGrowth": 11.3,
+        "infoUrl": "https://www.idx.co.id/id/perusahaan-tercatat/profil-perusahaan-tercatat/BRIS"
+      },
+      "redFlag": null,
+      "pros": [
+        "Profitabilitas kuat (ROE 15.8%)",
+        "Valuasi P/E menarik (6.1x)",
+        "Dividend yield atraktif (3.05%)"
+      ],
+      "cons": [
+        "Perhatikan sentimen makro dan jadwal laporan keuangan"
+      ]
     },
     {
       "code": "BBRI",
@@ -378,11 +227,17 @@
         "likuiditas": 82
       },
       "metrics": {
-        "pe": 6.8,
+        "pe": 7.2,
         "pbv": 1.35,
         "der": null,
         "roe": 18.7,
-        "divYield": 1462.0
+        "divYield": 13.75
+      },
+      "sponsor": {
+        "owner": "Pemerintah RI (BUMN)",
+        "tier": "A",
+        "rptRisk": false,
+        "notes": "Rasio dividen tinggi dan likuiditas dalam."
       },
       "advanced": {
         "cfoVsNiStatus": "Waspada (CFO < Laba)",
@@ -397,18 +252,12 @@
       "redFlag": null,
       "pros": [
         "Profitabilitas kuat (ROE 18.7%)",
-        "Valuasi P/E menarik (6.8x)",
-        "Dividend yield atraktif (1462.0%)"
+        "Valuasi P/E menarik (7.2x)",
+        "Dividend yield atraktif (13.75%)"
       ],
       "cons": [
         "Perhatikan sentimen makro dan jadwal laporan keuangan"
-      ],
-      "sponsor": {
-        "owner": "Pemerintah RI (BUMN)",
-        "tier": "A",
-        "rptRisk": false,
-        "notes": "Dividen tinggi dan likuiditas sangat dalam, namun kebijakan kadang dipengaruhi penugasan negara."
-      }
+      ]
     },
     {
       "code": "BBNI",
@@ -429,11 +278,17 @@
         "likuiditas": 82
       },
       "metrics": {
-        "pe": 5.7,
+        "pe": 5.9,
         "pbv": 0.73,
         "der": null,
         "roe": 12.2,
-        "divYield": 1092.0
+        "divYield": 10.52
+      },
+      "sponsor": {
+        "owner": "Pemerintah RI (BUMN)",
+        "tier": "A",
+        "rptRisk": false,
+        "notes": "Kualitas aset membaik pasca transformasi."
       },
       "advanced": {
         "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
@@ -447,18 +302,12 @@
       },
       "redFlag": null,
       "pros": [
-        "Valuasi P/E menarik (5.7x)",
-        "Dividend yield atraktif (1092.0%)"
+        "Valuasi P/E menarik (5.9x)",
+        "Dividend yield atraktif (10.52%)"
       ],
       "cons": [
         "Perhatikan sentimen makro dan jadwal laporan keuangan"
-      ],
-      "sponsor": {
-        "owner": "Pemerintah RI (BUMN)",
-        "tier": "A",
-        "rptRisk": false,
-        "notes": "Transformasi kualitas aset dan manajemen risiko berjalan terukur."
-      }
+      ]
     },
     {
       "code": "ISAT",
@@ -483,11 +332,17 @@
         "pbv": 1.15,
         "der": 1.72,
         "roe": 18.1,
-        "divYield": 822.0
+        "divYield": 8.28
+      },
+      "sponsor": {
+        "owner": "Belum dicatat",
+        "tier": "B",
+        "rptRisk": false,
+        "notes": ""
       },
       "advanced": {
-        "cfoVsNiStatus": "Data Belum Lengkap",
-        "cfoRatio": null,
+        "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
+        "cfoRatio": 3.63,
         "interestCoverage": 2.7,
         "interestCoverageLabel": "2.7x",
         "grossMargin": 54.2,
@@ -499,17 +354,111 @@
       "pros": [
         "Profitabilitas kuat (ROE 18.1%)",
         "Valuasi P/E menarik (6.3x)",
-        "Dividend yield atraktif (822.0%)"
+        "Dividend yield atraktif (8.28%)"
       ],
       "cons": [
         "Perhatikan sentimen makro dan jadwal laporan keuangan"
-      ],
+      ]
+    },
+    {
+      "code": "ICBP",
+      "name": "Indofood CBP Sukses Makmur Tbk.",
+      "market": "IDX",
+      "currency": "IDR",
+      "sector": "Consumer",
+      "sectorGroup": "Consumer",
+      "price": 6750.0,
+      "fairValue": 7760.0,
+      "mos": 13.0,
+      "score": 88,
+      "verdict": "Layak Pantau",
+      "pillars": {
+        "fundamental": 80,
+        "valuasi": 100,
+        "katalis": 88,
+        "likuiditas": 82
+      },
+      "metrics": {
+        "pe": 9.5,
+        "pbv": 1.42,
+        "der": 0.65,
+        "roe": 13.5,
+        "divYield": 3.93
+      },
       "sponsor": {
-        "owner": "Ooredoo Hutchison Asia",
+        "owner": "Salim Group (PT Indofood Sukses Makmur Tbk)",
         "tier": "B",
         "rptRisk": false,
-        "notes": "Pengendali telekomunikasi global; sinergi pasca merger cukup solid dengan beban capex jaringan."
-      }
+        "notes": "Merek kuat; cermati riwayat akuisisi afiliasi."
+      },
+      "advanced": {
+        "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
+        "cfoRatio": 1.34,
+        "interestCoverage": 7.4,
+        "interestCoverageLabel": "7.4x",
+        "grossMargin": 34.2,
+        "netMargin": 10.0,
+        "revGrowth": 21.0,
+        "infoUrl": "https://www.idx.co.id/id/perusahaan-tercatat/profil-perusahaan-tercatat/ICBP"
+      },
+      "redFlag": null,
+      "pros": [
+        "Valuasi P/E menarik (9.5x)",
+        "Dividend yield atraktif (3.93%)"
+      ],
+      "cons": [
+        "Perhatikan sentimen makro dan jadwal laporan keuangan"
+      ]
+    },
+    {
+      "code": "INDF",
+      "name": "Indofood Sukses Makmur Tbk",
+      "market": "IDX",
+      "currency": "IDR",
+      "sector": "Consumer",
+      "sectorGroup": "Consumer",
+      "price": 7400.0,
+      "fairValue": 8510.0,
+      "mos": 13.0,
+      "score": 88,
+      "verdict": "Layak Pantau",
+      "pillars": {
+        "fundamental": 80,
+        "valuasi": 100,
+        "katalis": 88,
+        "likuiditas": 82
+      },
+      "metrics": {
+        "pe": 6.1,
+        "pbv": 0.81,
+        "der": 0.6,
+        "roe": 13.1,
+        "divYield": 3.92
+      },
+      "sponsor": {
+        "owner": "Belum dicatat",
+        "tier": "B",
+        "rptRisk": false,
+        "notes": ""
+      },
+      "advanced": {
+        "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
+        "cfoRatio": 2.01,
+        "interestCoverage": 5.8,
+        "interestCoverageLabel": "5.8x",
+        "grossMargin": 33.2,
+        "netMargin": 8.0,
+        "revGrowth": 15.5,
+        "infoUrl": "https://www.idx.co.id/id/perusahaan-tercatat/profil-perusahaan-tercatat/INDF"
+      },
+      "redFlag": null,
+      "pros": [
+        "Valuasi P/E menarik (6.1x)",
+        "Dividend yield atraktif (3.92%)"
+      ],
+      "cons": [
+        "Perhatikan sentimen makro dan jadwal laporan keuangan"
+      ]
     },
     {
       "code": "KLBF",
@@ -521,12 +470,12 @@
       "price": 785.0,
       "fairValue": 900.0,
       "mos": 12.8,
-      "score": 88,
+      "score": 86,
       "verdict": "Layak Pantau",
       "pillars": {
         "fundamental": 84,
         "valuasi": 100,
-        "katalis": 83,
+        "katalis": 73,
         "likuiditas": 82
       },
       "metrics": {
@@ -534,11 +483,17 @@
         "pbv": 1.41,
         "der": 0.01,
         "roe": 15.1,
-        "divYield": 274.0
+        "divYield": 2.55
+      },
+      "sponsor": {
+        "owner": "Belum dicatat",
+        "tier": "B",
+        "rptRisk": false,
+        "notes": ""
       },
       "advanced": {
-        "cfoVsNiStatus": "Data Belum Lengkap",
-        "cfoRatio": null,
+        "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
+        "cfoRatio": 1.02,
         "interestCoverage": 128.9,
         "interestCoverageLabel": "128.9x",
         "grossMargin": 37.0,
@@ -549,69 +504,61 @@
       "redFlag": null,
       "pros": [
         "Profitabilitas kuat (ROE 15.1%)",
-        "Valuasi P/E menarik (9.4x)",
-        "Dividend yield atraktif (274.0%)"
+        "Valuasi P/E menarik (9.4x)"
       ],
       "cons": [
         "Perhatikan sentimen makro dan jadwal laporan keuangan"
-      ],
-      "sponsor": {
-        "owner": "Keluarga Boenjamin Setiawan",
-        "tier": "A",
-        "rptRisk": false,
-        "notes": "Rekam jejak tata kelola konservatif, neraca bersih, dan ramah pemegang saham minoritas."
-      }
+      ]
     },
     {
-      "code": "MSFT",
-      "name": "Microsoft Corporation",
+      "code": "NVDA",
+      "name": "NVIDIA Corporation",
       "market": "US",
       "currency": "USD",
-      "sector": "Technology",
+      "sector": "Semiconductor",
       "sectorGroup": "Telko/Tech",
-      "price": 452.15,
-      "fairValue": 519.97,
+      "price": 141.22,
+      "fairValue": 162.4,
       "mos": 13.0,
       "score": 86,
       "verdict": "Layak Pantau",
       "pillars": {
         "fundamental": 100,
-        "valuasi": 60,
-        "katalis": 98,
+        "valuasi": 72,
+        "katalis": 80,
         "likuiditas": 92
       },
       "metrics": {
-        "pe": 23.6,
-        "pbv": 7.14,
-        "der": 0.28,
-        "roe": 34.2,
-        "divYield": 89.0
+        "pe": 14.8,
+        "pbv": 12.74,
+        "der": 0.15,
+        "roe": 117.4,
+        "divYield": 0.73
+      },
+      "sponsor": {
+        "owner": "Jensen Huang & Institusi Publik",
+        "tier": "A",
+        "rptRisk": false,
+        "notes": "Skin-in-the-game pendiri kuat."
       },
       "advanced": {
-        "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
-        "cfoRatio": 1.37,
-        "interestCoverage": 50.9,
-        "interestCoverageLabel": "50.9x",
-        "grossMargin": 67.7,
-        "netMargin": 41.2,
-        "revGrowth": 18.8,
-        "infoUrl": "https://finance.yahoo.com/quote/MSFT/financials/"
+        "cfoVsNiStatus": "Cukup (CFO 70–99% Laba)",
+        "cfoRatio": 0.86,
+        "interestCoverage": 503.4,
+        "interestCoverageLabel": "503.4x",
+        "grossMargin": 74.9,
+        "netMargin": 62.5,
+        "revGrowth": 103.2,
+        "infoUrl": "https://finance.yahoo.com/quote/NVDA/financials/"
       },
       "redFlag": null,
       "pros": [
-        "Profitabilitas kuat (ROE 34.2%)",
-        "Dividend yield atraktif (89.0%)",
+        "Profitabilitas kuat (ROE 117.4%)",
         "Akses pasar global dengan likuiditas tinggi"
       ],
       "cons": [
         "Perhatikan sentimen makro dan jadwal laporan keuangan"
-      ],
-      "sponsor": {
-        "owner": "Institusi Publik (Dipimpin Satya Nadella)",
-        "tier": "A",
-        "rptRisk": false,
-        "notes": "Disiplin alokasi modal dan transformasi cloud/AI kelas dunia."
-      }
+      ]
     },
     {
       "code": "META",
@@ -638,6 +585,12 @@
         "roe": 32.3,
         "divYield": 30.0
       },
+      "sponsor": {
+        "owner": "Belum dicatat",
+        "tier": "B",
+        "rptRisk": false,
+        "notes": ""
+      },
       "advanced": {
         "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
         "cfoRatio": 1.92,
@@ -656,13 +609,7 @@
       ],
       "cons": [
         "Perhatikan sentimen makro dan jadwal laporan keuangan"
-      ],
-      "sponsor": {
-        "owner": "Mark Zuckerberg & Institusi Publik",
-        "tier": "B",
-        "rptRisk": false,
-        "notes": "Kendali hak suara mayoritas pada pendiri; arus kas sangat kuat namun belanja AI besar."
-      }
+      ]
     },
     {
       "code": "ADRO",
@@ -687,11 +634,17 @@
         "pbv": 13485.72,
         "der": 0.33,
         "roe": 14.2,
-        "divYield": 1461.0
+        "divYield": 14.48
+      },
+      "sponsor": {
+        "owner": "Garibaldi Thohir / Grup Adaro",
+        "tier": "A",
+        "rptRisk": false,
+        "notes": "Alokasi modal konservatif & dividen kuat."
       },
       "advanced": {
-        "cfoVsNiStatus": "Data Belum Lengkap",
-        "cfoRatio": null,
+        "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
+        "cfoRatio": 1.32,
         "interestCoverage": 44.8,
         "interestCoverageLabel": "44.8x",
         "grossMargin": 39.1,
@@ -702,17 +655,11 @@
       "redFlag": null,
       "pros": [
         "Valuasi P/E menarik (6.0x)",
-        "Dividend yield atraktif (1461.0%)"
+        "Dividend yield atraktif (14.48%)"
       ],
       "cons": [
         "Perhatikan sentimen makro dan jadwal laporan keuangan"
-      ],
-      "sponsor": {
-        "owner": "Garibaldi Thohir / Grup Adaro",
-        "tier": "A",
-        "rptRisk": false,
-        "notes": "Alokasi modal konservatif dengan pembagian dividen & buyback historis yang kuat."
-      }
+      ]
     },
     {
       "code": "ASII",
@@ -737,11 +684,17 @@
         "pbv": 0.93,
         "der": 0.39,
         "roe": 11.6,
-        "divYield": 700.0
+        "divYield": 6.96
+      },
+      "sponsor": {
+        "owner": "Jardine Cycle & Carriage Ltd",
+        "tier": "A",
+        "rptRisk": false,
+        "notes": "Tata kelola regional & dividen stabil."
       },
       "advanced": {
-        "cfoVsNiStatus": "Data Belum Lengkap",
-        "cfoRatio": null,
+        "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
+        "cfoRatio": 1.17,
         "interestCoverage": 10.4,
         "interestCoverageLabel": "10.4x",
         "grossMargin": 19.2,
@@ -752,69 +705,11 @@
       "redFlag": null,
       "pros": [
         "Valuasi P/E menarik (7.5x)",
-        "Dividend yield atraktif (700.0%)"
+        "Dividend yield atraktif (6.96%)"
       ],
       "cons": [
         "Perhatikan sentimen makro dan jadwal laporan keuangan"
-      ],
-      "sponsor": {
-        "owner": "Jardine Cycle & Carriage Ltd",
-        "tier": "A",
-        "rptRisk": false,
-        "notes": "Tata kelola berstandar regional dengan rekam jejak dividen stabil."
-      }
-    },
-    {
-      "code": "JPM",
-      "name": "JP Morgan Chase & Co.",
-      "market": "US",
-      "currency": "USD",
-      "sector": "Bank",
-      "sectorGroup": "Bank",
-      "price": 304.23,
-      "fairValue": 349.86,
-      "mos": 13.0,
-      "score": 84,
-      "verdict": "Layak Pantau",
-      "pillars": {
-        "fundamental": 84,
-        "valuasi": 72,
-        "katalis": 98,
-        "likuiditas": 92
-      },
-      "metrics": {
-        "pe": 12.8,
-        "pbv": 2.3,
-        "der": null,
-        "roe": 18.0,
-        "divYield": 219.0
-      },
-      "advanced": {
-        "cfoVsNiStatus": "Arus Kas Negatif",
-        "cfoRatio": -2.59,
-        "interestCoverage": null,
-        "interestCoverageLabel": "N/A (Sektor Bank)",
-        "grossMargin": 0.0,
-        "netMargin": 34.6,
-        "revGrowth": 10.2,
-        "infoUrl": "https://finance.yahoo.com/quote/JPM/financials/"
-      },
-      "redFlag": null,
-      "pros": [
-        "Profitabilitas kuat (ROE 18.0%)",
-        "Valuasi P/E menarik (12.8x)",
-        "Dividend yield atraktif (219.0%)",
-        "Akses pasar global dengan likuiditas tinggi"
-      ],
-      "cons": [
-        "Perhatikan sentimen makro dan jadwal laporan keuangan"
-      ],
-      "sponsor": {
-        "owner": "Institusi Publik (Dipimpin Jamie Dimon)",
-        "tier": "A",
-        "rptRisk": false,
-        "notes": "Standar manajemen risiko perbankan global yang sangat disiplin."
-      }
+      ]
     },
     {
       "code": "BBCA",
@@ -835,11 +730,17 @@
         "likuiditas": 82
       },
       "metrics": {
-        "pe": 12.2,
+        "pe": 12.4,
         "pbv": 2.59,
         "der": null,
         "roe": 21.2,
-        "divYield": 645.0
+        "divYield": 6.04
+      },
+      "sponsor": {
+        "owner": "Djarum Group (PT Dwimuria Investama Andalan)",
+        "tier": "A",
+        "rptRisk": false,
+        "notes": "Tata kelola solid, dividen konsisten."
       },
       "advanced": {
         "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
@@ -854,18 +755,12 @@
       "redFlag": null,
       "pros": [
         "Profitabilitas kuat (ROE 21.2%)",
-        "Valuasi P/E menarik (12.2x)",
-        "Dividend yield atraktif (645.0%)"
+        "Valuasi P/E menarik (12.4x)",
+        "Dividend yield atraktif (6.04%)"
       ],
       "cons": [
         "Perhatikan sentimen makro dan jadwal laporan keuangan"
-      ],
-      "sponsor": {
-        "owner": "Djarum Group (PT Dwimuria Investama Andalan)",
-        "tier": "A",
-        "rptRisk": false,
-        "notes": "Tata kelola solid, dividen konsisten, dan rekam jejak ramah pemegang saham minoritas."
-      }
+      ]
     },
     {
       "code": "BMRI",
@@ -890,7 +785,13 @@
         "pbv": 1.23,
         "der": null,
         "roe": 21.8,
-        "divYield": 1444.0
+        "divYield": 13.96
+      },
+      "sponsor": {
+        "owner": "Pemerintah RI (BUMN)",
+        "tier": "A",
+        "rptRisk": false,
+        "notes": "Eksekusi korporasi & digitalisasi disiplin."
       },
       "advanced": {
         "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
@@ -906,17 +807,11 @@
       "pros": [
         "Profitabilitas kuat (ROE 21.8%)",
         "Valuasi P/E menarik (5.7x)",
-        "Dividend yield atraktif (1444.0%)"
+        "Dividend yield atraktif (13.96%)"
       ],
       "cons": [
         "Pertumbuhan pendapatan melambat (-10.3%)"
-      ],
-      "sponsor": {
-        "owner": "Pemerintah RI (BUMN)",
-        "tier": "A",
-        "rptRisk": false,
-        "notes": "Eksekusi manajemen korporasi & digitalisasi sangat disiplin dalam 5 tahun terakhir."
-      }
+      ]
     },
     {
       "code": "AMRT",
@@ -937,15 +832,21 @@
         "likuiditas": 82
       },
       "metrics": {
-        "pe": 11.9,
+        "pe": 11.8,
         "pbv": 2.26,
         "der": 0.1,
         "roe": 19.4,
-        "divYield": 557.0
+        "divYield": 5.6
+      },
+      "sponsor": {
+        "owner": "PT Sigmantara Alfindo (Djoko Susanto)",
+        "tier": "A",
+        "rptRisk": false,
+        "notes": "Ekspansi organik disiplin."
       },
       "advanced": {
-        "cfoVsNiStatus": "Data Belum Lengkap",
-        "cfoRatio": null,
+        "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
+        "cfoRatio": 2.67,
         "interestCoverage": 23.5,
         "interestCoverageLabel": "23.5x",
         "grossMargin": 22.2,
@@ -956,18 +857,62 @@
       "redFlag": null,
       "pros": [
         "Profitabilitas kuat (ROE 19.4%)",
-        "Valuasi P/E menarik (11.9x)",
-        "Dividend yield atraktif (557.0%)"
+        "Valuasi P/E menarik (11.8x)",
+        "Dividend yield atraktif (5.6%)"
       ],
       "cons": [
         "Perhatikan sentimen makro dan jadwal laporan keuangan"
-      ],
+      ]
+    },
+    {
+      "code": "MSFT",
+      "name": "Microsoft Corporation",
+      "market": "US",
+      "currency": "USD",
+      "sector": "Technology",
+      "sectorGroup": "Telko/Tech",
+      "price": 452.15,
+      "fairValue": 519.97,
+      "mos": 13.0,
+      "score": 83,
+      "verdict": "Layak Pantau",
+      "pillars": {
+        "fundamental": 100,
+        "valuasi": 60,
+        "katalis": 80,
+        "likuiditas": 92
+      },
+      "metrics": {
+        "pe": 23.6,
+        "pbv": 7.14,
+        "der": 0.28,
+        "roe": 34.2,
+        "divYield": 0.89
+      },
       "sponsor": {
-        "owner": "PT Sigmantara Alfindo (Djoko Susanto)",
+        "owner": "Institusi Publik",
         "tier": "A",
         "rptRisk": false,
-        "notes": "Ekspansi gerai organik yang disiplin dan ramah pemegang saham publik."
-      }
+        "notes": "Disiplin kapital & cloud/AI kuat."
+      },
+      "advanced": {
+        "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
+        "cfoRatio": 1.37,
+        "interestCoverage": 50.9,
+        "interestCoverageLabel": "50.9x",
+        "grossMargin": 67.7,
+        "netMargin": 41.2,
+        "revGrowth": 18.8,
+        "infoUrl": "https://finance.yahoo.com/quote/MSFT/financials/"
+      },
+      "redFlag": null,
+      "pros": [
+        "Profitabilitas kuat (ROE 34.2%)",
+        "Akses pasar global dengan likuiditas tinggi"
+      ],
+      "cons": [
+        "Perhatikan sentimen makro dan jadwal laporan keuangan"
+      ]
     },
     {
       "code": "JSMR",
@@ -992,11 +937,17 @@
         "pbv": 0.54,
         "der": 1.21,
         "roe": 7.9,
-        "divYield": 564.0
+        "divYield": 5.52
+      },
+      "sponsor": {
+        "owner": "Belum dicatat",
+        "tier": "B",
+        "rptRisk": false,
+        "notes": ""
       },
       "advanced": {
-        "cfoVsNiStatus": "Data Belum Lengkap",
-        "cfoRatio": null,
+        "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
+        "cfoRatio": 2.07,
         "interestCoverage": 2.6,
         "interestCoverageLabel": "2.6x",
         "grossMargin": 43.2,
@@ -1007,17 +958,62 @@
       "redFlag": null,
       "pros": [
         "Valuasi P/E menarik (5.7x)",
-        "Dividend yield atraktif (564.0%)"
+        "Dividend yield atraktif (5.52%)"
       ],
       "cons": [
         "Perhatikan sentimen makro dan jadwal laporan keuangan"
-      ],
+      ]
+    },
+    {
+      "code": "JPM",
+      "name": "JP Morgan Chase & Co.",
+      "market": "US",
+      "currency": "USD",
+      "sector": "Bank",
+      "sectorGroup": "Bank",
+      "price": 304.23,
+      "fairValue": 349.86,
+      "mos": 13.0,
+      "score": 82,
+      "verdict": "Layak Pantau",
+      "pillars": {
+        "fundamental": 84,
+        "valuasi": 72,
+        "katalis": 88,
+        "likuiditas": 92
+      },
+      "metrics": {
+        "pe": 12.6,
+        "pbv": 2.3,
+        "der": null,
+        "roe": 18.0,
+        "divYield": 2.19
+      },
       "sponsor": {
-        "owner": "Pemerintah RI (BUMN)",
+        "owner": "Belum dicatat",
         "tier": "B",
         "rptRisk": false,
-        "notes": "Operator jalan tol dominan; sering terlibat proyek penugasan infrastruktur dengan utang tinggi."
-      }
+        "notes": ""
+      },
+      "advanced": {
+        "cfoVsNiStatus": "Arus Kas Negatif",
+        "cfoRatio": -2.59,
+        "interestCoverage": null,
+        "interestCoverageLabel": "N/A (Sektor Bank)",
+        "grossMargin": 0.0,
+        "netMargin": 34.6,
+        "revGrowth": 10.2,
+        "infoUrl": "https://finance.yahoo.com/quote/JPM/financials/"
+      },
+      "redFlag": null,
+      "pros": [
+        "Profitabilitas kuat (ROE 18.0%)",
+        "Valuasi P/E menarik (12.6x)",
+        "Akses pasar global dengan likuiditas tinggi"
+      ],
+      "cons": [
+        "Perhatikan sentimen makro dan jadwal laporan keuangan"
+      ]
     },
     {
       "code": "ITMG",
@@ -1042,11 +1038,17 @@
         "pbv": 14014.08,
         "der": 0.07,
         "roe": 11.9,
-        "divYield": 693.0
+        "divYield": 6.95
+      },
+      "sponsor": {
+        "owner": "Belum dicatat",
+        "tier": "B",
+        "rptRisk": false,
+        "notes": ""
       },
       "advanced": {
-        "cfoVsNiStatus": "Data Belum Lengkap",
-        "cfoRatio": null,
+        "cfoVsNiStatus": "Waspada (CFO < Laba)",
+        "cfoRatio": 0.65,
         "interestCoverage": 29.5,
         "interestCoverageLabel": "29.5x",
         "grossMargin": 28.6,
@@ -1057,17 +1059,11 @@
       "redFlag": null,
       "pros": [
         "Valuasi P/E menarik (7.2x)",
-        "Dividend yield atraktif (693.0%)"
+        "Dividend yield atraktif (6.95%)"
       ],
       "cons": [
         "Perhatikan sentimen makro dan jadwal laporan keuangan"
-      ],
-      "sponsor": {
-        "owner": "Banpu Public Company Limited",
-        "tier": "A",
-        "rptRisk": false,
-        "notes": "Neraca sangat bersih dan sangat royal membagikan dividen kepada pemegang saham."
-      }
+      ]
     },
     {
       "code": "AMZN",
@@ -1094,6 +1090,12 @@
         "roe": 27.4,
         "divYield": 0.0
       },
+      "sponsor": {
+        "owner": "Belum dicatat",
+        "tier": "B",
+        "rptRisk": false,
+        "notes": ""
+      },
       "advanced": {
         "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
         "cfoRatio": 1.8,
@@ -1111,64 +1113,7 @@
       ],
       "cons": [
         "Perhatikan sentimen makro dan jadwal laporan keuangan"
-      ],
-      "sponsor": {
-        "owner": "Jeff Bezos & Institusi Publik",
-        "tier": "A",
-        "rptRisk": false,
-        "notes": "Tata kelola US SEC solid dengan fokus reinvestasi arus kas jangka panjang."
-      }
-    },
-    {
-      "code": "KO",
-      "name": "Coca-Cola Company (The)",
-      "market": "US",
-      "currency": "USD",
-      "sector": "Consumer",
-      "sectorGroup": "Consumer",
-      "price": 93.38,
-      "fairValue": 107.39,
-      "mos": 13.0,
-      "score": 81,
-      "verdict": "Layak Pantau",
-      "pillars": {
-        "fundamental": 94,
-        "valuasi": 60,
-        "katalis": 83,
-        "likuiditas": 92
-      },
-      "metrics": {
-        "pe": 27.4,
-        "pbv": 10.75,
-        "der": 1.07,
-        "roe": 40.6,
-        "divYield": 228.0
-      },
-      "advanced": {
-        "cfoVsNiStatus": "Waspada (CFO < Laba)",
-        "cfoRatio": 0.57,
-        "interestCoverage": 9.0,
-        "interestCoverageLabel": "9.0x",
-        "grossMargin": 62.3,
-        "netMargin": 28.7,
-        "revGrowth": 7.4,
-        "infoUrl": "https://finance.yahoo.com/quote/KO/financials/"
-      },
-      "redFlag": null,
-      "pros": [
-        "Profitabilitas kuat (ROE 40.6%)",
-        "Dividend yield atraktif (228.0%)",
-        "Akses pasar global dengan likuiditas tinggi"
-      ],
-      "cons": [
-        "Perhatikan sentimen makro dan jadwal laporan keuangan"
-      ],
-      "sponsor": {
-        "owner": "Institusi Publik (Berkshire Hathaway, Vanguard)",
-        "tier": "A",
-        "rptRisk": false,
-        "notes": "Rekam jejak dividen aristokrat dan tata kelola global yang sangat stabil."
-      }
+      ]
     },
     {
       "code": "UNVR",
@@ -1193,11 +1138,17 @@
         "pbv": 12.78,
         "der": 0.13,
         "roe": 102.0,
-        "divYield": 819.0
+        "divYield": 8.48
+      },
+      "sponsor": {
+        "owner": "Belum dicatat",
+        "tier": "B",
+        "rptRisk": false,
+        "notes": ""
       },
       "advanced": {
-        "cfoVsNiStatus": "Data Belum Lengkap",
-        "cfoRatio": null,
+        "cfoVsNiStatus": "Waspada (CFO < Laba)",
+        "cfoRatio": 0.58,
         "interestCoverage": 38.9,
         "interestCoverageLabel": "38.9x",
         "grossMargin": 44.2,
@@ -1208,68 +1159,11 @@
       "redFlag": null,
       "pros": [
         "Profitabilitas kuat (ROE 102.0%)",
-        "Dividend yield atraktif (819.0%)"
+        "Dividend yield atraktif (8.48%)"
       ],
       "cons": [
         "Perhatikan sentimen makro dan jadwal laporan keuangan"
-      ],
-      "sponsor": {
-        "owner": "Unilever Indonesia Holding B.V.",
-        "tier": "B",
-        "rptRisk": false,
-        "notes": "Merek FMCG global kuat dengan dividen besar, namun perlu pantau royalti dan tren pangsa pasar."
-      }
-    },
-    {
-      "code": "MIKA",
-      "name": "Mitra Keluarga Karyasehat Tbk.",
-      "market": "IDX",
-      "currency": "IDR",
-      "sector": "Kesehatan",
-      "sectorGroup": "Lainnya",
-      "price": 1350.0,
-      "fairValue": 1550.0,
-      "mos": 12.9,
-      "score": 80,
-      "verdict": "Layak Pantau",
-      "pillars": {
-        "fundamental": 84,
-        "valuasi": 72,
-        "katalis": 83,
-        "likuiditas": 82
-      },
-      "metrics": {
-        "pe": 13.1,
-        "pbv": 2.43,
-        "der": 0.0,
-        "roe": 18.4,
-        "divYield": 308.0
-      },
-      "advanced": {
-        "cfoVsNiStatus": "Data Belum Lengkap",
-        "cfoRatio": null,
-        "interestCoverage": 95.6,
-        "interestCoverageLabel": "95.6x",
-        "grossMargin": 53.2,
-        "netMargin": 25.3,
-        "revGrowth": 5.7,
-        "infoUrl": "https://www.idx.co.id/id/perusahaan-tercatat/profil-perusahaan-tercatat/MIKA"
-      },
-      "redFlag": null,
-      "pros": [
-        "Profitabilitas kuat (ROE 18.4%)",
-        "Valuasi P/E menarik (13.1x)",
-        "Dividend yield atraktif (308.0%)"
-      ],
-      "cons": [
-        "Perhatikan sentimen makro dan jadwal laporan keuangan"
-      ],
-      "sponsor": {
-        "owner": "Keluarga Handojo / PT Mitra Keluarga",
-        "tier": "A",
-        "rptRisk": false,
-        "notes": "Operasional rumah sakit sangat efisien dengan neraca hampir bebas utang."
-      }
+      ]
     },
     {
       "code": "PGAS",
@@ -1294,11 +1188,17 @@
         "pbv": 13290.6,
         "der": 0.28,
         "roe": 11.2,
-        "divYield": 816.0
+        "divYield": 8.08
+      },
+      "sponsor": {
+        "owner": "Belum dicatat",
+        "tier": "B",
+        "rptRisk": false,
+        "notes": ""
       },
       "advanced": {
-        "cfoVsNiStatus": "Data Belum Lengkap",
-        "cfoRatio": null,
+        "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
+        "cfoRatio": 3.42,
         "interestCoverage": 9.4,
         "interestCoverageLabel": "9.4x",
         "grossMargin": 18.8,
@@ -1309,17 +1209,61 @@
       "redFlag": null,
       "pros": [
         "Valuasi P/E menarik (8.0x)",
-        "Dividend yield atraktif (816.0%)"
+        "Dividend yield atraktif (8.08%)"
       ],
       "cons": [
         "Perhatikan sentimen makro dan jadwal laporan keuangan"
-      ],
+      ]
+    },
+    {
+      "code": "KO",
+      "name": "Coca-Cola Company (The)",
+      "market": "US",
+      "currency": "USD",
+      "sector": "Consumer",
+      "sectorGroup": "Consumer",
+      "price": 93.38,
+      "fairValue": 107.39,
+      "mos": 13.0,
+      "score": 79,
+      "verdict": "Layak Pantau",
+      "pillars": {
+        "fundamental": 94,
+        "valuasi": 60,
+        "katalis": 73,
+        "likuiditas": 92
+      },
+      "metrics": {
+        "pe": 27.4,
+        "pbv": 10.75,
+        "der": 1.07,
+        "roe": 40.6,
+        "divYield": 2.28
+      },
       "sponsor": {
-        "owner": "PT Pertamina (Persero) / Pemerintah RI",
+        "owner": "Belum dicatat",
         "tier": "B",
         "rptRisk": false,
-        "notes": "Posisi dominan di pipa gas bumi, namun kinerja dipengaruhi regulasi harga gas (HGBT)."
-      }
+        "notes": ""
+      },
+      "advanced": {
+        "cfoVsNiStatus": "Waspada (CFO < Laba)",
+        "cfoRatio": 0.57,
+        "interestCoverage": 9.0,
+        "interestCoverageLabel": "9.0x",
+        "grossMargin": 62.3,
+        "netMargin": 28.7,
+        "revGrowth": 7.4,
+        "infoUrl": "https://finance.yahoo.com/quote/KO/financials/"
+      },
+      "redFlag": null,
+      "pros": [
+        "Profitabilitas kuat (ROE 40.6%)",
+        "Akses pasar global dengan likuiditas tinggi"
+      ],
+      "cons": [
+        "Perhatikan sentimen makro dan jadwal laporan keuangan"
+      ]
     },
     {
       "code": "TLKM",
@@ -1344,11 +1288,17 @@
         "pbv": 1.77,
         "der": 0.56,
         "roe": 16.3,
-        "divYield": 1058.0
+        "divYield": 10.14
+      },
+      "sponsor": {
+        "owner": "Belum dicatat",
+        "tier": "B",
+        "rptRisk": false,
+        "notes": ""
       },
       "advanced": {
-        "cfoVsNiStatus": "Data Belum Lengkap",
-        "cfoRatio": null,
+        "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
+        "cfoRatio": 3.56,
         "interestCoverage": 6.6,
         "interestCoverageLabel": "6.6x",
         "grossMargin": 59.7,
@@ -1360,17 +1310,62 @@
       "pros": [
         "Profitabilitas kuat (ROE 16.3%)",
         "Valuasi P/E menarik (13.5x)",
-        "Dividend yield atraktif (1058.0%)"
+        "Dividend yield atraktif (10.14%)"
       ],
       "cons": [
         "Perhatikan sentimen makro dan jadwal laporan keuangan"
-      ],
+      ]
+    },
+    {
+      "code": "MIKA",
+      "name": "Mitra Keluarga Karyasehat Tbk.",
+      "market": "IDX",
+      "currency": "IDR",
+      "sector": "Kesehatan",
+      "sectorGroup": "Lainnya",
+      "price": 1350.0,
+      "fairValue": 1550.0,
+      "mos": 12.9,
+      "score": 78,
+      "verdict": "Layak Pantau",
+      "pillars": {
+        "fundamental": 84,
+        "valuasi": 72,
+        "katalis": 73,
+        "likuiditas": 82
+      },
+      "metrics": {
+        "pe": 13.1,
+        "pbv": 2.43,
+        "der": 0.0,
+        "roe": 18.4,
+        "divYield": 3.19
+      },
       "sponsor": {
-        "owner": "Pemerintah RI (BUMN)",
-        "tier": "A",
+        "owner": "Belum dicatat",
+        "tier": "B",
         "rptRisk": false,
-        "notes": "Infrastruktur telekomunikasi terluas dengan arus kas dan dividen yang stabil."
-      }
+        "notes": ""
+      },
+      "advanced": {
+        "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
+        "cfoRatio": 1.44,
+        "interestCoverage": 95.6,
+        "interestCoverageLabel": "95.6x",
+        "grossMargin": 53.2,
+        "netMargin": 25.3,
+        "revGrowth": 5.7,
+        "infoUrl": "https://www.idx.co.id/id/perusahaan-tercatat/profil-perusahaan-tercatat/MIKA"
+      },
+      "redFlag": null,
+      "pros": [
+        "Profitabilitas kuat (ROE 18.4%)",
+        "Valuasi P/E menarik (13.1x)",
+        "Dividend yield atraktif (3.19%)"
+      ],
+      "cons": [
+        "Perhatikan sentimen makro dan jadwal laporan keuangan"
+      ]
     },
     {
       "code": "AAPL",
@@ -1391,11 +1386,17 @@
         "likuiditas": 92
       },
       "metrics": {
-        "pe": 37.6,
+        "pe": 36.6,
         "pbv": 43.79,
         "der": 0.84,
         "roe": 142.3,
         "divYield": 33.0
+      },
+      "sponsor": {
+        "owner": "Institusi Publik",
+        "tier": "A",
+        "rptRisk": false,
+        "notes": "Buyback konsisten & tata kelola SEC transparan."
       },
       "advanced": {
         "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
@@ -1414,14 +1415,8 @@
         "Akses pasar global dengan likuiditas tinggi"
       ],
       "cons": [
-        "Valuasi P/E relatif premium (37.6x)"
-      ],
-      "sponsor": {
-        "owner": "Institusi Publik (Vanguard, BlackRock, Berkshire)",
-        "tier": "A",
-        "rptRisk": false,
-        "notes": "Alokasi modal buyback kelas dunia dengan tata kelola US SEC yang transparan."
-      }
+        "Valuasi P/E relatif premium (36.6x)"
+      ]
     },
     {
       "code": "BRK-B",
@@ -1442,11 +1437,17 @@
         "likuiditas": 92
       },
       "metrics": {
-        "pe": 16.1,
+        "pe": 15.9,
         "pbv": 0.0,
         "der": 0.17,
         "roe": 10.6,
         "divYield": 0.0
+      },
+      "sponsor": {
+        "owner": "Belum dicatat",
+        "tier": "B",
+        "rptRisk": false,
+        "notes": ""
       },
       "advanced": {
         "cfoVsNiStatus": "Waspada (CFO < Laba)",
@@ -1464,13 +1465,7 @@
       ],
       "cons": [
         "Perhatikan sentimen makro dan jadwal laporan keuangan"
-      ],
-      "sponsor": {
-        "owner": "Warren Buffett & Institusi Publik",
-        "tier": "A",
-        "rptRisk": false,
-        "notes": "Standar emas tata kelola, disiplin modal, dan keberpihakan pada pemegang saham jangka panjang."
-      }
+      ]
     },
     {
       "code": "INCO",
@@ -1482,24 +1477,30 @@
       "price": 3570.0,
       "fairValue": 3680.0,
       "mos": 3.0,
-      "score": 75,
+      "score": 73,
       "verdict": "Netral",
       "pillars": {
         "fundamental": 72,
         "valuasi": 60,
-        "katalis": 98,
+        "katalis": 88,
         "likuiditas": 82
       },
       "metrics": {
-        "pe": 12.4,
+        "pe": 12.8,
         "pbv": 13076.92,
         "der": 0.07,
         "roe": 6.1,
-        "divYield": 225.0
+        "divYield": 2.18
+      },
+      "sponsor": {
+        "owner": "Belum dicatat",
+        "tier": "B",
+        "rptRisk": false,
+        "notes": ""
       },
       "advanced": {
-        "cfoVsNiStatus": "Data Belum Lengkap",
-        "cfoRatio": null,
+        "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
+        "cfoRatio": 1.97,
         "interestCoverage": 11.5,
         "interestCoverageLabel": "11.5x",
         "grossMargin": 21.9,
@@ -1509,18 +1510,60 @@
       },
       "redFlag": null,
       "pros": [
-        "Valuasi P/E menarik (12.4x)",
-        "Dividend yield atraktif (225.0%)"
+        "Valuasi P/E menarik (12.8x)"
       ],
       "cons": [
         "Perhatikan sentimen makro dan jadwal laporan keuangan"
-      ],
+      ]
+    },
+    {
+      "code": "SMGR",
+      "name": "Semen Indonesia (Persero) Tbk.",
+      "market": "IDX",
+      "currency": "IDR",
+      "sector": "Semen",
+      "sectorGroup": "Lainnya",
+      "price": 1430.0,
+      "fairValue": 1470.0,
+      "mos": 2.7,
+      "score": 68,
+      "verdict": "Netral",
+      "pillars": {
+        "fundamental": 42,
+        "valuasi": 88,
+        "katalis": 73,
+        "likuiditas": 82
+      },
+      "metrics": {
+        "pe": 15.9,
+        "pbv": 0.22,
+        "der": 0.16,
+        "roe": 1.0,
+        "divYield": 1.98
+      },
       "sponsor": {
-        "owner": "PT MIND ID & Vale Canada Ltd",
+        "owner": "Belum dicatat",
         "tier": "B",
         "rptRisk": false,
-        "notes": "Struktur pengendali bersama (BUMN & tambang global); fokus pada proyek hilirisasi HPAL."
-      }
+        "notes": ""
+      },
+      "advanced": {
+        "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
+        "cfoRatio": 25.9,
+        "interestCoverage": 2.0,
+        "interestCoverageLabel": "2.0x",
+        "grossMargin": 21.5,
+        "netMargin": 1.6,
+        "revGrowth": 3.3,
+        "infoUrl": "https://www.idx.co.id/id/perusahaan-tercatat/profil-perusahaan-tercatat/SMGR"
+      },
+      "redFlag": "ROE Rendah",
+      "pros": [
+        "Likuiditas tinggi di indeks utama"
+      ],
+      "cons": [
+        "ROE Rendah"
+      ]
     },
     {
       "code": "MDKA",
@@ -1532,24 +1575,30 @@
       "price": 1870.0,
       "fairValue": 1930.0,
       "mos": 3.1,
-      "score": 74,
+      "score": 65,
       "verdict": "Netral",
       "pillars": {
         "fundamental": 80,
-        "valuasi": 48,
-        "katalis": 98,
+        "valuasi": 28,
+        "katalis": 80,
         "likuiditas": 82
       },
       "metrics": {
-        "pe": 20.5,
-        "pbv": 53428.57,
+        "pe": 49.1,
+        "pbv": 51944.44,
         "der": 0.92,
         "roe": 12.6,
-        "divYield": 66.0
+        "divYield": 0.66
+      },
+      "sponsor": {
+        "owner": "Belum dicatat",
+        "tier": "B",
+        "rptRisk": false,
+        "notes": ""
       },
       "advanced": {
-        "cfoVsNiStatus": "Data Belum Lengkap",
-        "cfoRatio": null,
+        "cfoVsNiStatus": "Waspada (CFO < Laba)",
+        "cfoRatio": 5.07,
         "interestCoverage": 1.1,
         "interestCoverageLabel": "1.1x",
         "grossMargin": 26.7,
@@ -1559,17 +1608,11 @@
       },
       "redFlag": null,
       "pros": [
-        "Dividend yield atraktif (66.0%)"
+        "Likuiditas tinggi di indeks utama"
       ],
       "cons": [
-        "Perhatikan sentimen makro dan jadwal laporan keuangan"
-      ],
-      "sponsor": {
-        "owner": "Saratoga Investama Sedaya & Grup Provident",
-        "tier": "B",
-        "rptRisk": false,
-        "notes": "Dukungan grup investasi ternama; perlu mencermati leverage dan biaya ekspansi proyek."
-      }
+        "Valuasi P/E relatif premium (49.1x)"
+      ]
     },
     {
       "code": "GOTO",
@@ -1581,24 +1624,30 @@
       "price": 24.0,
       "fairValue": 20.0,
       "mos": -20.0,
-      "score": 70,
+      "score": 64,
       "verdict": "Netral",
       "pillars": {
         "fundamental": 54,
-        "valuasi": 76,
+        "valuasi": 56,
         "katalis": 80,
         "likuiditas": 82
       },
       "metrics": {
-        "pe": 34.3,
+        "pe": 35.8,
         "pbv": 0.78,
         "der": 0.29,
         "roe": 1.2,
         "divYield": 0.0
       },
+      "sponsor": {
+        "owner": "Publik & Saham Seri A/B (MVS)",
+        "tier": "C",
+        "rptRisk": false,
+        "notes": "Struktur hak suara multipel & riwayat dilusi."
+      },
       "advanced": {
-        "cfoVsNiStatus": "Data Belum Lengkap",
-        "cfoRatio": null,
+        "cfoVsNiStatus": "Waspada (CFO < Laba)",
+        "cfoRatio": 2.5,
         "interestCoverage": -0.7,
         "interestCoverageLabel": "-0.7x",
         "grossMargin": 61.1,
@@ -1611,64 +1660,9 @@
         "Likuiditas tinggi di indeks utama"
       ],
       "cons": [
-        "Valuasi P/E relatif premium (34.3x)",
+        "Valuasi P/E relatif premium (35.8x)",
         "ROE Rendah"
-      ],
-      "sponsor": {
-        "owner": "Publik & Saham Seri A/B (MVS)",
-        "tier": "C",
-        "rptRisk": false,
-        "notes": "Struktur saham hak suara multipel & riwayat dilusi besar pasca IPO perlu dicermati."
-      }
-    },
-    {
-      "code": "SMGR",
-      "name": "Semen Indonesia (Persero) Tbk.",
-      "market": "IDX",
-      "currency": "IDR",
-      "sector": "Semen",
-      "sectorGroup": "Lainnya",
-      "price": 1430.0,
-      "fairValue": 1470.0,
-      "mos": 2.7,
-      "score": 70,
-      "verdict": "Netral",
-      "pillars": {
-        "fundamental": 42,
-        "valuasi": 88,
-        "katalis": 83,
-        "likuiditas": 82
-      },
-      "metrics": {
-        "pe": 15.8,
-        "pbv": 0.22,
-        "der": 0.16,
-        "roe": 1.0,
-        "divYield": 200.0
-      },
-      "advanced": {
-        "cfoVsNiStatus": "Data Belum Lengkap",
-        "cfoRatio": null,
-        "interestCoverage": 2.0,
-        "interestCoverageLabel": "2.0x",
-        "grossMargin": 21.5,
-        "netMargin": 1.6,
-        "revGrowth": 3.3,
-        "infoUrl": "https://www.idx.co.id/id/perusahaan-tercatat/profil-perusahaan-tercatat/SMGR"
-      },
-      "redFlag": "ROE Rendah",
-      "pros": [
-        "Dividend yield atraktif (200.0%)"
-      ],
-      "cons": [
-        "ROE Rendah"
-      ],
-      "sponsor": {
-        "owner": "Pemerintah RI (BUMN)",
-        "tier": "B",
-        "rptRisk": false,
-        "notes": "Pemimpin pasar semen BUMN; tantangan utama ada pada oversupply industri."
-      }
+      ]
     },
     {
       "code": "EXCL",
@@ -1695,9 +1689,15 @@
         "roe": -11.3,
         "divYield": 0.0
       },
+      "sponsor": {
+        "owner": "Belum dicatat",
+        "tier": "B",
+        "rptRisk": false,
+        "notes": ""
+      },
       "advanced": {
-        "cfoVsNiStatus": "Data Belum Lengkap",
-        "cfoRatio": null,
+        "cfoVsNiStatus": "Waspada (CFO < Laba)",
+        "cfoRatio": 5.4,
         "interestCoverage": -0.1,
         "interestCoverageLabel": "-0.1x",
         "grossMargin": 56.5,
@@ -1712,13 +1712,7 @@
       "cons": [
         "DER Tinggi (2.2x)",
         "ROE Rendah"
-      ],
-      "sponsor": {
-        "owner": "Axiata Group & Sinar Mas",
-        "tier": "B",
-        "rptRisk": false,
-        "notes": "Pasca merger XLSMART; perlu mencermati integrasi operasional serta rasio utang (DER)."
-      }
+      ]
     },
     {
       "code": "TSLA",
@@ -1739,11 +1733,17 @@
         "likuiditas": 92
       },
       "metrics": {
-        "pe": 437.0,
+        "pe": 414.0,
         "pbv": 17.41,
         "der": 0.18,
         "roe": 3.8,
         "divYield": 0.0
+      },
+      "sponsor": {
+        "owner": "Belum dicatat",
+        "tier": "B",
+        "rptRisk": false,
+        "notes": ""
       },
       "advanced": {
         "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
@@ -1760,16 +1760,10 @@
         "Akses pasar global dengan likuiditas tinggi"
       ],
       "cons": [
-        "Valuasi P/E relatif premium (437.0x)",
+        "Valuasi P/E relatif premium (414.0x)",
         "Pertumbuhan pendapatan melambat (-0.2%)",
         "ROE Rendah"
-      ],
-      "sponsor": {
-        "owner": "Elon Musk & Institusi Publik",
-        "tier": "B",
-        "rptRisk": false,
-        "notes": "Kepemimpinan visioner namun risiko volatilitas dan tata kelola orang kunci (key-person risk) tinggi."
-      }
+      ]
     }
   ]
 }
