@@ -30,10 +30,10 @@
         "divYield": 3.89
       },
       "sponsor": {
-        "owner": "Belum dicatat",
-        "tier": "B",
+        "owner": "MIND ID (Pemerintah RI)",
+        "tier": "A",
         "rptRisk": false,
-        "notes": ""
+        "notes": "Dividen tinggi, tergantung siklus batu bara."
       },
       "advanced": {
         "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
@@ -81,10 +81,10 @@
         "divYield": 8.14
       },
       "sponsor": {
-        "owner": "Belum dicatat",
+        "owner": "MIND ID (Pemerintah RI)",
         "tier": "B",
         "rptRisk": false,
-        "notes": ""
+        "notes": "Hilirisasi nikel & emas."
       },
       "advanced": {
         "cfoVsNiStatus": "Cukup (CFO 70–99% Laba)",
@@ -183,10 +183,10 @@
         "divYield": 3.05
       },
       "sponsor": {
-        "owner": "Belum dicatat",
-        "tier": "B",
+        "owner": "PT Bank Mandiri Tbk / BUMN",
+        "tier": "A",
         "rptRisk": false,
-        "notes": ""
+        "notes": "Bank syariah terbesar, sinergi induk kuat."
       },
       "advanced": {
         "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
@@ -335,10 +335,10 @@
         "divYield": 8.28
       },
       "sponsor": {
-        "owner": "Belum dicatat",
+        "owner": "Ooredoo & CK Hutchison",
         "tier": "B",
         "rptRisk": false,
-        "notes": ""
+        "notes": "Fokus efisiensi pasca merger."
       },
       "advanced": {
         "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
@@ -436,10 +436,10 @@
         "divYield": 3.92
       },
       "sponsor": {
-        "owner": "Belum dicatat",
+        "owner": "Salim Group (First Pacific)",
         "tier": "B",
         "rptRisk": false,
-        "notes": ""
+        "notes": "Holding terdiversifikasi; pantau utang afiliasi."
       },
       "advanced": {
         "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
@@ -486,10 +486,10 @@
         "divYield": 2.55
       },
       "sponsor": {
-        "owner": "Belum dicatat",
-        "tier": "B",
+        "owner": "Keluarga Boenjamin Setiawan",
+        "tier": "A",
         "rptRisk": false,
-        "notes": ""
+        "notes": "Neraca bersih & dividen konsisten."
       },
       "advanced": {
         "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
@@ -586,10 +586,10 @@
         "divYield": 30.0
       },
       "sponsor": {
-        "owner": "Belum dicatat",
+        "owner": "Mark Zuckerberg & Institusi Publik",
         "tier": "B",
         "rptRisk": false,
-        "notes": ""
+        "notes": "Hak suara terkonsentrasi pada pendiri."
       },
       "advanced": {
         "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
@@ -730,7 +730,7 @@
         "likuiditas": 82
       },
       "metrics": {
-        "pe": 12.4,
+        "pe": 12.2,
         "pbv": 2.59,
         "der": null,
         "roe": 21.2,
@@ -755,7 +755,7 @@
       "redFlag": null,
       "pros": [
         "Profitabilitas kuat (ROE 21.2%)",
-        "Valuasi P/E menarik (12.4x)",
+        "Valuasi P/E menarik (12.2x)",
         "Dividend yield atraktif (6.04%)"
       ],
       "cons": [
@@ -940,10 +940,10 @@
         "divYield": 5.52
       },
       "sponsor": {
-        "owner": "Belum dicatat",
+        "owner": "Pemerintah RI (BUMN)",
         "tier": "B",
         "rptRisk": false,
-        "notes": ""
+        "notes": "Aset konsesi kuat; pantau beban bunga."
       },
       "advanced": {
         "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
@@ -990,10 +990,10 @@
         "divYield": 2.19
       },
       "sponsor": {
-        "owner": "Belum dicatat",
-        "tier": "B",
+        "owner": "Institusi Publik",
+        "tier": "A",
         "rptRisk": false,
-        "notes": ""
+        "notes": "Bank terbesar AS dengan kontrol risiko ketat."
       },
       "advanced": {
         "cfoVsNiStatus": "Arus Kas Negatif",
@@ -1041,10 +1041,10 @@
         "divYield": 6.95
       },
       "sponsor": {
-        "owner": "Belum dicatat",
-        "tier": "B",
+        "owner": "Banpu Public Company Ltd",
+        "tier": "A",
         "rptRisk": false,
-        "notes": ""
+        "notes": "Kas besar & rasio dividen atraktif."
       },
       "advanced": {
         "cfoVsNiStatus": "Waspada (CFO < Laba)",
@@ -1091,10 +1091,10 @@
         "divYield": 0.0
       },
       "sponsor": {
-        "owner": "Belum dicatat",
-        "tier": "B",
+        "owner": "Jeff Bezos & Institusi Publik",
+        "tier": "A",
         "rptRisk": false,
-        "notes": ""
+        "notes": "Alokasi modal jangka panjang."
       },
       "advanced": {
         "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
@@ -1141,10 +1141,10 @@
         "divYield": 8.48
       },
       "sponsor": {
-        "owner": "Belum dicatat",
-        "tier": "B",
+        "owner": "Unilever Indonesia Holding B.V.",
+        "tier": "A",
         "rptRisk": false,
-        "notes": ""
+        "notes": "Standar tata kelola multinasional."
       },
       "advanced": {
         "cfoVsNiStatus": "Waspada (CFO < Laba)",
@@ -1191,10 +1191,10 @@
         "divYield": 8.08
       },
       "sponsor": {
-        "owner": "Belum dicatat",
+        "owner": "PT Pertamina / Pemerintah RI",
         "tier": "B",
         "rptRisk": false,
-        "notes": ""
+        "notes": "Pantau regulasi harga gas & proyek."
       },
       "advanced": {
         "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
@@ -1241,10 +1241,10 @@
         "divYield": 2.28
       },
       "sponsor": {
-        "owner": "Belum dicatat",
-        "tier": "B",
+        "owner": "Institusi Publik & Berkshire Hathaway",
+        "tier": "A",
         "rptRisk": false,
-        "notes": ""
+        "notes": "Dividen aristocrat & arus kas stabil."
       },
       "advanced": {
         "cfoVsNiStatus": "Waspada (CFO < Laba)",
@@ -1291,10 +1291,10 @@
         "divYield": 10.14
       },
       "sponsor": {
-        "owner": "Belum dicatat",
-        "tier": "B",
+        "owner": "Pemerintah RI (BUMN)",
+        "tier": "A",
         "rptRisk": false,
-        "notes": ""
+        "notes": "Pemimpin infrastruktur telekomunikasi."
       },
       "advanced": {
         "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
@@ -1342,10 +1342,10 @@
         "divYield": 3.19
       },
       "sponsor": {
-        "owner": "Belum dicatat",
-        "tier": "B",
+        "owner": "PT Mitra Keluarga Karyasehat / Keluarga",
+        "tier": "A",
         "rptRisk": false,
-        "notes": ""
+        "notes": "Margin tinggi & manajemen konservatif."
       },
       "advanced": {
         "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
@@ -1444,10 +1444,10 @@
         "divYield": 0.0
       },
       "sponsor": {
-        "owner": "Belum dicatat",
-        "tier": "B",
+        "owner": "Warren Buffett & Institusi Publik",
+        "tier": "A",
         "rptRisk": false,
-        "notes": ""
+        "notes": "Standar emas tata kelola & alokasi modal."
       },
       "advanced": {
         "cfoVsNiStatus": "Waspada (CFO < Laba)",
@@ -1493,10 +1493,10 @@
         "divYield": 2.18
       },
       "sponsor": {
-        "owner": "Belum dicatat",
-        "tier": "B",
+        "owner": "MIND ID & Vale Canada",
+        "tier": "A",
         "rptRisk": false,
-        "notes": ""
+        "notes": "Tata kelola global, biaya energi rendah."
       },
       "advanced": {
         "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
@@ -1511,6 +1511,55 @@
       "redFlag": null,
       "pros": [
         "Valuasi P/E menarik (12.8x)"
+      ],
+      "cons": [
+        "Perhatikan sentimen makro dan jadwal laporan keuangan"
+      ]
+    },
+    {
+      "code": "MDKA",
+      "name": "Merdeka Copper Gold Tbk.",
+      "market": "IDX",
+      "currency": "IDR",
+      "sector": "Energi & Tambang",
+      "sectorGroup": "Energi/Tambang",
+      "price": 1870.0,
+      "fairValue": 1930.0,
+      "mos": 3.1,
+      "score": 71,
+      "verdict": "Netral",
+      "pillars": {
+        "fundamental": 80,
+        "valuasi": 48,
+        "katalis": 80,
+        "likuiditas": 82
+      },
+      "metrics": {
+        "pe": 20.5,
+        "pbv": 53428.57,
+        "der": 0.92,
+        "roe": 12.6,
+        "divYield": 0.66
+      },
+      "sponsor": {
+        "owner": "Saratoga / Provident Capital",
+        "tier": "B",
+        "rptRisk": false,
+        "notes": "Ekspansi proyek butuh capex besar."
+      },
+      "advanced": {
+        "cfoVsNiStatus": "Waspada (CFO < Laba)",
+        "cfoRatio": 5.07,
+        "interestCoverage": 1.1,
+        "interestCoverageLabel": "1.1x",
+        "grossMargin": 26.7,
+        "netMargin": 4.5,
+        "revGrowth": 98.5,
+        "infoUrl": "https://www.idx.co.id/id/perusahaan-tercatat/profil-perusahaan-tercatat/MDKA"
+      },
+      "redFlag": null,
+      "pros": [
+        "Likuiditas tinggi di indeks utama"
       ],
       "cons": [
         "Perhatikan sentimen makro dan jadwal laporan keuangan"
@@ -1542,10 +1591,10 @@
         "divYield": 1.98
       },
       "sponsor": {
-        "owner": "Belum dicatat",
+        "owner": "Pemerintah RI (BUMN)",
         "tier": "B",
         "rptRisk": false,
-        "notes": ""
+        "notes": "Pemimpin pasar semen nasional."
       },
       "advanced": {
         "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
@@ -1563,55 +1612,6 @@
       ],
       "cons": [
         "ROE Rendah"
-      ]
-    },
-    {
-      "code": "MDKA",
-      "name": "Merdeka Copper Gold Tbk.",
-      "market": "IDX",
-      "currency": "IDR",
-      "sector": "Energi & Tambang",
-      "sectorGroup": "Energi/Tambang",
-      "price": 1870.0,
-      "fairValue": 1930.0,
-      "mos": 3.1,
-      "score": 65,
-      "verdict": "Netral",
-      "pillars": {
-        "fundamental": 80,
-        "valuasi": 28,
-        "katalis": 80,
-        "likuiditas": 82
-      },
-      "metrics": {
-        "pe": 49.1,
-        "pbv": 51944.44,
-        "der": 0.92,
-        "roe": 12.6,
-        "divYield": 0.66
-      },
-      "sponsor": {
-        "owner": "Belum dicatat",
-        "tier": "B",
-        "rptRisk": false,
-        "notes": ""
-      },
-      "advanced": {
-        "cfoVsNiStatus": "Waspada (CFO < Laba)",
-        "cfoRatio": 5.07,
-        "interestCoverage": 1.1,
-        "interestCoverageLabel": "1.1x",
-        "grossMargin": 26.7,
-        "netMargin": 4.5,
-        "revGrowth": 98.5,
-        "infoUrl": "https://www.idx.co.id/id/perusahaan-tercatat/profil-perusahaan-tercatat/MDKA"
-      },
-      "redFlag": null,
-      "pros": [
-        "Likuiditas tinggi di indeks utama"
-      ],
-      "cons": [
-        "Valuasi P/E relatif premium (49.1x)"
       ]
     },
     {
@@ -1690,10 +1690,10 @@
         "divYield": 0.0
       },
       "sponsor": {
-        "owner": "Belum dicatat",
+        "owner": "Axiata Group Berhad",
         "tier": "B",
         "rptRisk": false,
-        "notes": ""
+        "notes": "Strategi konvergensi fixed-mobile."
       },
       "advanced": {
         "cfoVsNiStatus": "Waspada (CFO < Laba)",
@@ -1733,17 +1733,17 @@
         "likuiditas": 92
       },
       "metrics": {
-        "pe": 414.0,
+        "pe": 437.0,
         "pbv": 17.41,
         "der": 0.18,
         "roe": 3.8,
         "divYield": 0.0
       },
       "sponsor": {
-        "owner": "Belum dicatat",
+        "owner": "Elon Musk & Institusi Publik",
         "tier": "B",
         "rptRisk": false,
-        "notes": ""
+        "notes": "Risiko key-person tinggi & volatil."
       },
       "advanced": {
         "cfoVsNiStatus": "Sehat (CFO ≥ Laba)",
@@ -1760,7 +1760,7 @@
         "Akses pasar global dengan likuiditas tinggi"
       ],
       "cons": [
-        "Valuasi P/E relatif premium (414.0x)",
+        "Valuasi P/E relatif premium (437.0x)",
         "Pertumbuhan pendapatan melambat (-0.2%)",
         "ROE Rendah"
       ]
