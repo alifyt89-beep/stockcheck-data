@@ -1,6 +1,6 @@
 {
   "schema_version": "1.3.0",
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "source_label": "GitHub Actions (IDX + US)",
   "total_stocks": 35,
   "stocks": [
@@ -125,7 +125,7 @@
         "likuiditas": 92
       },
       "metrics": {
-        "pe": 14.8,
+        "pe": 14.6,
         "pbv": 5.27,
         "der": 0.22,
         "roe": 44.3,
@@ -730,7 +730,7 @@
         "likuiditas": 82
       },
       "metrics": {
-        "pe": 12.4,
+        "pe": 12.2,
         "pbv": 2.59,
         "der": null,
         "roe": 21.2,
@@ -755,7 +755,7 @@
       "redFlag": null,
       "pros": [
         "Profitabilitas kuat (ROE 21.2%)",
-        "Valuasi P/E menarik (12.4x)",
+        "Valuasi P/E menarik (12.2x)",
         "Dividend yield atraktif (6.04%)"
       ],
       "cons": [
@@ -1517,6 +1517,55 @@
       ]
     },
     {
+      "code": "MDKA",
+      "name": "Merdeka Copper Gold Tbk.",
+      "market": "IDX",
+      "currency": "IDR",
+      "sector": "Energi & Tambang",
+      "sectorGroup": "Energi/Tambang",
+      "price": 1870.0,
+      "fairValue": 1930.0,
+      "mos": 3.1,
+      "score": 71,
+      "verdict": "Netral",
+      "pillars": {
+        "fundamental": 80,
+        "valuasi": 48,
+        "katalis": 80,
+        "likuiditas": 82
+      },
+      "metrics": {
+        "pe": 20.5,
+        "pbv": 53428.57,
+        "der": 0.92,
+        "roe": 12.6,
+        "divYield": 0.66
+      },
+      "sponsor": {
+        "owner": "Saratoga / Provident Capital",
+        "tier": "B",
+        "rptRisk": false,
+        "notes": "Didukung investor institusi berpengalaman di sektor sumber daya alam dengan portofolio emas, tembaga, dan nikel. Ekspansi proyek skala besar membutuhkan belanja modal (capex) dan pendanaan utang tinggi sehingga eksekusi dan jadwal produksi harus dipantau ketat."
+      },
+      "advanced": {
+        "cfoVsNiStatus": "Waspada (CFO < Laba)",
+        "cfoRatio": 5.07,
+        "interestCoverage": 1.1,
+        "interestCoverageLabel": "1.1x",
+        "grossMargin": 26.7,
+        "netMargin": 4.5,
+        "revGrowth": 98.5,
+        "infoUrl": "https://www.idx.co.id/id/perusahaan-tercatat/profil-perusahaan-tercatat/MDKA"
+      },
+      "redFlag": null,
+      "pros": [
+        "Likuiditas tinggi di indeks utama"
+      ],
+      "cons": [
+        "Perhatikan sentimen makro dan jadwal laporan keuangan"
+      ]
+    },
+    {
       "code": "SMGR",
       "name": "Semen Indonesia (Persero) Tbk.",
       "market": "IDX",
@@ -1563,55 +1612,6 @@
       ],
       "cons": [
         "ROE Rendah"
-      ]
-    },
-    {
-      "code": "MDKA",
-      "name": "Merdeka Copper Gold Tbk.",
-      "market": "IDX",
-      "currency": "IDR",
-      "sector": "Energi & Tambang",
-      "sectorGroup": "Energi/Tambang",
-      "price": 1870.0,
-      "fairValue": 1930.0,
-      "mos": 3.1,
-      "score": 65,
-      "verdict": "Netral",
-      "pillars": {
-        "fundamental": 80,
-        "valuasi": 28,
-        "katalis": 80,
-        "likuiditas": 82
-      },
-      "metrics": {
-        "pe": 49.1,
-        "pbv": 51944.44,
-        "der": 0.92,
-        "roe": 12.6,
-        "divYield": 0.66
-      },
-      "sponsor": {
-        "owner": "Saratoga / Provident Capital",
-        "tier": "B",
-        "rptRisk": false,
-        "notes": "Didukung investor institusi berpengalaman di sektor sumber daya alam dengan portofolio emas, tembaga, dan nikel. Ekspansi proyek skala besar membutuhkan belanja modal (capex) dan pendanaan utang tinggi sehingga eksekusi dan jadwal produksi harus dipantau ketat."
-      },
-      "advanced": {
-        "cfoVsNiStatus": "Waspada (CFO < Laba)",
-        "cfoRatio": 5.07,
-        "interestCoverage": 1.1,
-        "interestCoverageLabel": "1.1x",
-        "grossMargin": 26.7,
-        "netMargin": 4.5,
-        "revGrowth": 98.5,
-        "infoUrl": "https://www.idx.co.id/id/perusahaan-tercatat/profil-perusahaan-tercatat/MDKA"
-      },
-      "redFlag": null,
-      "pros": [
-        "Likuiditas tinggi di indeks utama"
-      ],
-      "cons": [
-        "Valuasi P/E relatif premium (49.1x)"
       ]
     },
     {
@@ -1733,7 +1733,7 @@
         "likuiditas": 92
       },
       "metrics": {
-        "pe": 414.0,
+        "pe": 437.0,
         "pbv": 17.41,
         "der": 0.18,
         "roe": 3.8,
@@ -1760,7 +1760,7 @@
         "Akses pasar global dengan likuiditas tinggi"
       ],
       "cons": [
-        "Valuasi P/E relatif premium (414.0x)",
+        "Valuasi P/E relatif premium (437.0x)",
         "Pertumbuhan pendapatan melambat (-0.2%)",
         "ROE Rendah"
       ]
